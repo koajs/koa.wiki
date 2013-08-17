@@ -1,5 +1,3 @@
- 
-## Middleware
 
  Known middleware for Koa, you may want to search npm with "koa" to find more.
 
