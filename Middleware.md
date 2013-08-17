@@ -13,7 +13,7 @@
   Aggregate modules make including common suites of middleware in your application(s) easier. This mimics the convenience of Connect's bundled middleware without forcing them on people.
 
   - [koa-common](https://github.com/koajs/static):
-    - mount
-    - logger
-    - response-time
-    - static
+   - mount
+   - logger
+   - response-time
+   - static
