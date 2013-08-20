@@ -16,5 +16,15 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
    - logger
    - response-time
    - static
- - [[Context]] extensions list
- - [[Utilities]] list
+
+## Context extensions
+
+  Extensions for the `Context` prototype (`this` in middleware).
+
+  - [basic-auth](https://github.com/koajs/basic-auth) - provides an `.auth` getter for parsing basic auth
+
+## Utilities
+
+  Misc utilities that are useful for Koa applications.
+
+ - [compose](https://github.com/koajs/compose) - compose several middleware into one
