@@ -19,6 +19,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   Extensions for the `Context` prototype (`this` in middleware).
 
   - [basic-auth](https://github.com/koajs/basic-auth) - provides an `.auth` getter for parsing basic auth
+  - [koa-duplexify](https://github.com/jonathanong/koa-duplexify) - use `this` as a readable/writeable stream
 
 ## Utilities
 
