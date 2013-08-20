@@ -7,6 +7,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
  - [koa-static](https://github.com/koajs/static) - static file serving middleware
  - [koa-dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
+ - [koa-compress](https://github.com/jonathanong/koa-compress) - compression middleware
 
 ### Aggregates
 
