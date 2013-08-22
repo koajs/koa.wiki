@@ -9,6 +9,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
  - [koa-dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
  - [koa-compress](https://github.com/jonathanong/koa-compress) - compression middleware
+ - [koa-body-parser](https://github.com/jonathanong/koa-body-parser) - urlencoded and JSON request body parser
 
 ### Aggregates
 
