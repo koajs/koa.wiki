@@ -30,4 +30,4 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   Misc utilities that are useful for Koa applications. Note that [co](https://github.com/visionmedia/co#yieldables) lets you `yield` a variety of types, so existing libraries using promises etc should work fine.
 
  - [compose](https://github.com/koajs/compose) - compose several middleware into one
- - [co](https://github.com/visionmedia/co#associated-libraries) libraries - thunk-based libraries that work with Koa
+ - [co libraries](https://github.com/visionmedia/co#associated-libraries) - thunk-based libraries that work with Koa
