@@ -14,6 +14,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-body-parser](https://github.com/jonathanong/koa-body-parser) - urlencoded and JSON request body parser
  - [koa-router](https://github.com/alexmingoia/koa-router) - RESTful resource router
  - [koa-method-override](https://github.com/TheHydroImpulse/koa-method-override) - HTTP method overriding middleware
+ - [koa-conditional-get](https://github.com/koajs/conditional-get) - conditional GET support
  - [koa-rewrite](https://github.com/koajs/rewrite) - url rewriting middleware
 
 ### Aggregates
