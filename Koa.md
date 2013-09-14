@@ -4,6 +4,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [koa-mount](https://github.com/koajs/mount) - mount koa applications as middleware
  - [koa-logger](https://github.com/koajs/logger) - development style logger
+ - [koa-etag](https://github.com/koajs/etag) - etag support for koa responses
  - [koa-response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
  - [koa-static](https://github.com/koajs/static) - static file serving middleware
  - [koa-static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
