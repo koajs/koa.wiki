@@ -11,7 +11,6 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
  - [koa-dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
  - [koa-compress](https://github.com/koajs/compress) - compression middleware
- - [koa-body-parser](https://github.com/jonathanong/koa-body-parser) - urlencoded and JSON request body parser
  - [koa-router](https://github.com/alexmingoia/koa-router) - RESTful resource router
  - [koa-method-override](https://github.com/TheHydroImpulse/koa-method-override) - HTTP method overriding middleware
  - [koa-conditional-get](https://github.com/koajs/conditional-get) - conditional GET support
@@ -32,7 +31,11 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   Extensions for the `Context` prototype (`this` in middleware).
 
   - [basic-auth](https://github.com/koajs/basic-auth) - provides an `.auth` getter for parsing basic auth
+  - [koa-body-parser](https://github.com/jonathanong/koa-body-parser) - urlencoded and JSON request body parser
   - [koa-writable-context](https://github.com/jonathanong/koa-writable-context) - use `this` as a writable stream
+  - [koa-buffer-stream](https://github.com/jonathanong/koa-buffer-stream) - buffer a response stream into a single buffer
+  - [koa-decode-request](https://github.com/jonathanong/koa-decode-request) - decode a request stream's content encoding
+  - [koa-save-to-file](https://github.com/jonathanong/koa-save-to-file) - save a stream (such as the request) to a file
 
 ## Utilities
 
