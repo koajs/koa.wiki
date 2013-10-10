@@ -31,12 +31,12 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   Extensions for the `Context` prototype (`this` in middleware).
 
   - [basic-auth](https://github.com/koajs/basic-auth) - provides an `.auth` getter for parsing basic auth
-  - [koa-body-parser](https://github.com/jonathanong/koa-body-parser) - urlencoded and JSON request body parser
-  - [koa-writable-context](https://github.com/jonathanong/koa-writable-context) - use `this` as a writable stream
-  - [koa-buffer-stream](https://github.com/jonathanong/koa-buffer-stream) - buffer a response stream into a single buffer
-  - [koa-decode-request](https://github.com/jonathanong/koa-decode-request) - decode a request stream's content encoding
-  - [koa-save-to-file](https://github.com/jonathanong/koa-save-to-file) - save a stream (such as the request) to a file
-  - [koa-context-tick](https://github.com/jonathanong/koa-context-tick) - use nextTick, setImmediate, setTimeout, and setInterval with generators
+  - [koa-body-parser](https://github.com/koajs/body-parser) - urlencoded and JSON request body parser
+  - [koa-writable-context](https://github.com/koajs/writable-context) - use `this` as a writable stream
+  - [koa-buffer-stream](https://github.com/koajs/buffer-stream) - buffer a response stream into a single buffer
+  - [koa-decode-request](https://github.com/koajs/decode-request) - decode a request stream's content encoding
+  - [koa-save-to-file](https://github.com/koajs/save-to-file) - save a stream (such as the request) to a file
+  - [koa-context-tick](https://github.com/koajs/context-tick) - use nextTick, setImmediate, setTimeout, and setInterval with generators
 
 ## Utilities
 
