@@ -36,6 +36,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   - [koa-buffer-stream](https://github.com/jonathanong/koa-buffer-stream) - buffer a response stream into a single buffer
   - [koa-decode-request](https://github.com/jonathanong/koa-decode-request) - decode a request stream's content encoding
   - [koa-save-to-file](https://github.com/jonathanong/koa-save-to-file) - save a stream (such as the request) to a file
+  - [koa-context-tick](https://github.com/jonathanong/koa-context-tick) - use nextTick, setImmediate, setTimeout, and setInterval with generators
 
 ## Utilities
 
