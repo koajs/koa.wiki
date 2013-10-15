@@ -54,4 +54,4 @@ app.use(function (next) {
 Note that koa automatically adds `this.body.on('error', this.onerror)` if the body is a stream.
 However, you should still add the listener yourself since some middleware, 
 such as [compress](https://github.com/koajs/compress), 
-will remove the middleware before koa has a chance to add the error handler. 
+will replace the body before koa has a chance to add the error handler. 
