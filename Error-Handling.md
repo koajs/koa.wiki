@@ -50,3 +50,8 @@ app.use(function (next) {
 ```
 
 `this.onerror` is already bound to `this`, so you do not have to do `stream.on('error', this.onerror.bind(this))`.
+
+Note that koa automatically adds `this.body.on('error', this.onerror)` if the body is a stream.
+However, you should still add the listener yourself since some middleware, 
+such as [compress](https://github.com/koajs/compress), 
+will remove the middleware before koa has a chance to add the error handler. 
