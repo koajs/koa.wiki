@@ -6,6 +6,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [logger](https://github.com/koajs/logger) - development style logger
  - [etag](https://github.com/koajs/etag) - etag support for koa responses
  - [favicon](https://github.com/koajs/favicon) - bounce favicon requests with a 404
+ - [route](https://github.com/koajs/route) - uber simple routing middleware
  - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
  - [static](https://github.com/koajs/static) - static file serving middleware
  - [static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
