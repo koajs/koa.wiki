@@ -10,6 +10,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
  - [static](https://github.com/koajs/static) - static file serving middleware
  - [static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
+ - [session](https://github.com/koajs/session) - cookie-based session middleware
  - [dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
  - [compress](https://github.com/koajs/compress) - compression middleware
  - [router](https://github.com/alexmingoia/koa-router) - RESTful resource router
