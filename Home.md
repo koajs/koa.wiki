@@ -35,11 +35,6 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
   - [basic-auth](https://github.com/koajs/basic-auth) - provides an `.auth` getter for parsing basic auth
   - [body-parser](https://github.com/koajs/body-parser) - urlencoded and JSON request body parser
-  - [writable-context](https://github.com/koajs/writable-context) - use `this` as a writable stream
-  - [buffer-stream](https://github.com/koajs/buffer-stream) - buffer a response stream into a single buffer
-  - [decode-request](https://github.com/koajs/decode-request) - decode a request stream's content encoding
-  - [save-to-file](https://github.com/koajs/save-to-file) - save a stream (such as the request) to a file
-  - [context-tick](https://github.com/koajs/context-tick) - use nextTick, setImmediate, setTimeout, and setInterval with generators
 
 ## Utilities
 
