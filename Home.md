@@ -5,7 +5,6 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [logger](https://github.com/koajs/logger) - development style logger
  - [etag](https://github.com/koajs/etag) - etag support for koa responses
  - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
- - [session](https://github.com/koajs/session) - cookie-based session middleware
  - [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware
  - [compress](https://github.com/koajs/compress) - compression middleware
  - [method-override](https://github.com/TheHydroImpulse/koa-method-override) - HTTP method overriding middleware
@@ -27,6 +26,11 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [static](https://github.com/koajs/static) - static file serving middleware
  - [static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
  - [favicon](https://github.com/koajs/favicon) - bounce favicon requests with a 404
+
+### Sessions
+
+ - [session](https://github.com/koajs/session) - cookie-based session middleware
+ - [csrf](https://github.com/koajs/csrf) - CSRF tokens
 
 ### Templating
 
