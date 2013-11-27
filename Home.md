@@ -48,7 +48,6 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   Extensions for the `Context` prototype (`this` in middleware).
 
   - [basic-auth](https://github.com/koajs/basic-auth) - provides an `.auth` getter for parsing basic auth
-  - [body-parser](https://github.com/koajs/body-parser) - urlencoded and JSON request body parser
 
 ## Utilities
 
