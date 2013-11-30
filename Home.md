@@ -27,6 +27,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
  - [favicon](https://github.com/koajs/favicon) - bounce favicon requests with a 404
 
+### Authentication
+
+  - [basic-auth](https://github.com/koajs/basic-auth) - simple user/pass basic auth
+
 ### Sessions
 
  - [session](https://github.com/koajs/session) - cookie-based session middleware
@@ -42,12 +46,6 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   Aggregate modules make including common suites of middleware in your application(s) easier. This mimics the convenience of Connect's bundled middleware without forcing them on people.
 
   - [common](https://github.com/koajs/common) - mount, logger, response-time, static
-
-## Context extensions
-
-  Extensions for the `Context` prototype (`this` in middleware).
-
-  - [basic-auth](https://github.com/koajs/basic-auth) - provides an `.auth` getter for parsing basic auth
 
 ## Utilities
 
