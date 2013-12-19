@@ -9,6 +9,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [compress](https://github.com/koajs/compress) - compression middleware
  - [method-override](https://github.com/TheHydroImpulse/koa-method-override) - HTTP method overriding middleware
  - [conditional-get](https://github.com/koajs/conditional-get) - conditional GET support
+ - [qs](https://github.com/koajs/qs) - nested query string support
 
 ### Routing and Mounting
 
