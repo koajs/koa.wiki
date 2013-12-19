@@ -41,6 +41,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
  - [tower-view](https://github.com/tower/view) - DOM-based templating engine.
+ - [koa-render](https://github.com/queckezz/koa-render) - Render your preferred template engine. 
 
 ### Aggregates
 
