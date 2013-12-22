@@ -43,6 +43,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [tower-view](https://github.com/tower/view) - DOM-based templating engine.
  - [koa-render](https://github.com/queckezz/koa-render) - Render your preferred template engine. 
 
+### Error reporting
+
+ - [error](https://github.com/koajs/error) - text, json, html error responses with swig template support
+
 ### Aggregates
 
   Aggregate modules make including common suites of middleware in your application(s) easier. This mimics the convenience of Connect's bundled middleware without forcing them on people.
