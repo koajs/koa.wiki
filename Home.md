@@ -43,6 +43,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [tower-view](https://github.com/tower/view) - DOM-based templating engine.
  - [koa-render](https://github.com/queckezz/koa-render) - Render your preferred template engine. 
 
+### CSS Preprocessor
+
+ - [koa-stylus](https://github.com/yosssi/koa-stylus) - Stylus middleware for Koa
+
 ### Error reporting
 
  - [error](https://github.com/koajs/error) - text, json, html error responses with swig template support
