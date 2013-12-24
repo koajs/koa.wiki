@@ -46,6 +46,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 ### Error reporting
 
  - [error](https://github.com/koajs/error) - text, json, html error responses with swig template support
+ - [http-assert](https://github.com/eivindfjeldstad/http-assert) - assert with status codes
 
 ### Aggregates
 
