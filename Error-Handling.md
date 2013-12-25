@@ -5,7 +5,7 @@ You can finally use try/catch!
 ## Catching downstream errors
 
 In Express, you caught errors by adding an middleware with a `(err, req, res, next)` signature as one of the last middleware.
-In contrast, in koa you add a middleware that does `try { yield next }` as one of the first middleware.
+In contrast, in koa you add a middleware that does `try { yield next }` as one of the first middleware. It is also recommended that you emit an error on the application itself for centralized error reporting, retaining the default behaviour in Koa.
 
 ```js
 app.use(function (next) {
@@ -15,6 +15,7 @@ app.use(function (next) {
     } catch (err) {
       this.status = err.status || 500;
       this.body = err.message || require('http').STATUS_CODES[this.status];
+      this.app.emit('error', err, this);
     }
   }
 })
