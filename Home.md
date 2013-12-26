@@ -11,6 +11,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [conditional-get](https://github.com/koajs/conditional-get) - conditional GET support
  - [qs](https://github.com/koajs/qs) - nested query string support
  - [jsonp](https://github.com/kilianc/koa-jsonp) - streamable jsonp support
+ - [cors](https://github.com/evert0n/koa-cors) - CORS middleware
 
 ### Routing and Mounting
 
