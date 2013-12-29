@@ -38,8 +38,8 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [session](https://github.com/koajs/session) - cookie-based session middleware
  - [csrf](https://github.com/koajs/csrf) - CSRF tokens
- - [koa-sess](https://github/dead-horse/koa-session) - connect-like session middleware
- - [koa-redis](https://github/dead-horse/koa-redis) - redis session store base on `koa-sess`
+ - [koa-sess](https://github.com/dead-horse/koa-session) - connect-like session middleware
+ - [koa-redis](https://github.com/dead-horse/koa-redis) - redis session store base on `koa-sess`
 
 ### Templating
 
