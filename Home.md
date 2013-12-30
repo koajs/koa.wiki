@@ -51,6 +51,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [koa-stylus](https://github.com/yosssi/koa-stylus) - Stylus middleware for Koa
 
+### Livereload
+
+ - [koa-livereload](https://github.com/yosuke-furukawa/koa-livereload) - koa middleware for adding livereload.js 
+
 ### Error reporting
 
  - [error](https://github.com/koajs/error) - text, json, html error responses with swig template support
