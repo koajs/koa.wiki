@@ -47,6 +47,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [tower-view](https://github.com/tower/view) - DOM-based templating engine.
  - [koa-render](https://github.com/queckezz/koa-render) - Render your preferred template engine. 
 
+### Services
+
+ - [koa-pg](https://github.com/chilts/koa-pg) - Handle your Pg database connections automatically.
+
 ### CSS Preprocessor
 
  - [koa-stylus](https://github.com/yosssi/koa-stylus) - Stylus middleware for Koa
