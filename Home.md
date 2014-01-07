@@ -2,7 +2,6 @@
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
 
- - [logger](https://github.com/koajs/logger) - development style logger
  - [etag](https://github.com/koajs/etag) - etag support for koa responses
  - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
  - [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware
@@ -64,6 +63,11 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [error](https://github.com/koajs/error) - text, json, html error responses with swig template support
  - [http-assert](https://github.com/eivindfjeldstad/http-assert) - assert with status codes
+
+### Logging
+
+ - [logger](https://github.com/koajs/logger) - development style logger
+ - [mongodb-logger](https://github.com/koajs/mongodb-logger) - log and profile Koa requests to MongoDB
 
 ### Aggregates
 
