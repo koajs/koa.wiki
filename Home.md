@@ -30,6 +30,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
  - [spa](https://github.com/ktmud/koa-spa) - Single page app server build upon static-cache
  - [favicon](https://github.com/koajs/favicon) - bounce favicon requests with a 404
+ - [koa-favi](https://github.com/Pana/koa-favi) - connect.favicon like middleware default use node logo
 
 ### Authentication
 
