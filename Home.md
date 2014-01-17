@@ -84,3 +84,4 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [compose](https://github.com/koajs/compose) - compose several middleware into one
  - [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa
+ - [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging.
