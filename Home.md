@@ -12,6 +12,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [jsonp](https://github.com/kilianc/koa-jsonp) - streamable jsonp support
  - [cors](https://github.com/evert0n/koa-cors) - CORS middleware
  - [json-filter](https://github.com/koajs/json-filter) - json response filtering to reduce traffic
+ - [json-mask](https://github.com/nemtsov/koa-json-mask) - json response filtering to reduce traffic. Supports filtering at any depth
 
 ### Routing and Mounting
 
