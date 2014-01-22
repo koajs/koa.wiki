@@ -24,6 +24,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [tower-route](https://github.com/tower/server-route) - Tower Route.
  - [tower-route-name](https://github.com/TheHydroImpulse/tower-route-name) - `redirectTo` middleware, along with route name translation. (Works with `tower-route`).
  - [trie-router](https://github.com/koajs/trie-router) - Trie-based routing
+ - [params](https://github.com/segmentio/koa-params) - Express style params support for koa-route.
 
 ### File Serving
 
