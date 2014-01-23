@@ -73,6 +73,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [logger](https://github.com/koajs/logger) - development style logger
  - [mongodb-logger](https://github.com/koajs/mongodb-logger) - log and profile Koa requests to MongoDB
  - [koa-log4js](https://github.com/Pana/koa-log4js) - log4js logger middleware for koa
+ - [koa-request-id](https://github.com/segmentio/koa-request-id) - Add a request id
 
 ### Aggregates
 
