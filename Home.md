@@ -38,6 +38,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
   - [basic-auth](https://github.com/koajs/basic-auth) - simple user/pass basic auth
   - [koa-passport](https://github.com/rkusa/koa-passport) - Passport middleware for Koa
+  - [koa-jwt](https://github.com/stiang/koa-jwt) - JWT (JSON Web Tokens) verification
 
 ### Sessions
 
