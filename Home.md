@@ -14,6 +14,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [json-filter](https://github.com/koajs/json-filter) - json response filtering to reduce traffic
  - [json-mask](https://github.com/nemtsov/koa-json-mask) - json response filtering to reduce traffic. Supports filtering at any depth
  - [json](https://github.com/koajs/json) - pretty-printed json responses
+ - [body](https://github.com/dlau/koa-body) - parse http request body
 
 ### Routing and Mounting
 
