@@ -58,6 +58,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 ### Services
 
  - [koa-pg](https://github.com/chilts/koa-pg) - Handle your Pg database connections automatically.
+ - [koa-rethinkdb](https://github.com/hden/koa-rethinkdb) - Handle RethinkDB connections automatically.
 
 ### CSS Preprocessor
 
