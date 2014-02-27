@@ -15,6 +15,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [json-mask](https://github.com/nemtsov/koa-json-mask) - json response filtering to reduce traffic. Supports filtering at any depth
  - [json](https://github.com/koajs/json) - pretty-printed json responses
  - [body](https://github.com/dlau/koa-body) - parse http request body
+ - [koa-fresh](https://github.com/fengmk2/koa-fresh) - HTTP response freshness testing middleware base on [node-fresh](https://github.com/visionmedia/node-fresh).
 
 ### Routing and Mounting
 
@@ -93,3 +94,9 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [compose](https://github.com/koajs/compose) - compose several middleware into one
  - [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa
  - [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging.
+
+## Applications
+
+Application list using Koa.
+
+ - [cnpmjs.org](http://cnpmjs.org/) - Private npm registry and web for Enterprise, base on koa, MySQL and Simple Store Service.
