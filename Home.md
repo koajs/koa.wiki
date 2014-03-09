@@ -94,6 +94,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   Misc utilities that are useful for Koa applications. Note that [co](https://github.com/visionmedia/co#yieldables) lets you `yield` a variety of types, so existing libraries using promises etc should work fine.
 
  - [compose](https://github.com/koajs/compose) - compose several middleware into one
+ - [Shen](https://github.com/cultofmetatron/Shen) - Shen is underscore for generators
  - [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa
  - [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging.
 
