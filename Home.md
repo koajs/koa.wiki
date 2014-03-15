@@ -58,7 +58,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-ejs](https://github.com/dead-horse/koa-ejs) - Focus on [ejs](https://github.com/visionmedia/ejs) and support full feature include `layout`, `filters`, `locals`, `include`.
  - [dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
  - [tower-view](https://github.com/tower/view) - DOM-based templating engine. 
- - [koa-swig](https://github.com/fundon/koa-swig) - Focus on [swig](http://paularmstrong.github.io/swig/)
+ - [koa-swig](https://github.com/fundon/koa-swig) - Focus on [swig](http://paularmstrong.github.io/swig/), support tags, filters, and extensions.
 
 ### Services
 
