@@ -17,7 +17,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [body](https://github.com/dlau/koa-body) - parse http request body
  - [koa-fresh](https://github.com/fengmk2/koa-fresh) - HTTP response freshness testing middleware base on [node-fresh](https://github.com/visionmedia/node-fresh).
  - [koa-gzip](https://github.com/fengmk2/koa-gzip) - gzip support for koa responses
-
+ - [koa-locals](https://github.com/fundon/koa-locals) - local variables for templates render
 ### Routing and Mounting
 
  - [mount](https://github.com/koajs/mount) - mount koa applications as middleware
