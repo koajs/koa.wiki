@@ -19,7 +19,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-gzip](https://github.com/fengmk2/koa-gzip) - gzip support for koa responses
  - [koa-locals](https://github.com/fundon/koa-locals) - local variables for templates render
  - [koa-flash](https://github.com/rickharrison/koa-flash) - flash messages for koa-session
-
+ - [koa-methodoverride](https://github.com/fundon/koa-method-override) - HTTP method overriding middleware
 ### Routing and Mounting
 
  - [mount](https://github.com/koajs/mount) - mount koa applications as middleware
