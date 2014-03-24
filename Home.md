@@ -2,24 +2,14 @@
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
 
- - [etag](https://github.com/koajs/etag) - etag support for koa responses
  - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
  - [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware
- - [compress](https://github.com/koajs/compress) - compression middleware
- - [method-override](https://github.com/TheHydroImpulse/koa-method-override) - HTTP method overriding middleware
- - [conditional-get](https://github.com/koajs/conditional-get) - conditional GET support
  - [qs](https://github.com/koajs/qs) - nested query string support
- - [jsonp](https://github.com/kilianc/koa-jsonp) - streamable jsonp support
  - [cors](https://github.com/evert0n/koa-cors) - CORS middleware
- - [json-filter](https://github.com/koajs/json-filter) - json response filtering to reduce traffic
- - [json-mask](https://github.com/nemtsov/koa-json-mask) - json response filtering to reduce traffic. Supports filtering at any depth
- - [json](https://github.com/koajs/json) - pretty-printed json responses
  - [body](https://github.com/dlau/koa-body) - parse http request body
- - [koa-fresh](https://github.com/fengmk2/koa-fresh) - HTTP response freshness testing middleware base on [node-fresh](https://github.com/visionmedia/node-fresh).
- - [koa-gzip](https://github.com/fengmk2/koa-gzip) - gzip support for koa responses
- - [koa-locals](https://github.com/fundon/koa-locals) - local variables for templates render
  - [koa-flash](https://github.com/rickharrison/koa-flash) - flash messages for koa-session
- - [koa-methodoverride](https://github.com/fundon/koa-method-override) - HTTP method overriding middleware
+ - [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging.
+
 ### Routing and Mounting
 
  - [mount](https://github.com/koajs/mount) - mount koa applications as middleware
@@ -31,14 +21,37 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [tower-route-name](https://github.com/TheHydroImpulse/tower-route-name) - `redirectTo` middleware, along with route name translation. (Works with `tower-route`).
  - [trie-router](https://github.com/koajs/trie-router) - Trie-based routing
  - [params](https://github.com/segmentio/koa-params) - Express style params support for koa-route.
+ - [koa-methodoverride](https://github.com/fundon/koa-method-override) - HTTP method overriding middleware
+ - [override-method](https://github.com/koajs/koa-override-method) - HTTP method override function
 
 ### File Serving
 
+ - [send](https://github.com/koajs/send) - a send file utility
+ - [sendfile](https://github.com/koajs/sendfile) - a barebone send file utility
  - [static](https://github.com/koajs/static) - static file serving middleware
+ - [file-server](https://github.com/koajs/file-server) - static file serving with additional features like etag and aliases
  - [static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
  - [spa](https://github.com/ktmud/koa-spa) - Single page app server build upon static-cache
  - [favicon](https://github.com/koajs/favicon) - bounce favicon requests with a 404
  - [koa-favi](https://github.com/Pana/koa-favi) - connect.favicon like middleware default use node logo
+
+### JSON and JSONP Responses
+
+ - [jsonp](https://github.com/kilianc/koa-jsonp) - streamable jsonp support
+ - [json-filter](https://github.com/koajs/json-filter) - json response filtering to reduce traffic
+ - [json-mask](https://github.com/nemtsov/koa-json-mask) - json response filtering to reduce traffic. Supports filtering at any depth
+ - [json](https://github.com/koajs/json) - pretty-printed json responses
+
+### Compression
+
+ - [compress](https://github.com/koajs/compress) - compression middleware
+ - [koa-gzip](https://github.com/fengmk2/koa-gzip) - gzip support for koa responses
+
+### HTTP Caching
+
+ - [koa-fresh](https://github.com/fengmk2/koa-fresh) - HTTP response freshness testing middleware base on [node-fresh](https://github.com/visionmedia/node-fresh).
+ - [etag](https://github.com/koajs/etag) - etag support for koa responses
+ - [conditional-get](https://github.com/koajs/conditional-get) - conditional GET support
 
 ### Authentication
 
@@ -56,6 +69,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
 ### Templating
 
+ - [koa-locals](https://github.com/fundon/koa-locals) - local variables for templates render
  - [koa-views](https://github.com/queckezz/koa-views) - Render your views with almost any templating engine
  - [koa-ejs](https://github.com/dead-horse/koa-ejs) - Focus on [ejs](https://github.com/visionmedia/ejs) and support full feature include `layout`, `filters`, `locals`, `include`.
  - [dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
@@ -100,10 +114,13 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [compose](https://github.com/koajs/compose) - compose several middleware into one
  - [Shen](https://github.com/cultofmetatron/Shen) - Shen is underscore for generators
  - [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa
- - [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging.
+
 
 ## Applications
 
 Application list using Koa.
 
  - [cnpmjs.org](http://cnpmjs.org/) - Private npm registry and web for Enterprise, base on koa, MySQL and Simple Store Service.
+ - [simgr](https://github.com/funraiseme/simgr-server) - Image proxy and resizing server
+ - [component-crawler](https://github.com/component/crawler.js) - `component.json` crawler
+ 
