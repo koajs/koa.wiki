@@ -9,6 +9,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [body](https://github.com/dlau/koa-body) - parse http request body
  - [koa-flash](https://github.com/rickharrison/koa-flash) - flash messages for koa-session
  - [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging.
+ - [hal-body](https://github.com/seznam/hal-body) - parse hal+json request body
 
 ### Routing and Mounting
 
