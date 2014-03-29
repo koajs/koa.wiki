@@ -15,6 +15,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [mount](https://github.com/koajs/mount) - mount koa applications as middleware
  - [route](https://github.com/koajs/route) - uber simple routing middleware
+ - [routing](https://github.com/ivpusic/koa-routing) - routing middleware
  - [router](https://github.com/alexmingoia/koa-router) - RESTful resource router
  - [rewrite](https://github.com/koajs/rewrite) - url rewriting middleware
  - [tower-router](https://github.com/tower/server-router) - Tower Router.
