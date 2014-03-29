@@ -126,3 +126,8 @@ Application list using Koa.
  - [simgr](https://github.com/funraiseme/simgr-server) - Image proxy and resizing server
  - [component-crawler](https://github.com/component/crawler.js) - `component.json` crawler
  
+## Frameworks
+
+Frameworks, boilerplates, and other starter kits using Koa.
+
+ - [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular.
