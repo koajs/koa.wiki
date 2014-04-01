@@ -88,6 +88,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 ### CSS Preprocessor
 
  - [koa-stylus](https://github.com/yosssi/koa-stylus) - Stylus middleware for Koa
+ - [koa-less](https://github.com/chosecz/koa-less) - LESS middleware for Koa
 
 ### Livereload
 
