@@ -84,6 +84,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [koa-pg](https://github.com/chilts/koa-pg) - Handle your Pg database connections automatically.
  - [rethinkdbdash](https://github.com/neumino/rethinkdbdash) - RethinkDB driver with promises and a connection pool.
+ - [component-koa](https://github.com/component/koa.js) - koa middleware for component builds
 
 ### CSS Preprocessor
 
@@ -126,7 +127,6 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 Application list using Koa.
 
  - [cnpmjs.org](http://cnpmjs.org/) - Private npm registry and web for Enterprise, base on koa, MySQL and Simple Store Service.
- - [simgr](https://github.com/funraiseme/simgr-server) - Image proxy and resizing server
  - [component-crawler](https://github.com/component/crawler.js) - `component.json` crawler
  
 ## Frameworks
@@ -134,3 +134,4 @@ Application list using Koa.
 Frameworks, boilerplates, and other starter kits using Koa.
 
  - [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular.
+ - [component-boilerplate-koa](https://github.com/component/boilerplate-koa) - component + koa boilerplate
