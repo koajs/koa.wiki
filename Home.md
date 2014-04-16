@@ -107,6 +107,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-log4js](https://github.com/Pana/koa-log4js) - log4js logger middleware for koa
  - [koa-request-id](https://github.com/segmentio/koa-request-id) - Add a request id
 
+### Metrics
+
+ - [statsd](https://github.com/koajs/statsd) - statsd integration
+
 ### Aggregates
 
   Aggregate modules make including common suites of middleware in your application(s) easier. This mimics the convenience of Connect's bundled middleware without forcing them on people.
