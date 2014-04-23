@@ -118,6 +118,11 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
   - [common](https://github.com/koajs/common) - mount, logger, response-time, static
 
+### i18n or L10n
+
+  - [koa-locale](https://github.com/fundon/koa-locale) - Get locale variable from query, subdomain, accept-languages or cookie   
+  - [koa-i18n](https://github.com/fundon/koa-i18n) - Lightweight simple translation middleware based on  i18n-2
+
 ## Utilities
 
   Misc utilities that are useful for Koa applications. Note that [co](https://github.com/visionmedia/co#yieldables) lets you `yield` a variety of types, so existing libraries using promises etc should work fine.
