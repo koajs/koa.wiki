@@ -13,7 +13,7 @@ app.use(function *(next) {
     yield next;
   } catch (err) {
     this.status = err.status || 500;
-    this.body = err.message || require('http').STATUS_CODES[this.status];
+    this.body = err.message;
     this.app.emit('error', err, this);
   }
 });
