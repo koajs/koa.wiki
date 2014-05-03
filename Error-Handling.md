@@ -8,22 +8,18 @@ In Express, you caught errors by adding an middleware with a `(err, req, res, ne
 In contrast, in koa you add a middleware that does `try { yield next }` as one of the first middleware. It is also recommended that you emit an error on the application itself for centralized error reporting, retaining the default behaviour in Koa.
 
 ```js
-app.use(function (next) {
-  return function* () {
-    try {
-      yield next;
-    } catch (err) {
-      this.status = err.status || 500;
-      this.body = err.message || require('http').STATUS_CODES[this.status];
-      this.app.emit('error', err, this);
-    }
+app.use(function *(next) {
+  try {
+    yield next;
+  } catch (err) {
+    this.status = err.status || 500;
+    this.body = err.message || require('http').STATUS_CODES[this.status];
+    this.app.emit('error', err, this);
   }
-})
+});
 
-app.use(function (next) {
-  return function* () {
-    throw new Error('some error');
-  }
+app.use(function *(next) {
+  throw new Error('some error');
 })
 ```
 
