@@ -71,6 +71,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [csrf](https://github.com/koajs/csrf) - CSRF tokens
  - [koa-sess](https://github.com/dead-horse/koa-session) - connect-like session middleware
  - [koa-redis](https://github.com/dead-horse/koa-redis) - redis session store base on `koa-sess`
+ - [koa-session-mongodb](https://github.com/aheckmann/koa-session-mongodb) - drop in replacement for koa-session
 
 ### Templating
 
