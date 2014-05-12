@@ -4,6 +4,8 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
  - [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware
+ - [better-ratelimit](https://github.com/tunnckoCore/koa-better-ratelimit) - like above. Add support for blackList, whiteList, `Retry-After` header, 429 status, in-memory store.
+ - [better-body](https://github.com/tunnckoCore/koa-better-body) - like `koa-body` and `koa-bodyparser` - more custom options, better implemetation. Based on `co-body`.
  - [qs](https://github.com/koajs/qs) - nested query string support
  - [cors](https://github.com/evert0n/koa-cors) - CORS middleware
  - [body](https://github.com/dlau/koa-body) - parse http request body
