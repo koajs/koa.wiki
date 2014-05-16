@@ -74,6 +74,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-sess](https://github.com/dead-horse/koa-session) - connect-like session middleware
  - [koa-redis](https://github.com/dead-horse/koa-redis) - redis session store base on `koa-sess`
  - [koa-session-mongodb](https://github.com/aheckmann/koa-session-mongodb) - drop in replacement for koa-session
+ - [koa-level](https://github.com/purposeindustries/koa-level) - LevelDB session store for `koa-sess`
 
 ### Templating
 
