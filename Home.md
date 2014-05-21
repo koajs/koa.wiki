@@ -136,6 +136,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [compose](https://github.com/koajs/compose) - compose several middleware into one
  - [Shen](https://github.com/cultofmetatron/Shen) - Shen is underscore for generators
  - [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa
+ - [koa-force-ssl](https://github.com/dotcypress/koa-force-ssl) - Middleware for force SSL
 
 
 ## Applications
