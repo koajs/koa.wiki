@@ -41,6 +41,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [favicon](https://github.com/koajs/favicon) - bounce favicon requests with a 404
  - [koa-favi](https://github.com/Pana/koa-favi) - connect.favicon like middleware default use node logo
  - [koa-broccoli](https://github.com/noazark/koa-broccoli) - a broccoli server (w/ livereload)
+ - [koa-combo](https://github.com/tjwudi/koa-combo) - combine your static files at serverside and reduce number of HTTP requests in a flexible way
 
 ### JSON and JSONP Responses
 
