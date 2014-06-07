@@ -1,19 +1,28 @@
-## Middleware 
+## Middleware
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
 
- - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
- - [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware
- - [better-ratelimit](https://github.com/tunnckoCore/koa-better-ratelimit) - support black/white lists, Retry-After header, 429 status, in-memory store.
- - [better-body](https://github.com/tunnckoCore/koa-better-body) - patch request body to Koa or Node, or either, add limits to json/form request
- - [qs](https://github.com/koajs/qs) - nested query string support
  - [cors](https://github.com/evert0n/koa-cors) - CORS middleware
- - [body](https://github.com/dlau/koa-body) - parse http request body
- - [koa-flash](https://github.com/rickharrison/koa-flash) - flash messages for koa-session
  - [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging.
- - [hal-body](https://github.com/seznam/hal-body) - parse hal+json request body
+ - [koa-force-ssl](https://github.com/dotcypress/koa-force-ssl) - Middleware for force SSL
+ - [cluster](https://github.com/koajs/cluster) - clustering and error handling utility
+ - [polyfills](https://github.com/polyfills/koa) - user-agent based polyfill bundle serving
+ 
+### Security
+
  - [koa-helmet](https://github.com/venables/koa-helmet) - security headers for koa
- - [koa-parse-json](https://github.com/madbence/koa-parse-json) - parse JSON request body
+
+### Body Parsing
+
+  - [body](https://github.com/dlau/koa-body) - parse http request body
+  - [hal-body](https://github.com/seznam/hal-body) - parse hal+json request body
+  - [koa-parse-json](https://github.com/madbence/koa-parse-json) - parse JSON request body
+  - [better-body](https://github.com/tunnckoCore/koa-better-body) - patch request body to Koa or Node, or either, add limits to json/form request
+
+### Rate Limiting
+
+  - [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware
+  - [better-ratelimit](https://github.com/tunnckoCore/koa-better-ratelimit) - support black/white lists, Retry-After header, 429 status, in-memory store.
 
 ### Routing and Mounting
 
@@ -29,19 +38,25 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [params](https://github.com/segmentio/koa-params) - Express style params support for koa-route.
  - [koa-methodoverride](https://github.com/fundon/koa-method-override) - HTTP method overriding middleware
  - [override-method](https://github.com/koajs/koa-override-method) - HTTP method override function
+ - [qs](https://github.com/koajs/qs) - nested query string support
 
 ### File Serving
 
  - [send](https://github.com/koajs/send) - a send file utility
  - [sendfile](https://github.com/koajs/sendfile) - a barebone send file utility
  - [static](https://github.com/koajs/static) - static file serving middleware
- - [file-server](https://github.com/koajs/file-server) - static file serving with additional features like etag and aliases
+ - [file-server](https://github.com/koajs/file-server) - static file serving with additional features like etag and SPDY Push support
  - [static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory
  - [spa](https://github.com/ktmud/koa-spa) - Single page app server build upon static-cache
  - [favicon](https://github.com/koajs/favicon) - bounce favicon requests with a 404
  - [koa-favi](https://github.com/Pana/koa-favi) - connect.favicon like middleware default use node logo
  - [koa-broccoli](https://github.com/noazark/koa-broccoli) - a broccoli server (w/ livereload)
  - [koa-combo](https://github.com/tjwudi/koa-combo) - combine your static files at serverside and reduce number of HTTP requests in a flexible way
+
+### SPDY
+
+  - [spdy-push](https://github.com/koajs/spdy-push) - SPDY Push helper
+  - [file-server](https://github.com/koajs/file-server) - static file serving with additional features like etag and SPDY Push support
 
 ### JSON and JSONP Responses
 
@@ -54,13 +69,15 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 ### Compression
 
  - [compress](https://github.com/koajs/compress) - compression middleware
+ - [compressor](https://github.com/koajs/compressor) - SPDY/HTTP2 compression middleware (always gzips)
  - [koa-gzip](https://github.com/fengmk2/koa-gzip) - gzip support for koa responses
 
-### HTTP Caching
+### Caching
 
  - [koa-fresh](https://github.com/fengmk2/koa-fresh) - HTTP response freshness testing middleware base on [node-fresh](https://github.com/visionmedia/node-fresh).
  - [etag](https://github.com/koajs/etag) - etag support for koa responses
  - [conditional-get](https://github.com/koajs/conditional-get) - conditional GET support
+ - [cash](https://github.com/koajs/cash) - response caching
 
 ### Authentication
 
@@ -79,6 +96,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-session-mongodb](https://github.com/aheckmann/koa-session-mongodb) - drop in replacement for koa-session based on Object.observe
  - [koa-mongodb-session](https://github.com/aheckmann/koa-mongodb-session) yieldable mongodb session modifications
  - [koa-level](https://github.com/purposeindustries/koa-level) - LevelDB session store for `koa-sess`
+ - [koa-flash](https://github.com/rickharrison/koa-flash) - flash messages for koa-session
 
 ### Templating
 
@@ -86,7 +104,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-views](https://github.com/queckezz/koa-views) - Render your views with almost any templating engine
  - [koa-ejs](https://github.com/dead-horse/koa-ejs) - Focus on [ejs](https://github.com/visionmedia/ejs) and support full feature include `layout`, `filters`, `locals`, `include`.
  - [dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
- - [tower-view](https://github.com/tower/view) - DOM-based templating engine. 
+ - [tower-view](https://github.com/tower/view) - DOM-based templating engine.
  - [koa-swig](https://github.com/fundon/koa-swig) - Focus on [swig](http://paularmstrong.github.io/swig/), support tags, filters, and extensions.
  - [koa-hbs](https://github.com/jwilm/koa-hbs/) - Express-style Handlebars view rendering.
 
@@ -103,7 +121,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
 ### Livereload
 
- - [koa-livereload](https://github.com/yosuke-furukawa/koa-livereload) - koa middleware for adding livereload.js 
+ - [koa-livereload](https://github.com/yosuke-furukawa/koa-livereload) - koa middleware for adding livereload.js
 
 ### Error reporting
 
@@ -117,20 +135,16 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-log4js](https://github.com/Pana/koa-log4js) - log4js logger middleware for koa
  - [koa-request-id](https://github.com/segmentio/koa-request-id) - Add a request id
  - [koa-bunyan](https://github.com/ivpusic/koa-bunyan) - Using node-bunyan as koa logging middleware
+ - [json-error](https://github.com/koajs/json-error) - error handler for pure-JSON apps
 
 ### Metrics
 
  - [statsd](https://github.com/koajs/statsd) - statsd integration
-
-### Aggregates
-
-  Aggregate modules make including common suites of middleware in your application(s) easier. This mimics the convenience of Connect's bundled middleware without forcing them on people.
-
-  - [common](https://github.com/koajs/common) - mount, logger, response-time, static
+ - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
 
 ### i18n or L10n
 
-  - [koa-locale](https://github.com/fundon/koa-locale) - Get locale variable from query, subdomain, accept-languages or cookie   
+  - [koa-locale](https://github.com/fundon/koa-locale) - Get locale variable from query, subdomain, accept-languages or cookie
   - [koa-i18n](https://github.com/fundon/koa-i18n) - Lightweight simple translation middleware based on  i18n-2
 
 ## Utilities
@@ -140,8 +154,12 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [compose](https://github.com/koajs/compose) - compose several middleware into one
  - [Shen](https://github.com/cultofmetatron/Shen) - Shen is underscore for generators
  - [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa
- - [koa-force-ssl](https://github.com/dotcypress/koa-force-ssl) - Middleware for force SSL
 
+### Aggregates
+
+  Aggregate modules make including common suites of middleware in your application(s) easier. This mimics the convenience of Connect's bundled middleware without forcing them on people.
+
+  - [common](https://github.com/koajs/common) - mount, logger, response-time, static
 
 ## Applications
 
@@ -149,7 +167,7 @@ Application list using Koa.
 
  - [cnpmjs.org](http://cnpmjs.org/) - Private npm registry and web for Enterprise, base on koa, MySQL and Simple Store Service.
  - [component-crawler](https://github.com/component/crawler.js) - `component.json` crawler
- 
+
 ## Frameworks
 
 Frameworks, boilerplates, and other starter kits using Koa.
