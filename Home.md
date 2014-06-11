@@ -18,6 +18,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   - [hal-body](https://github.com/seznam/hal-body) - parse hal+json request body
   - [koa-parse-json](https://github.com/madbence/koa-parse-json) - parse JSON request body
   - [better-body](https://github.com/tunnckoCore/koa-better-body) - patch request body to Koa or Node, or either, add limits to json/form request
+  - [koa-body-parser](https://github.com/thomseddon/koa-body-parser) - parse request body into context.request.body (using co-body) like the express body parser
 
 ### Rate Limiting
 
