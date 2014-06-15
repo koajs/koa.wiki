@@ -37,6 +37,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [params](https://github.com/segmentio/koa-params) - Express style params support for koa-route.
  - [koa-methodoverride](https://github.com/fundon/koa-method-override) - HTTP method overriding middleware
  - [override-method](https://github.com/koajs/koa-override-method) - HTTP method override function
+ - [koa-overwrite](https://github.com/bodokaiser/koa-overwrite) - Overwrites `request.method` with forms `_method`.
  - [qs](https://github.com/koajs/qs) - nested query string support
 
 ### File Serving
