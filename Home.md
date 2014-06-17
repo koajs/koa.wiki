@@ -2,6 +2,8 @@
 
 Frameworks, boilerplates, and other starter kits using Koa.
 
+ - [api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate
+ - [koala](https://github.com/koajs/koala) - a more feature-rich version of Koa, including many middleware and utilities
  - [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular.
  - [component-boilerplate-koa](https://github.com/component/boilerplate-koa) - component + koa boilerplate
  - [opinion](https://github.com/Empeeric/opinion) - Koa, and some modules so you can just start building
