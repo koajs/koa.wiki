@@ -1,3 +1,11 @@
+## Frameworks
+
+Frameworks, boilerplates, and other starter kits using Koa.
+
+ - [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular.
+ - [component-boilerplate-koa](https://github.com/component/boilerplate-koa) - component + koa boilerplate
+ - [opinion](https://github.com/Empeeric/opinion) - Koa, and some modules so you can just start building
+
 ## Middleware
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
@@ -161,6 +169,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   Aggregate modules make including common suites of middleware in your application(s) easier. This mimics the convenience of Connect's bundled middleware without forcing them on people.
 
   - [common](https://github.com/koajs/common) - mount, logger, response-time, static
+  - [opinion](https://github.com/Empeeric/opinion) - my opinion on what's needed to get started
 
 ## Applications
 
@@ -168,10 +177,3 @@ Application list using Koa.
 
  - [cnpmjs.org](http://cnpmjs.org/) - Private npm registry and web for Enterprise, base on koa, MySQL and Simple Store Service.
  - [component-crawler](https://github.com/component/crawler.js) - `component.json` crawler
-
-## Frameworks
-
-Frameworks, boilerplates, and other starter kits using Koa.
-
- - [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular.
- - [component-boilerplate-koa](https://github.com/component/boilerplate-koa) - component + koa boilerplate
