@@ -7,6 +7,7 @@ Frameworks, boilerplates, and other starter kits using Koa.
  - [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular.
  - [component-boilerplate-koa](https://github.com/component/boilerplate-koa) - component + koa boilerplate
  - [opinion](https://github.com/Empeeric/opinion) - Koa, and some modules so you can just start building
+ - [koa-mvc](https://github.com/gusnips/node-koa-mvc) - Opinionated and minimalist MVC generator
 
 ## Middleware
 
@@ -138,6 +139,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [error](https://github.com/koajs/error) - text, json, html error responses with swig template support
  - [http-assert](https://github.com/eivindfjeldstad/http-assert) - assert with status codes
+ - [error-ejs](https://github.com/gusnips/koa-error-ejs) text, json, html error responses with ejs template support
 
 ### Logging
 
