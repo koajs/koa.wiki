@@ -30,6 +30,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   - [koa-parse-json](https://github.com/madbence/koa-parse-json) - parse JSON request body
   - [better-body](https://github.com/tunnckoCore/koa-better-body) - a http request parser with support for `urlencoded`, `multipart` and `json` bodies!
   - [koa-body-parser](https://github.com/thomseddon/koa-body-parser) - parse request body into context.request.body (using co-body) like the express body parser
+  - [koa-bodyparser](https://github.com/koajs/body-parser) - a body parser for koa, base on co-body
 
 ### Rate Limiting
 
