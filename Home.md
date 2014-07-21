@@ -32,6 +32,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   - [koa-body-parser](https://github.com/thomseddon/koa-body-parser) - parse request body into context.request.body (using co-body) like the express body parser
   - [koa-bodyparser](https://github.com/koajs/body-parser) - a body parser for koa, base on co-body
 
+### Parameter Validation
+
+  - [koa-scheme](https://github.com/MangroveTech/koa-scheme) - parameter validation middleware for koa
+
 ### Rate Limiting
 
   - [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware
