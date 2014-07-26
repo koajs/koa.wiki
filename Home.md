@@ -48,7 +48,6 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [routing](https://github.com/ivpusic/koa-routing) - routing middleware
  - [router](https://github.com/alexmingoia/koa-router) - RESTful resource router
  - [rewrite](https://github.com/koajs/rewrite) - url rewriting middleware
- - [tower-route-name](https://github.com/TheHydroImpulse/tower-route-name) - `redirectTo` middleware, along with route name translation. (Works with `tower-route`).
  - [trie-router](https://github.com/koajs/trie-router) - Trie-based routing
  - [params](https://github.com/segmentio/koa-params) - Express style params support for koa-route.
  - [koa-methodoverride](https://github.com/fundon/koa-method-override) - HTTP method overriding middleware
