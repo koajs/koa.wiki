@@ -152,6 +152,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-request-id](https://github.com/segmentio/koa-request-id) - Add a request id
  - [koa-bunyan](https://github.com/ivpusic/koa-bunyan) - Using node-bunyan as koa logging middleware
  - [json-error](https://github.com/koajs/json-error) - error handler for pure-JSON apps
+ - [koa-json-logger](https://github.com/rudijs/koa-json-logger) - uncaught downstream error JSON logger
 
 ### Metrics
 
