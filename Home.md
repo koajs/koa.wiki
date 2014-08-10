@@ -22,6 +22,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 ### Security
 
  - [koa-helmet](https://github.com/venables/koa-helmet) - security headers for koa
+ - [koa-ip](https://github.com/MangroveTech/koa-ip) - Ip filter middleware for koa, support whitelist and blacklist
 
 ### Body Parsing
 
@@ -36,6 +37,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
   - [koa-validate](https://github.com/RocksonZeta/koa-validate) - parameter validate middleware for koa
   - [koa-scheme](https://github.com/MangroveTech/koa-scheme) - parameter validation middleware for koa
+
 ### Rate Limiting
 
   - [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware
@@ -125,6 +127,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 ### Services
 
  - [koa-pg](https://github.com/chilts/koa-pg) - Handle your Pg database connections automatically.
+ - [koa-mongo](https://github.com/MangroveTech/koa-mongo) - MongoDB middleware for koa, support connection pool.
  - [rethinkdbdash](https://github.com/neumino/rethinkdbdash) - RethinkDB driver with promises and a connection pool.
  - [component-koa](https://github.com/component/koa.js) - koa middleware for component builds
 
