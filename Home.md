@@ -174,6 +174,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [compose](https://github.com/koajs/compose) - compose several middleware into one
  - [Shen](https://github.com/cultofmetatron/Shen) - Shen is underscore for generators
  - [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa
+ - [cofy](https://github.com/RocksonZeta/cofy) - enable your class or object or function to have yield ability in co.
 
 ### Aggregates
 
