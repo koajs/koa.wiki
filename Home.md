@@ -102,6 +102,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   - [koa-passport](https://github.com/rkusa/koa-passport) - Passport middleware for Koa
   - [koa-jwt](https://github.com/stiang/koa-jwt) - JWT (JSON Web Tokens) verification
   - [koa-user](https://github.com/chunpu/koa-user) - simple user module with tokens
+  - [koa-statelessauth](https://github.com/jchannon/koa-statelessauth) - custom validation based on `Authorization` header
 
 ### Sessions
 
