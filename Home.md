@@ -125,6 +125,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
  - [koa-swig](https://github.com/fundon/koa-swig) - Focus on [swig](http://paularmstrong.github.io/swig/), support tags, filters, and extensions.
  - [koa-hbs](https://github.com/jwilm/koa-hbs/) - Express-style Handlebars view rendering.
+ - [koa-jade](https://github.com/chrisyip/koa-jade) - Focus on [Jade](http://jade-lang.com)
 
 ### Services
 
