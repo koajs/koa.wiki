@@ -8,6 +8,7 @@ Frameworks, boilerplates, and other starter kits using Koa.
  - [component-boilerplate-koa](https://github.com/component/boilerplate-koa) - component + koa boilerplate
  - [opinion](https://github.com/Empeeric/opinion) - Koa, and some modules so you can just start building
  - [koa-mvc](https://github.com/gusnips/node-koa-mvc) - Opinionated and minimalist MVC generator
+ - [surface](https://github.com/zedgu/surface) - A tiny middleware of RESTful API for koa
 
 ## Middleware
 
