@@ -58,6 +58,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [qs](https://github.com/koajs/qs) - nested query string support
  - [kroute](https://github.com/blakeembrey/kroute) - Simple, self-contained koa routes and applications
 -  [koa-dispatch](https://github.com/mojn/koa-dispatch) - Hybrid Koa router with multiple handlers and param support.
+ - [koa-barista](https://github.com/sbani/koa-barista) - routing middleware based on the strong barista router.
 
 ### File Serving
 
