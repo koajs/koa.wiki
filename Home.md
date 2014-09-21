@@ -130,6 +130,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-swig](https://github.com/fundon/koa-swig) - Focus on [swig](http://paularmstrong.github.io/swig/), support tags, filters, and extensions.
  - [koa-hbs](https://github.com/jwilm/koa-hbs/) - Express-style Handlebars view rendering.
  - [koa-jade](https://github.com/chrisyip/koa-jade) - Focus on [Jade](http://jade-lang.com)
+ - [koa-handlebars](https://github.com/dominicbarnes/koa-handlebars) - [Handlebars](http://handlebarsjs.com/) view rendering
 
 ### Services
 
