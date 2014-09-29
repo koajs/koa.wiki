@@ -180,6 +180,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
   Misc utilities that are useful for Koa applications. Note that [co](https://github.com/visionmedia/co#yieldables) lets you `yield` a variety of types, so existing libraries using promises etc should work fine.
 
+ - [co-punch](https://github.com/RocksonZeta/co-punch) - Punch old libraries!
  - [cofy](https://github.com/RocksonZeta/cofy) - Cofy is a bridge connecting callback style object to sequential style in [co](https://github.com/visionmedia/co) or [koa](https://github.com/koajs/koa) environment with one punch.
  - [compose](https://github.com/koajs/compose) - compose several middleware into one
  - [Shen](https://github.com/cultofmetatron/Shen) - Shen is underscore for generators
