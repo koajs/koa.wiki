@@ -9,7 +9,7 @@ Frameworks, boilerplates, and other starter kits using Koa.
  - [opinion](https://github.com/Empeeric/opinion) - Koa, and some modules so you can just start building
  - [koa-mvc](https://github.com/gusnips/node-koa-mvc) - Opinionated and minimalist MVC generator
  - [surface](https://github.com/zedgu/surface) - A tiny middleware of RESTful API for koa
- - [koanect](https://github.com/zillow-oc/Koanect) - A bare minimum nodejs framework based on Koa that allows your web app to run standalone or to be packaged and included in other web apps.
+ - [koanect](https://github.com/zillow-oc/Koanect) - A bare minimum framework that allows your web app to run standalone or to be packaged and included in other koanect apps.
 
 ## Middleware
 
