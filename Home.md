@@ -137,6 +137,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [koa-pg](https://github.com/chilts/koa-pg) - Handle your Pg database connections automatically.
  - [koa-mongo](https://github.com/MangroveTech/koa-mongo) - MongoDB middleware for koa, support connection pool.
+ - [koa-redis-pool](https://github.com/MangroveTech/koa-redis-pool) - Redis middleware for koa, support connection pool.
  - [rethinkdbdash](https://github.com/neumino/rethinkdbdash) - RethinkDB driver with promises and a connection pool.
  - [component-koa](https://github.com/component/koa.js) - koa middleware for component builds
 
