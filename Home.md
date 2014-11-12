@@ -10,6 +10,7 @@ Frameworks, boilerplates, and other starter kits using Koa.
  - [koa-mvc](https://github.com/gusnips/node-koa-mvc) - Opinionated and minimalist MVC generator
  - [surface](https://github.com/zedgu/surface) - A tiny middleware of RESTful API for koa
  - [koanect](https://github.com/zillow-oc/Koanect) - A bare minimum framework that allows your web app to run standalone or to be packaged and included in other koanect apps.
+ - [roo](http://github.com/lapwinglabs/roo) – jump-start your web app with a thin layer on top of koa to reduce initial boilerplate
 
 ## Middleware
 
