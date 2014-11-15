@@ -96,6 +96,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [compressor](https://github.com/koajs/compressor) - SPDY/HTTP2 compression middleware (always gzips)
  - [koa-gzip](https://github.com/fengmk2/koa-gzip) - gzip support for koa responses
  - [koa-minify](https://github.com/coderaiser/koa-minify) - minify middleware for js, css, html and img.
+ - [koa-uglify2](https://github.com/grayleonard/koa-uglify2) - uglify middleware for js with caching
 
 ### Caching
 
