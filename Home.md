@@ -176,6 +176,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
  - [statsd](https://github.com/koajs/statsd) - statsd integration
  - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
+ - [koa-ping](https://github.com/AlexeyKhristov/koa-ping) - ping and health route for app status check
 
 ### i18n or L10n
 
