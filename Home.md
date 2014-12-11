@@ -63,6 +63,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 -  [koa-dispatch](https://github.com/mojn/koa-dispatch) - Hybrid Koa router with multiple handlers and param support.
  - [koa-barista](https://github.com/sbani/koa-barista) - routing middleware based on the strong barista router.
  - [koa-joi-router](https://github.com/pebble/koa-joi-router) - Configurable, input and output validated routing for koa
+ - [koa-version](https://github.com/MangroveTech/koa-version) - Mounting app by version to different router.
 
 ### File Serving
 
