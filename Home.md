@@ -137,6 +137,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-hbs](https://github.com/jwilm/koa-hbs/) - Express-style Handlebars view rendering.
  - [koa-jade](https://github.com/chrisyip/koa-jade) - Focus on [Jade](http://jade-lang.com)
  - [koa-handlebars](https://github.com/dominicbarnes/koa-handlebars) - [Handlebars](http://handlebarsjs.com/) view rendering
+ - [koajs-nunjucks](https://github.com/Faeson/koajs-nunjucks) - [Nunjucks](http://mozilla.github.io/nunjucks/) view rendering
 
 ### Services
 
