@@ -53,6 +53,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [route](https://github.com/koajs/route) - uber simple routing middleware
  - [routing](https://github.com/ivpusic/koa-routing) - routing middleware
  - [router](https://github.com/alexmingoia/koa-router) - RESTful resource router
+ - [koa-frouter](https://github.com/MangroveTech/koa-frouter) - File as `path`
  - [rewrite](https://github.com/koajs/rewrite) - url rewriting middleware
  - [trie-router](https://github.com/koajs/trie-router) - Trie-based routing
  - [params](https://github.com/segmentio/koa-params) - Express style params support for koa-route.
