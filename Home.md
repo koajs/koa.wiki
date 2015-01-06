@@ -17,6 +17,7 @@ Frameworks, boilerplates, and other starter kits using Koa.
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
 
+ - [grant](https://github.com/simov/grant) - OAuth middleware
  - [cors](https://github.com/evert0n/koa-cors) - CORS middleware
  - [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging.
  - [koa-force-ssl](https://github.com/dotcypress/koa-force-ssl) - Middleware for force SSL
