@@ -48,6 +48,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   - [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware
   - [better-ratelimit](https://github.com/tunnckoCore/koa-better-ratelimit) - support black/white lists, Retry-After header, 429 status, in-memory store.
 
+### Vhost
+
+  - [vhost](https://github.com/JiangJie/koa-vhost) - vhost middleware
+
 ### Routing and Mounting
 
  - [mount](https://github.com/koajs/mount) - mount koa applications as middleware
