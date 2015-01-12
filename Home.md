@@ -225,3 +225,7 @@ Application list using Koa.
 ## Screencasts
 
 - [Koajs Quickstart Guide](http://knowthen.com/episode-3-koajs-quickstart-guide/)
+- [Koa Introduction @ PluralSight](http://www.pluralsight.com/courses/description/javascript-koa-introduction) *PAID*
+- [Koa Introduction](https://www.youtube.com/watch?v=egLUa6urd6I)
+- [Installing Koa Js - a tutorial through failures](https://www.youtube.com/watch?v=fU7Vn30xcGw)
+- [Creating a simple HTTP CRUD API with Koa](https://www.youtube.com/watch?v=aTTjednotGQ)
