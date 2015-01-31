@@ -156,6 +156,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-redisy](https://github.com/zorceta/koa-redisy) koa wrapper for co-redis, which is a wrapper for node-redis
  - [rethinkdbdash](https://github.com/neumino/rethinkdbdash) - RethinkDB driver with promises and a connection pool.
  - [component-koa](https://github.com/component/koa.js) - koa middleware for component builds
+ - [koa-pagination](https://github.com/seegno/koa-pagination) - Handle [Range Pagination Headers](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html) using `Range` & `Content-Range` entity-headers.
 
 ### CSS Preprocessor
 
