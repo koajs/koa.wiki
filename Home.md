@@ -232,3 +232,4 @@ Application list using Koa.
 - [Koa Introduction](https://www.youtube.com/watch?v=egLUa6urd6I)
 - [Installing Koa Js - a tutorial through failures](https://www.youtube.com/watch?v=fU7Vn30xcGw)
 - [Creating a simple HTTP CRUD API with Koa](https://www.youtube.com/watch?v=aTTjednotGQ)
+- [Get started with koa.js](https://medium.com/@ix/get-started-with-koa-js-2269b37567cf)
