@@ -192,6 +192,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [response-time](https://github.com/koajs/response-time) - x-response-time header field middleware
  - [koa-ping](https://github.com/AlexeyKhristov/koa-ping) - ping and health route for app status check
 
+### Analytics
+ 
+ - [koa-analytics](https://github.com/stevenmiller888/koa-analytics) - easily add analytics to your koa app
+
 ### i18n or L10n
 
   - [koa-locale](https://github.com/fundon/koa-locale) - Get locale variable from query, subdomain, accept-languages or cookie
