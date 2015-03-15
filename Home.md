@@ -140,6 +140,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-locals](https://github.com/fundon/koa-locals) - local variables for templates render
  - [koa-views](https://github.com/queckezz/koa-views) - Render your views with almost any templating engine
  - [koa-ejs](https://github.com/dead-horse/koa-ejs) - Focus on [ejs](https://github.com/visionmedia/ejs) and support full feature include `layout`, `filters`, `locals`, `include`.
+ - [co-ejs](https://github.com/nswbmw/co-ejs) - koa ejs view render middleware.
  - [dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
  - [koa-swig](https://github.com/fundon/koa-swig) - Focus on [swig](http://paularmstrong.github.io/swig/), support tags, filters, and extensions.
  - [koa-swig-render](https://github.com/JiangJie/koa-swig-render) - Focus on [swig](http://paularmstrong.github.io/swig/), used as a middleware.
