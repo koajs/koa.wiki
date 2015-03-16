@@ -187,6 +187,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [json-error](https://github.com/koajs/json-error) - error handler for pure-JSON apps
  - [koa-json-logger](https://github.com/rudijs/koa-json-logger) - HTTP Request/Response/Error JSON format logger
  - [koa-logger2](https://github.com/TomRoSystems/koa-logger2) - Apache like (combined) logging for koajs
+ - [koa-sentry](https://github.com/poying/koa-sentry) - Koa middleware for Sentry logging platform
 
 ### Metrics
 
