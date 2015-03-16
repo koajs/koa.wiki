@@ -12,6 +12,7 @@ Frameworks, boilerplates, and other starter kits using Koa.
  - [koanect](https://github.com/zillow-oc/Koanect) - A bare minimum framework that allows your web app to run standalone or to be packaged and included in other koanect apps.
  - [roo](http://github.com/lapwinglabs/roo) – jump-start your web app with a thin layer on top of koa to reduce initial boilerplate
  - [resourced](https://github.com/colin-jack/resourced) - A resource-oriented DSL for configuring koa.
+ - [kona](https://github.com/jbielick/kona) - a modular MVC framework and middleware stack built on koa
 
 ## Middleware
 
