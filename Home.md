@@ -115,6 +115,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [etag](https://github.com/koajs/etag) - etag support for koa responses
  - [conditional-get](https://github.com/koajs/conditional-get) - conditional GET support
  - [cash](https://github.com/koajs/cash) - response caching
+ - [koa-router-cache](https://github.com/nswbmw/koa-router-cache) - Router cache middleware for koa.
 
 ### Authentication
 
