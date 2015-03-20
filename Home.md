@@ -184,7 +184,8 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [error](https://github.com/koajs/error) - text, json, html error responses with swig template support
  - [errorhandler](https://github.com/nswbmw/koa-errorhandler) - Error handler middleware for koa.
  - [http-assert](https://github.com/eivindfjeldstad/http-assert) - assert with status codes
- - [error-ejs](https://github.com/gusnips/koa-error-ejs) text, json, html error responses with ejs template support
+ - [error-ejs](https://github.com/gusnips/koa-error-ejs) - text, json, html error responses with ejs template support
+ - [koa-notifier](https://github.com/nswbmw/koa-notifier) - Wrap `node-notifier` for koa, cute for test. 
 
 ### Logging
 
