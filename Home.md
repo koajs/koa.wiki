@@ -1,4 +1,8 @@
-## [Documentation](http://koajs.in/) A complete, easy to viewed Koa documentation
+## Documentation
+
+Third party documentation and posts
+ 
+ - [Koajs.in](http://koajs.in/doc) A complete, easy to viewed Koa documentation
 
 ## Frameworks
 
