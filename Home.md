@@ -199,6 +199,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-json-logger](https://github.com/rudijs/koa-json-logger) - HTTP Request/Response/Error JSON format logger
  - [koa-logger2](https://github.com/TomRoSystems/koa-logger2) - Apache like (combined) logging for koajs
  - [koa-sentry](https://github.com/poying/koa-sentry) - Koa middleware for Sentry logging platform
+ - [koa-morgan](https://github.com/koa-modules/morgan) - Morgan for koa
 
 ### Metrics
 
