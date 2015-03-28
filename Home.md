@@ -70,7 +70,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [rewrite](https://github.com/koajs/rewrite) - url rewriting middleware
  - [trie-router](https://github.com/koajs/trie-router) - Trie-based routing
  - [params](https://github.com/segmentio/koa-params) - Express style params support for koa-route.
- - [koa-methodoverride](https://github.com/fundon/koa-method-override) - HTTP method overriding middleware
+ - [koa-methodoverride](https://github.com/koa-modules/methodoverride) - HTTP method overriding middleware
  - [koa-overwrite](https://github.com/bodokaiser/koa-overwrite) - Overwrites `request.method` with forms `_method`.
  - [qs](https://github.com/koajs/qs) - nested query string support
  - [kroute](https://github.com/blakeembrey/kroute) - Simple, self-contained koa routes and applications
@@ -146,12 +146,12 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
 ### Templating
 
- - [koa-locals](https://github.com/fundon/koa-locals) - local variables for templates render
+ - ~~[koa-locals](https://github.com/koa-modules/locals) - local variables for templates render~~, use of `ctx.state` instead of `ctx.locals`
  - [koa-views](https://github.com/queckezz/koa-views) - Render your views with almost any templating engine
  - [koa-ejs](https://github.com/dead-horse/koa-ejs) - Focus on [ejs](https://github.com/visionmedia/ejs) and support full feature include `layout`, `filters`, `locals`, `include`.
  - [co-ejs](https://github.com/nswbmw/co-ejs) - koa ejs view render middleware.
  - [dom](https://github.com/juliangruber/koa-dom) - server-side dom templating
- - [koa-swig](https://github.com/fundon/koa-swig) - Focus on [swig](http://paularmstrong.github.io/swig/), support tags, filters, and extensions.
+ - [koa-swig](https://github.com/koa-modules/swig) - Focus on [swig](http://paularmstrong.github.io/swig/), support tags, filters, and extensions.
  - [koa-swig-render](https://github.com/JiangJie/koa-swig-render) - Focus on [swig](http://paularmstrong.github.io/swig/), used as a middleware.
  - [koa-hbs](https://github.com/jwilm/koa-hbs/) - Express-style Handlebars view rendering.
  - [koa-jade](https://github.com/chrisyip/koa-jade) - Focus on [Jade](http://jade-lang.com)
@@ -212,8 +212,8 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
 ### i18n or L10n
 
-  - [koa-locale](https://github.com/fundon/koa-locale) - Get locale variable from query, subdomain, accept-languages or cookie
-  - [koa-i18n](https://github.com/fundon/koa-i18n) - Lightweight simple translation middleware based on  i18n-2
+  - [koa-locale](https://github.com/koa-modules/locale) - Get locale variable from query, subdomain, accept-languages or cookie
+  - [koa-i18n](https://github.com/koa-modules/i18n) - Lightweight simple translation middleware based on  i18n-2
 
 ## Utilities
 
