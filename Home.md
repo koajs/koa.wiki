@@ -50,7 +50,6 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
   - [koa-validate](https://github.com/RocksonZeta/koa-validate) - parameter validate middleware for koa
   - [koa-scheme](https://github.com/MangroveTech/koa-scheme) - parameter validation middleware for koa
-  - [koa-prove](https://github.com/DylanPiercey/koa-prove) - parameter validation middleware for koa
 
 ### Rate Limiting
 
