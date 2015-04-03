@@ -45,6 +45,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   - [better-body](https://github.com/tunnckoCore/koa-better-body) - a http request parser with support for `urlencoded`, `multipart` and `json` bodies!
   - [koa-body-parser](https://github.com/thomseddon/koa-body-parser) - parse request body into context.request.body (using co-body) like the express body parser
   - [koa-bodyparser](https://github.com/koajs/body-parser) - a body parser for koa, base on co-body
+  - [koa-multer](https://github.com/koa-modules/multer) - handling multipart/form-data for koa
 
 ### Parameter Validation
 
@@ -93,6 +94,8 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-broccoli](https://github.com/noazark/koa-broccoli) - a broccoli server (w/ livereload)
  - [koa-combo](https://github.com/tjwudi/koa-combo) - combine your static files at serverside and reduce number of HTTP requests in a flexible way
  - [koa-watchify](https://github.com/yoshuawuyts/koa-watchify) - Wraps a browserify or watchify instance into a koa middleware
+ - [koa-serve-static](https://github.com/koa-modules/serve-static) - Serve static files, based on Express's serve-static
+ - [koa-serve-list](https://github.com/koa-modules/serve-list) - Serve directory listings for koa, based on Express's serve-index
 
 ### SPDY
 
