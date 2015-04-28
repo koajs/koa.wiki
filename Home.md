@@ -20,6 +20,7 @@ Frameworks, boilerplates, and other starter kits using Koa.
  - [resourced](https://github.com/colin-jack/resourced) - A resource-oriented DSL for configuring koa.
  - [kona](https://github.com/jbielick/kona) - a modular MVC framework and middleware stack built on koa
  - [trek](https://github.com/trekjs/trek) - Next generation full-stack JavaScript open source solution, based on Koa.
+ - [kaio](https://github.com/enten/kaio) - A minimalist middleware to get started faster with Koa.
 
 ## Middleware
 
