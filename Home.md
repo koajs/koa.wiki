@@ -178,6 +178,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - [koa-less](https://github.com/chosecz/koa-less) - LESS middleware for Koa
  - [koa-lessie](https://github.com/bodokaiser/koa-lessie) - LESS middleware (lighter implementation)
  - [koa-myth](https://github.com/yoshuawuyts/koa-myth) - Wraps a myth or rework instance into a koa middleware
+ - [koa-scss](https://github.com/adamkdean/koa-scss) - SCSS middleware for Koa
 
 ### Livereload
 
