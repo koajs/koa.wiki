@@ -21,6 +21,7 @@ Frameworks, boilerplates, and other starter kits using Koa.
  - [kona](https://github.com/jbielick/kona) - a modular MVC framework and middleware stack built on koa
  - [trek](https://github.com/trekjs/trek) - Next generation full-stack JavaScript open source solution, based on Koa.
  - [kaio](https://github.com/enten/kaio) - A minimalist middleware to get started faster with Koa.
+ - [koa-starter](https://github.com/justmyfreak/koa-starter) - A simple Koajs application starter template that includes controller, router, and view.
 
 ## Middleware
 
