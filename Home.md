@@ -77,7 +77,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - ![](https://img.shields.io/npm/dm/koa-overwrite.svg?style=flat-square) [koa-overwrite](https://github.com/bodokaiser/koa-overwrite) - Overwrites `request.method` with forms `_method`.
  - ![](https://img.shields.io/npm/dm/koa-qs.svg?style=flat-square) [koa-qs](https://github.com/koajs/qs) - nested query string support
  - ![](https://img.shields.io/npm/dm/kroute.svg?style=flat-square) [kroute](https://github.com/blakeembrey/kroute) - Simple, self-contained koa routes and applications
-- ![](https://img.shields.io/npm/dm/[koa-dispatch.svg?style=flat-square) [koa-dispatch](https://github.com/mojn/koa-dispatch) - Hybrid Koa router with multiple handlers and param support.
+ - ![](https://img.shields.io/npm/dm/koa-dispatch.svg?style=flat-square) [koa-dispatch](https://github.com/mojn/koa-dispatch) - Hybrid Koa router with multiple handlers and param support.
  - ![](https://img.shields.io/npm/dm/koa-barista.svg?style=flat-square) [koa-barista](https://github.com/sbani/koa-barista) - routing middleware based on the strong barista router.
  - ![](https://img.shields.io/npm/dm/koa-joi-router.svg?style=flat-square) [koa-joi-router](https://github.com/pebble/koa-joi-router) - Configurable, input and output validated routing for koa
  - ![](https://img.shields.io/npm/dm/koa-version.svg?style=flat-square) [koa-version](https://github.com/MangroveTech/koa-version) - Mounting app by version to different router.
