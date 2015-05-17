@@ -206,6 +206,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
  - ![](https://img.shields.io/npm/dm/koa-logger2.svg?style=flat-square) [koa-logger2](https://github.com/TomRoSystems/koa-logger2) - Apache like (combined) logging for koajs
  - ![](https://img.shields.io/npm/dm/koa-sentry.svg?style=flat-square) [koa-sentry](https://github.com/poying/koa-sentry) - Koa middleware for Sentry logging platform
  - ![](https://img.shields.io/npm/dm/koa-morgan.svg?style=flat-square) [koa-morgan](https://github.com/koa-modules/morgan) - Morgan for koa
+ - ![](https://img.shields.io/npm/dm/koa-winston.svg?style=flat-square) [koa-winston](https://github.com/TrovaModa/koa-winston) - Winston wrapper for koa
 
 ### Metrics
 
