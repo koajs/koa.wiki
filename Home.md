@@ -101,7 +101,6 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
 ### SPDY
 
-  - ![](https://img.shields.io/npm/dm/koa-spdy-push.svg?style=flat-square) [koa-spdy-push](https://github.com/koajs/spdy-push) - SPDY Push helper
   - ![](https://img.shields.io/npm/dm/koa-file-server.svg?style=flat-square) [koa-file-server](https://github.com/koajs/file-server) - static file serving with additional features like etag and SPDY Push support
 
 ### JSON and JSONP Responses
