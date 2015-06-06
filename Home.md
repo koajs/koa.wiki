@@ -226,6 +226,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 ### Response Transformation
 
   - ![](https://img.shields.io/npm/dm/koa-response-censor.svg?style=flat-square) [koa-response-censor](https://github.com/murphyrandle/koa-response-censor) - Strip keys from the response body
+  - ![](https://img.shields.io/npm/dm/koa-snake-res.svg?style=flat-square) [koa-snake-res](https://github.com/chentsulin/koa-snake-res) - Snake case json response transform middleware for koa
 
 ## Utilities
 
