@@ -135,6 +135,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   - ![](https://img.shields.io/npm/dm/koa-jwt.svg?style=flat-square) [koa-jwt](https://github.com/stiang/koa-jwt) - JWT (JSON Web Tokens) verification
   - ![](https://img.shields.io/npm/dm/koa-user.svg?style=flat-square) [koa-user](https://github.com/chunpu/koa-user) - simple user module with tokens
   - ![](https://img.shields.io/npm/dm/koa-statelessauth.svg?style=flat-square) [koa-statelessauth](https://github.com/jchannon/koa-statelessauth) - custom validation based on `Authorization` header
+  - ![](https://img.shields.io/npm/dm/koa-bearer-token.svg?style=flat-square) [koa-bearer-token](https://github.com/chentsulin/koa-bearer-token) - Bearer token parser middleware for koa
 
 ### Sessions
 
