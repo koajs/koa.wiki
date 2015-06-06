@@ -222,6 +222,10 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
   - ![](https://img.shields.io/npm/dm/koa-locale.svg?style=flat-square) [koa-locale](https://github.com/koa-modules/locale) - Get locale variable from query, subdomain, accept-languages or cookie
   - ![](https://img.shields.io/npm/dm/koa-i18n.svg?style=flat-square) [koa-i18n](https://github.com/koa-modules/i18n) - Lightweight simple translation middleware based on  i18n-2
 
+### Response Transformation
+
+  - ![](https://img.shields.io/npm/dm/koa-response-censor.svg?style=flat-square) [koa-response-censor](https://github.com/murphyrandle/koa-response-censor) - Strip keys from the response body
+
 ## Utilities
 
   Misc utilities that are useful for Koa applications. Note that [co](https://github.com/visionmedia/co#yieldables) lets you `yield` a variety of types, so existing libraries using promises etc should work fine.
