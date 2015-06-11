@@ -22,7 +22,7 @@ Frameworks, boilerplates, and other starter kits using Koa.
  - ![](https://img.shields.io/npm/dm/trek.svg?style=flat-square) [trek](https://github.com/trekjs/trek) - Next generation full-stack JavaScript open source solution, based on Koa.
  - ![](https://img.shields.io/npm/dm/kaio.svg?style=flat-square) [kaio](https://github.com/enten/kaio) - A minimalist middleware to get started faster with Koa.
  - ![](https://img.shields.io/npm/dm/koa-starter.svg?style=flat-square) [koa-starter](https://github.com/justmyfreak/koa-starter) - A simple Koajs application starter template that includes controller, router, and view.
-- ![](https://img.shields.io/npm/dm/baxel.svg?style=flat-square) [baxel](https://github.com/norman784/baxel) - Baxel is a MVC web framework build on top of Koa framework
+ - ![](https://img.shields.io/npm/dm/baxel.svg?style=flat-square) [baxel](https://github.com/norman784/baxel) - Baxel is a MVC web framework build on top of Koa framework
 
 ## Middleware
 
