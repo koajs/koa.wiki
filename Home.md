@@ -117,6 +117,7 @@ Name and description | Downloads
 [koa-watchify](https://github.com/yoshuawuyts/koa-watchify) - Wraps a browserify or watchify instance into a koa middleware | ![](https://img.shields.io/npm/dm/koa-watchify.svg?style=flat-square) 
 [koa-serve-static](https://github.com/koa-modules/serve-static) - Serve static files, based on Express's serve-static | ![](https://img.shields.io/npm/dm/koa-serve-static.svg?style=flat-square) 
 [koa-serve-list](https://github.com/koa-modules/serve-list) - Serve directory listings for koa, based on Express's serve-index | ![](https://img.shields.io/npm/dm/koa-serve-list.svg?style=flat-square) 
+[koa-stream](https://github.com/claudetech/koa-stream) - a send file utility supporting range request | ![](https://img.shields.io/npm/dm/koa-stream.svg?style=flat-square)
 
 ### SPDY
 
