@@ -38,7 +38,7 @@ Name and description | Downloads
 [koa-force-ssl](https://github.com/dotcypress/koa-force-ssl) - Middleware for force SSL | ![](https://img.shields.io/npm/dm/koa-force-ssl.svg?style=flat-square) 
 [koa-cluster](https://github.com/koajs/cluster) - clustering and error handling utility | ![](https://img.shields.io/npm/dm/koa-cluster.svg?style=flat-square) 
 [koa-polyfills](https://github.com/polyfills/koa) - user-agent based polyfill bundle serving | ![](https://img.shields.io/npm/dm/koa-polyfills.svg?style=flat-square) 
-
+[koa-sub-domain](https://www.npmjs.com/package/koa-sub-domain) - middleware to handle multilevel and wildcard subdomains | ![](https://img.shields.io/npm/dm/koa-sub-domain.svg?style=flat-square)
 ### Security
 
 Name and description | Downloads 
@@ -77,6 +77,7 @@ Name and description | Downloads
 Name and description | Downloads 
 -------------------- | ----------
 [koa-vhost](https://github.com/JiangJie/koa-vhost) - vhost middleware | ![](https://img.shields.io/npm/dm/koa-vhost.svg?style=flat-square) 
+[koa-sub-domain](https://www.npmjs.com/package/koa-sub-domain) - middleware to handle multilevel and wildcard subdomains | ![](https://img.shields.io/npm/dm/koa-sub-domain.svg?style=flat-square)
 
 ### Routing and Mounting
 
@@ -99,6 +100,7 @@ Name and description | Downloads
 [koa-joi-router](https://github.com/pebble/koa-joi-router) - Configurable, input and output validated routing for koa | ![](https://img.shields.io/npm/dm/koa-joi-router.svg?style=flat-square) 
 [koa-version](https://github.com/MangroveTech/koa-version) - Mounting app by version to different router. | ![](https://img.shields.io/npm/dm/koa-version.svg?style=flat-square) 
 [koa-ovenware](https://github.com/zedgu/koa-ovenware) - Automatic Model / Controller Loader for Koa | ![](https://img.shields.io/npm/dm/koa-ovenware.svg?style=flat-square) 
+[koa-sub-domain](https://www.npmjs.com/package/koa-sub-domain) - middleware to handle multilevel and wildcard subdomains | ![](https://img.shields.io/npm/dm/koa-sub-domain.svg?style=flat-square)
 
 ### File Serving
 
