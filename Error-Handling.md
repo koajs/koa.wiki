@@ -19,8 +19,14 @@ app.use(function *(next) {
 });
 
 app.use(function *(next) {
-  throw new Error('some error');
-})
+  //This will set status and message
+  this.throw('Error Message', 500);
+}); 
+
+app.use(function *(next) {
+  //This will only set message
+  throw new Error('Error Message');
+});
 ```
 
 This opens up a bunch of new possibilities:
