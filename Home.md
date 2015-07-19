@@ -62,6 +62,7 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[koa-input](https://github.com/Jackong/koa-input) - parameter(support query, params, body and headers etc.) validate middleware for koa | ![](https://img.shields.io/npm/dm/koa-input.svg?style=flat-square)
 [koa-validate](https://github.com/RocksonZeta/koa-validate) - parameter validate middleware for koa | ![](https://img.shields.io/npm/dm/koa-validate.svg?style=flat-square) 
 [koa-scheme](https://github.com/MangroveTech/koa-scheme) - parameter validation middleware for koa | ![](https://img.shields.io/npm/dm/koa-scheme.svg?style=flat-square) 
 
