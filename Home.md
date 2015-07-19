@@ -295,6 +295,7 @@ Name and description | Downloads
 [shen](https://github.com/cultofmetatron/Shen) - Shen is underscore for generators | ![](https://img.shields.io/npm/dm/shen.svg?style=flat-square) 
 [koa-aspect](https://github.com/poying/koa-aspect) - AOP for Koa. | ![](https://img.shields.io/npm/dm/koa-aspect.svg?style=flat-square) 
 [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa | -
+[koa-add-to-context](https://github.com/cesarandreu/koa-add-to-context) - middleware to add all enumerable keys to the context of each request | ![](https://img.shields.io/npm/dm/koa-add-to-context.svg?style=flat-square)
 
 ### Aggregates
 
