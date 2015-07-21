@@ -298,6 +298,7 @@ Name and description | Downloads
 [koa-aspect](https://github.com/poying/koa-aspect) - AOP for Koa. | ![](https://img.shields.io/npm/dm/koa-aspect.svg?style=flat-square) 
 [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa | -
 [koa-add-to-context](https://github.com/cesarandreu/koa-add-to-context) - middleware to add all enumerable keys to the context of each request | ![](https://img.shields.io/npm/dm/koa-add-to-context.svg?style=flat-square)
+[koa-use](https://github.com/nswbmw/koa-use) - Overwrite koa's `use()`, add `Array` support. | ![](https://img.shields.io/npm/dm/koa-use.svg?style=flat-square)
 
 ### Aggregates
 
