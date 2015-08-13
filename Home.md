@@ -215,7 +215,7 @@ Name and description | Downloads
 [rethinkdbdash](https://github.com/neumino/rethinkdbdash) - RethinkDB driver with promises and a connection pool. | ![](https://img.shields.io/npm/dm/rethinkdbdash.svg?style=flat-square) 
 [component-koa](https://github.com/component/koa.js) - koa middleware for component builds | ![](https://img.shields.io/npm/dm/component-koa.svg?style=flat-square) 
 [koa-pagination](https://github.com/seegno/koa-pagination) - Handle [Range Pagination Headers](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html) using `Range` & `Content-Range` entity-headers. | ![](https://img.shields.io/npm/dm/koa-pagination.svg?style=flat-square)  
-[koa-gql](https://github.com/chentsulin/koa-gql) - Koa middleware for creating a GraphQL HTTP server. | ![](https://img.shields.io/npm/dm/koa-gql.svg?style=flat-square)  
+[koa-gql](https://github.com/chentsulin/koa-graphql) - Koa middleware for creating a GraphQL HTTP server. | ![](https://img.shields.io/npm/dm/koa-gql.svg?style=flat-square)  
 
 ### CSS Preprocessor
 
