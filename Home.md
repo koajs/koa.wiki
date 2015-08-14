@@ -61,6 +61,7 @@ Name and description | Downloads
 [koa-body-parser](https://github.com/thomseddon/koa-body-parser) - parse request body into context.request.body (using co-body) like the express body parser | ![](https://img.shields.io/npm/dm/koa-body-parser.svg?style=flat-square) 
 [koa-bodyparser](https://github.com/koajs/body-parser) - a body parser for koa, base on co-body | ![](https://img.shields.io/npm/dm/koa-bodyparser.svg?style=flat-square) 
 [koa-multer](https://github.com/koa-modules/multer) - handling multipart/form-data for koa | ![](https://img.shields.io/npm/dm/koa-multer.svg?style=flat-square) 
+[koa-json-body](https://github.com/venables/koa-json-body) - parse JSON http request bodies | ![](https://img.shields.io/npm/dm/koa-json-body.svg?style=flat-square)
 
 ### Parameter Validation
 
