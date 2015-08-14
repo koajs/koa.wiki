@@ -32,6 +32,7 @@ Known middleware for Koa, you may want to search npm with "koa" to find more.
 
 Name and description | Downloads 
 -------------------- | ----------
+[koa-hello-world](https://github.com/tunnckoCore/koa-hello-world) - Koa 'Hello World' middleware, useful for testing | ![](https://img.shields.io/npm/dm/koa-hello-world.svg?style=flat-square) 
 [grant](https://github.com/simov/grant) - OAuth middleware | ![](https://img.shields.io/npm/dm/grant.svg?style=flat-square) 
 [koa-cors](https://github.com/evert0n/koa-cors) - CORS middleware | ![](https://img.shields.io/npm/dm/koa-cors.svg?style=flat-square) 
 [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging. | ![](https://img.shields.io/npm/dm/koa-slow.svg?style=flat-square) 
@@ -44,6 +45,7 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[koa-ip-filter](https://github.com/tunnckoCore/koa-ip-filter) - Filter request IPs or custom ID with glob patterns, array, string, regexp or matcher function. Support custom 403 Forbidden message and custom ID. | ![](https://img.shields.io/npm/dm/koa-ip-filter.svg?style=flat-square) 
 [koa-helmet](https://github.com/venables/koa-helmet) - security headers for koa | ![](https://img.shields.io/npm/dm/koa-helmet.svg?style=flat-square) 
 [koa-ip](https://github.com/MangroveTech/koa-ip) - Ip filter middleware for koa, support whitelist and blacklist | ![](https://img.shields.io/npm/dm/koa-ip.svg?style=flat-square) 
 [koa-acl](https://github.com/Jackong/koa-acl) - ACL middleware for koa | ![](https://img.shields.io/npm/dm/koa-acl.svg?style=flat-square) 
@@ -74,6 +76,7 @@ Name and description | Downloads
 -------------------- | ----------
 [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware | ![](https://img.shields.io/npm/dm/koa-ratelimit.svg?style=flat-square) 
 [koa-better-ratelimit](https://github.com/tunnckoCore/koa-better-ratelimit) - support black/white lists, Retry-After header, 429 status, in-memory store. | ![](https://img.shields.io/npm/dm/koa-better-ratelimit.svg?style=flat-square) 
+[koa-ip-filter](https://github.com/tunnckoCore/koa-ip-filter) - Filter request IPs or custom ID with glob patterns, array, string, regexp or matcher function. Support custom 403 Forbidden message and custom ID. | ![](https://img.shields.io/npm/dm/koa-ip-filter.svg?style=flat-square) 
 
 ### Vhost
 
