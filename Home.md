@@ -8,7 +8,7 @@ Third party documentation and posts
 
 Frameworks, boilerplates and other starter kits using Koa.
 
-Name and description | NPM Downloads 
+Name and description | Downloads 
 -------------------- | --------------
 [api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate | -
 [koala](https://github.com/koajs/koala) - a more feature-rich version of Koa, including many middleware and utilities | ![](https://img.shields.io/npm/dm/koala.svg?style=flat-square) 
