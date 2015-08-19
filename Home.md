@@ -8,8 +8,8 @@ Third party documentation and posts
 
 Frameworks, boilerplates and other starter kits using Koa.
 
-Name and description | Downloads 
--------------------- | ----------
+Name and description | NPM Downloads 
+-------------------- | --------------
 [api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate | -
 [koala](https://github.com/koajs/koala) - a more feature-rich version of Koa, including many middleware and utilities | ![](https://img.shields.io/npm/dm/koala.svg?style=flat-square) 
 [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular | ![](https://img.shields.io/npm/dm/koan.svg?style=flat-square)
