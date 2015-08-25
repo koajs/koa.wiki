@@ -114,6 +114,7 @@ Name and description | Downloads
 
 Name and description | Downloads 
 -------------------- | ----------
+[koa-serve](https://github.com/adamkdean/koa-serve) - Koa middleware for serving static files | ![](https://img.shields.io/npm/dm/koa-serve.svg?style=flat-square) 
 [koa-send](https://github.com/koajs/send) - a send file utility | ![](https://img.shields.io/npm/dm/koa-send.svg?style=flat-square) 
 [koa-sendfile](https://github.com/koajs/sendfile) - a barebone send file utility | ![](https://img.shields.io/npm/dm/koa-sendfile.svg?style=flat-square) 
 [koa-static](https://github.com/koajs/static) - static file serving middleware | ![](https://img.shields.io/npm/dm/koa-static.svg?style=flat-square) 
