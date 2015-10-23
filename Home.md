@@ -311,6 +311,7 @@ Name and description | Downloads
 [co-punch](https://github.com/RocksonZeta/co-punch) - Punch old libraries! | ![](https://img.shields.io/npm/dm/co-punch.svg?style=flat-square) 
 [cofy](https://github.com/RocksonZeta/cofy) - Cofy is a bridge connecting callback style object to sequential style in [co](https://github.com/visionmedia/co) or [koa](https://github.com/koajs/koa) environment with one punch. | ![](https://img.shields.io/npm/dm/cofy.svg?style=flat-square)  
 [koa-compose](https://github.com/koajs/compose) - compose several middleware into one | ![](https://img.shields.io/npm/dm/koa-compose.svg?style=flat-square) 
+[koa-convert](https://github.com/gyson/koa-convert) - convert koa legacy ( v0.x & v1.x ) generator middleware to promise middleware ( v2.x ) | ![](https://img.shields.io/npm/dm/koa-convert.svg?style=flat-square)
 [shen](https://github.com/cultofmetatron/Shen) - Shen is underscore for generators | ![](https://img.shields.io/npm/dm/shen.svg?style=flat-square) 
 [koa-aspect](https://github.com/poying/koa-aspect) - AOP for Koa. | ![](https://img.shields.io/npm/dm/koa-aspect.svg?style=flat-square) 
 [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa | -
