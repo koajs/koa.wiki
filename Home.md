@@ -170,7 +170,7 @@ Name and description | Downloads
 [koa-conditional-get](https://github.com/koajs/conditional-get) - conditional GET support | ![](https://img.shields.io/npm/dm/koa-conditional-get.svg?style=flat-square) 
 [koa-cash](https://github.com/koajs/cash) - response caching | ![](https://img.shields.io/npm/dm/koa-cash.svg?style=flat-square) 
 [koa-router-cache](https://github.com/nswbmw/koa-router-cache) - Router cache middleware for koa | ![](https://img.shields.io/npm/dm/koa-router-cache.svg?style=flat-square)
-[koa-cache-lite](https://github.com/mkozjak/koa-cache-lite) - Zero-dependency koa router cache
+[koa-cache-lite](https://github.com/mkozjak/koa-cache-lite) - Zero-dependency koa router cache | -
 
 ### Authentication
 
