@@ -26,6 +26,7 @@ Name and description | Downloads
 [koa-starter](https://github.com/justmyfreak/koa-starter) - A simple Koajs application starter template that includes controller, router, and view | ![](https://img.shields.io/npm/dm/koa-starter.svg?style=flat-square) 
 [baxel](https://github.com/norman784/baxel) - Baxel is a MVC web framework build on top of Koa framework | ![](https://img.shields.io/npm/dm/baxel.svg?style=flat-square) 
 [strapi](https://github.com/wistityhq/strapi) - Strapi allows you to build powerful back-end on top of Koa with no effort | -
+[Paloma](https://github.com/palomajs/paloma) - An angluar-like MVC framework | ![](https://img.shields.io/npm/dm/paloma.svg?style=flat-square) 
 
 ## Middleware
 
