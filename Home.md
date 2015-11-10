@@ -115,6 +115,12 @@ Name and description | Downloads
 [koa-forward-request](https://github.com/nswbmw/koa-forward-request) - Forward request for koa. | ![](https://img.shields.io/npm/dm/koa-forward-request.svg?style=flat-square)
 [impress-router](https://github.com/magicdawn/impress-router) - port Express router to koa | ![](https://img.shields.io/npm/dm/impress-router.svg?style=flat-square)
 
+### Documentation
+
+Name and description | Downloads 
+-------------------- | ----------
+[koa-docs](https://github.com/a-s-o/koa-docs) - Koa middleware for automatically generating and serving API documentation | ![](https://img.shields.io/npm/dm/koa-docs.svg?style=flat-square)
+
 ### File Serving
 
 Name and description | Downloads 
