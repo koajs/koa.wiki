@@ -191,6 +191,7 @@ Name and description | Downloads
 [koa-statelessauth](https://github.com/jchannon/koa-statelessauth) - custom validation based on `Authorization` header | ![](https://img.shields.io/npm/dm/koa-statelessauth.svg?style=flat-square) 
 [koa-bearer-token](https://github.com/chentsulin/koa-bearer-token) - Bearer token parser middleware for koa | ![](https://img.shields.io/npm/dm/koa-bearer-token.svg?style=flat-square) 
 [koa-police](https://github.com/tuvistavie/koa-police) - Policy based authentication library for Koa | ![](https://img.shields.io/npm/dm/koa-police.svg?style=flat-square) 
+[koa-weixin-token](https://github.com/nealnote/koa-weixin-token) - Weixin token services for koa | ![](https://img.shields.io/npm/dm/koa-police.svg?style=flat-square) 
 
 ### Sessions
 
