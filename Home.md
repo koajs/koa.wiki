@@ -116,7 +116,7 @@ Name and description | Downloads
 [koa-forward-request](https://github.com/nswbmw/koa-forward-request) - Forward request for koa. | ![](https://img.shields.io/npm/dm/koa-forward-request.svg?style=flat-square)
 [impress-router](https://github.com/magicdawn/impress-router) - port Express router to koa | ![](https://img.shields.io/npm/dm/impress-router.svg?style=flat-square)
 [koa-simple-router](https://github.com/gyson/koa-simple-router) - Simple and fast REST routing middleware (koa 2.x ready) | ![](https://img.shields.io/npm/dm/koa-simple-router.svg?style=flat-square)
-[koa-66](https://github.com/menems/koa-66) - Router for koa v2 ![](https://img.shields.io/npm/v/koa-66.svg?style=flat-square)
+[koa-66](https://github.com/menems/koa-66) - Router for koa v2  | ![](https://img.shields.io/npm/v/koa-66.svg?style=flat-square)
 
 ### Documentation
 
