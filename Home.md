@@ -240,6 +240,7 @@ Name and description | Downloads
 [component-koa](https://github.com/component/koa.js) - koa middleware for component builds | ![](https://img.shields.io/npm/dm/component-koa.svg?style=flat-square) 
 [koa-pagination](https://github.com/seegno/koa-pagination) - Handle [Range Pagination Headers](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html) using `Range` & `Content-Range` entity-headers. | ![](https://img.shields.io/npm/dm/koa-pagination.svg?style=flat-square)  
 [koa-graphql](https://github.com/chentsulin/koa-graphql) - Koa middleware for creating a GraphQL HTTP server. | ![](https://img.shields.io/npm/dm/koa-graphql.svg?style=flat-square)  
+[koa-graphiql](https://github.com/exponentjs/koa-graphiql) - Koa middleware for serving a GraphiQL IDE. | ![](https://img.shields.io/npm/dm/koa-graphiql.svg?style=flat-square)  
 [koa-mongoose](https://github.com/Jackong/koa-mongoose) - mongoose middleware for koa | ![](https://img.shields.io/npm/dm/koa-mongoose.svg?style=flat-square)
 
 ### CSS Preprocessor
