@@ -150,7 +150,7 @@ Name and description | Downloads
 -------------------- | ----------
 [koa-file-server](https://github.com/koajs/file-server) - static file serving with additional features like etag and SPDY Push support | ![](https://img.shields.io/npm/dm/koa-file-server.svg?style=flat-square)
 
-### HTTP2 Server Push
+### HTTP2
 
 Name and description | Downloads 
 -------------------- | ----------
