@@ -52,6 +52,7 @@ Name and description | Downloads
 [koa-helmet](https://github.com/venables/koa-helmet) - security headers for koa | ![](https://img.shields.io/npm/dm/koa-helmet.svg?style=flat-square) 
 [koa-ip](https://github.com/MangroveTech/koa-ip) - Ip filter middleware for koa, support whitelist and blacklist | ![](https://img.shields.io/npm/dm/koa-ip.svg?style=flat-square) 
 [koa-acl](https://github.com/Jackong/koa-acl) - ACL middleware for koa | ![](https://img.shields.io/npm/dm/koa-acl.svg?style=flat-square) 
+[koa-rbac](https://github.com/yanickrochon/koa-rbac) - Role-Based Access Control for koa | ![](https://img.shields.io/npm/dm/koa-rbac.svg?style=flat-square) 
 
 ### Body Parsing
 
