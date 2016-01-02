@@ -275,8 +275,9 @@ Name and description | Downloads
 [koa-error](https://github.com/koajs/error) - text, json, html error responses with swig template support | ![](https://img.shields.io/npm/dm/koa-error.svg?style=flat-square) 
 [koa-errorhandler](https://github.com/nswbmw/koa-errorhandler) - Error handler middleware for koa. | ![](https://img.shields.io/npm/dm/koa-errorhandler.svg?style=flat-square) 
 [http-assert](https://github.com/eivindfjeldstad/http-assert) - assert with status codes | ![](https://img.shields.io/npm/dm/http-assert.svg?style=flat-square) 
-[koa-error-ejs](https://github.com/gusnips/koa-error-ejs) - text, json, html error responses with ejs template support | ![](https://img.shields.io/npm/dm/koa-error-ejs.svg?style=flat-square) 
-[koa-notifier](https://github.com/nswbmw/koa-notifier) - Wrap `node-notifier` for koa, cute for test. | ![](https://img.shields.io/npm/dm/koa-notifier.svg?style=flat-square) 
+[koa-error-ejs](https://github.com/gusnips/koa-error-ejs) - text, json, html error responses with ejs template support | ![](https://img.shields.io/npm/dm/koa-error-ejs.svg?style=flat-square)
+[koa-notifier](https://github.com/nswbmw/koa-notifier) - Wrap `node-notifier` for koa, cute for test. | ![](https://img.shields.io/npm/dm/koa-notifier.svg?style=flat-square)  
+[onerror](https://github.com/koajs/onerror) - an error handler for koa, hack ctx.onerror | ![](https://img.shields.io/npm/dm/onerror.svg?style=flat-square)
 
 ### Logging
 
