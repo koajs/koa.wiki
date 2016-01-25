@@ -29,6 +29,7 @@ Name and description | Downloads
 [strapi](https://github.com/wistityhq/strapi) - Strapi allows you to build powerful back-end on top of Koa with no effort | -
 [Paloma](https://github.com/palomajs/paloma) - An angluar-like MVC framework | ![](https://img.shields.io/npm/dm/paloma.svg?style=flat-square) 
 [koa-socket](https://github.com/mattstyles/koa-socket) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa and allows koa-style middleware for sockets | ![](https://img.shields.io/npm/dm/koa-socket.svg?style=flat-square) 
+[koa2-boilerplate](https://github.com/geekplux/koa2-boilerplate) - A minimal boilerplate of koa v2. | - 
 
 ## Middleware
 
