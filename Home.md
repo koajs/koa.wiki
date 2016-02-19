@@ -31,7 +31,7 @@ Name and description | Downloads
 [koa-socket](https://github.com/mattstyles/koa-socket) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa and allows koa-style middleware for sockets | ![](https://img.shields.io/npm/dm/koa-socket.svg?style=flat-square) 
 [koa2-boilerplate](https://github.com/geekplux/koa2-boilerplate) - A minimal boilerplate of koa v2. | - 
 [koa-skeleton](https://github.com/tomhardman0/koa-skeleton) - Front end skeleton with koa backend | -
-[koa-grace](https://github.com/xiongwilee/koa-grace) - multi-app MVC framework, which build with KOA / Mongoose etc.| -
+[koa-grace](https://github.com/xiongwilee/koa-grace) - A multi-app MVC framework, which build with KOA / Mongoose etc.| -
 
 ## Middleware
 
