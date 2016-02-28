@@ -153,7 +153,7 @@ Name and description | Downloads
 [koa-serve-static](https://github.com/koa-modules/serve-static) - Serve static files, based on Express's serve-static | ![](https://img.shields.io/npm/dm/koa-serve-static.svg?style=flat-square) 
 [koa-serve-list](https://github.com/koa-modules/serve-list) - Serve directory listings for koa, based on Express's serve-index | ![](https://img.shields.io/npm/dm/koa-serve-list.svg?style=flat-square) 
 [koa-stream](https://github.com/claudetech/koa-stream) - a send file utility supporting range request | ![](https://img.shields.io/npm/dm/koa-stream.svg?style=flat-square)
-[koa-static-folder](https://github.com/janpieterz/koajs-static-folder) - Serve static files using a folder | ![](https://img.shields.io/npm/dm/koa-static-folder.svg?style=flat-square)
+
 ### SPDY
 
 Name and description | Downloads 
