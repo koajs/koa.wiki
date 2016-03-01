@@ -82,6 +82,7 @@ Name and description | Downloads
 [koa-validate](https://github.com/RocksonZeta/koa-validate) - parameter validate middleware for koa | ![](https://img.shields.io/npm/dm/koa-validate.svg?style=flat-square) 
 [koa-scheme](https://github.com/MangroveTech/koa-scheme) - parameter validation middleware for koa | ![](https://img.shields.io/npm/dm/koa-scheme.svg?style=flat-square) 
 [koa-router-validator](https://github.com/nswbmw/koa-router-validator) - Validator middleware for [koa-router](https://github.com/alexmingoia/koa-router) | ![](https://img.shields.io/npm/dm/koa-router-validator.svg?style=flat-square)
+[koa-router-schema](https://github.com/nswbmw/koa-router-schema) - Schema validate middleware for [koa-router](https://github.com/alexmingoia/koa-router) | ![](https://img.shields.io/npm/dm/koa-router-schema.svg?style=flat-square)
 
 ### Rate Limiting
 
