@@ -212,6 +212,7 @@ Name and description | Downloads
 [koa-bearer-token](https://github.com/chentsulin/koa-bearer-token) - Bearer token parser middleware for koa | ![](https://img.shields.io/npm/dm/koa-bearer-token.svg?style=flat-square) 
 [koa-police](https://github.com/tuvistavie/koa-police) - Policy based authentication library for Koa | ![](https://img.shields.io/npm/dm/koa-police.svg?style=flat-square) 
 [koa-weixin-token](https://github.com/nealnote/koa-weixin-token) - Weixin token services for koa | ![](https://img.shields.io/npm/dm/koa-weixin-token.svg?style=flat-square) 
+[koa-http-auth](https://github.com/gerhut/koa-http-auth) - simple HTTP auth, including Basic auth & Digest auth | ![](https://img.shields.io/npm/dm/koa-http-auth.svg?style=flat-square) 
 
 ### Sessions
 
