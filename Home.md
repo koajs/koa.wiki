@@ -42,6 +42,7 @@ See [Readme.md](https://github.com/koajs/koa/tree/v2.x#old-signature-middleware-
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ---------
+[koa-webpack-middleware](https://github.com/leecade/koa-webpack-middleware) - webpack-dev-middleware for koa2 with HMR(hot module replacement) supports. | ✓ | ![](https://img.shields.io/npm/dm/webpack-dev-middleware.svg?style=flat-square)
 [koa-hello-world](https://github.com/tunnckoCore/koa-hello-world) - Koa 'Hello World' middleware, useful for testing | | ![](https://img.shields.io/npm/dm/koa-hello-world.svg?style=flat-square) 
 [grant](https://github.com/simov/grant) - OAuth middleware | | ![](https://img.shields.io/npm/dm/grant.svg?style=flat-square) 
 [koa-cors](https://github.com/evert0n/koa-cors) - CORS middleware | | ![](https://img.shields.io/npm/dm/koa-cors.svg?style=flat-square) 
