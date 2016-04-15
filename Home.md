@@ -5,7 +5,7 @@ Third party documentation and posts
  - [Koajs.in](http://koajs.in/doc) A complete, easy to view Koa documentation
 
 ## Frameworks
-
+b
 Frameworks, boilerplates and other starter kits using Koa.
 
 Name and description | Downloads
@@ -306,7 +306,8 @@ Name and description | Supports v2 | Downloads
 ~~[koa-mongodb-logger](https://github.com/koajs/mongodb-logger) - log and profile Koa requests to MongoDB~ | | ![](https://img.shields.io/npm/dm/koa-mongodb-logger.svg?style=flat-square)
 [koa-log4js](https://github.com/Pana/koa-log4js) - log4js logger middleware for koa | | ![](https://img.shields.io/npm/dm/koa-log4js.svg?style=flat-square) 
 [koa-request-id](https://github.com/segmentio/koa-request-id) - Add a request id | | ![](https://img.shields.io/npm/dm/koa-request-id.svg?style=flat-square) 
-[koa-bunyan](https://github.com/ivpusic/koa-bunyan) - Using node-bunyan as koa logging middleware | | ![](https://img.shields.io/npm/dm/koa-bunyan.svg?style=flat-square) 
+[koa-bunyan](https://github.com/ivpusic/koa-bunyan) - Using node-bunyan as koa logging middleware | | ![](https://img.shields.io/npm/dm/koa-bunyan.svg?style=flat-square)
+[koa-bunyan-logger](https://github.com/koajs/bunyan-logger/) - Koa middleware for bunyan request logging | ✓ | ![](https://img.shields.io/npm/dm/koa-bunyan-logger.svg?style=flat-square) 
 [json-error](https://github.com/koajs/json-error) - error handler for pure-JSON apps | | ![](https://img.shields.io/npm/dm/json-error.svg?style=flat-square) 
 [koa-json-logger](https://github.com/rudijs/koa-json-logger) - HTTP Request/Response/Error JSON format logger | | ![](https://img.shields.io/npm/dm/koa-json-logger.svg?style=flat-square) 
 [koa-logger2](https://github.com/TomRoSystems/koa-logger2) - Apache like (combined) logging for koajs | | ![](https://img.shields.io/npm/dm/koa-logger2.svg?style=flat-square) 
