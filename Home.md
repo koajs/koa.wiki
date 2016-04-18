@@ -344,6 +344,7 @@ Name and description | Supports v2 | Downloads
 -------------------- | :---------: | ----------
 [koa-response-censor](https://github.com/murphyrandle/koa-response-censor) - Strip keys from the response body | | ![](https://img.shields.io/npm/dm/koa-response-censor.svg?style=flat-square) 
 [koa-snake-res](https://github.com/chentsulin/koa-snake-res) - Snake case json response transform middleware for koa | | ![](https://img.shields.io/npm/dm/koa-snake-res.svg?style=flat-square) 
+[koa-res](https://github.com/nswbmw/koa-res) - Format koa's respond json. | | ![](https://img.shields.io/npm/dm/koa-res.svg?style=flat-square) 
 
 ## Utilities
 
