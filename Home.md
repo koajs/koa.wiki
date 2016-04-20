@@ -305,6 +305,7 @@ Name and description | Supports v2 | Downloads
 [koa-mongolog](https://github.com/coderaiser/koa-mongolog) - logging http queries to MongoDB | | ![](https://img.shields.io/npm/dm/koa-mongolog.svg?style=flat-square) 
 ~~[koa-mongodb-logger](https://github.com/koajs/mongodb-logger) - log and profile Koa requests to MongoDB~ | | ![](https://img.shields.io/npm/dm/koa-mongodb-logger.svg?style=flat-square)
 [koa-log4js](https://github.com/Pana/koa-log4js) - log4js logger middleware for koa | | ![](https://img.shields.io/npm/dm/koa-log4js.svg?style=flat-square) 
+[koa-log4](https://github.com/dominhhai/koa-log4js) - a wrapper for log4js-node which supports koa middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-log4.svg?style=flat-square) 
 [koa-request-id](https://github.com/segmentio/koa-request-id) - Add a request id | | ![](https://img.shields.io/npm/dm/koa-request-id.svg?style=flat-square) 
 [koa-bunyan](https://github.com/ivpusic/koa-bunyan) - Using node-bunyan as koa logging middleware | | ![](https://img.shields.io/npm/dm/koa-bunyan.svg?style=flat-square)
 [koa-bunyan-logger](https://github.com/koajs/bunyan-logger/) - Koa middleware for bunyan request logging | ✓ | ![](https://img.shields.io/npm/dm/koa-bunyan-logger.svg?style=flat-square) 
