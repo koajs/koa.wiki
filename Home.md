@@ -12,6 +12,7 @@ Name and description | Downloads
 -------------------- | -------------
 [api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate | -
 [koa-generator](https://github.com/base-n/koa-generator) - Koa' application generator just like express-generator(support 1.x && 2.x) | ![](https://img.shields.io/npm/dm/koa-generator.svg?style=flat-square)
+[koa-gen](https://github.com/dominhhai/koa-generator) - Express liked generator with [standard style](https://github.com/feross/standard) and gulp-nodemon (Koa v1.x & v2.x) | ![](https://img.shields.io/npm/dm/koa-gen.svg?style=flat-square)
 [koala](https://github.com/koajs/koala) - a more feature-rich version of Koa, including many middleware and utilities | ![](https://img.shields.io/npm/dm/koala.svg?style=flat-square)
 [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular | ![](https://img.shields.io/npm/dm/koan.svg?style=flat-square)
 [component-boilerplate-koa](https://github.com/component/boilerplate-koa) - component + koa boilerplate | ![](https://img.shields.io/npm/dm/component-boilerplate-koa.svg?style=flat-square)
