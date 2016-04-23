@@ -199,7 +199,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
-[koa-cache-lite](https://github.com/mkozjak/koa-cache-lite) - Zero-dependency koa router cache | | ![](https://img.shields.io/npm/dm/koa-cache-lite.svg?style=flat-square)
+[koa-cache-lite](https://github.com/mkozjak/koa-cache-lite) - Zero-dependency koa router cache | ✓ | ![](https://img.shields.io/npm/dm/koa-cache-lite.svg?style=flat-square)
 [koa-fresh](https://github.com/fengmk2/koa-fresh) - HTTP response freshness testing middleware base on [node-fresh](https://github.com/visionmedia/node-fresh) | | ![](https://img.shields.io/npm/dm/koa-fresh.svg?style=flat-square)  
 [koa-etag](https://github.com/koajs/etag) - etag support for koa responses | ✓ | ![](https://img.shields.io/npm/dm/koa-etag.svg?style=flat-square) 
 [koa-conditional-get](https://github.com/koajs/conditional-get) - conditional GET support | ✓ | ![](https://img.shields.io/npm/dm/koa-conditional-get.svg?style=flat-square) 
