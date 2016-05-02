@@ -31,7 +31,7 @@ Name and description | Downloads
 [Paloma](https://github.com/palomajs/paloma) - An angluar-like MVC framework | ![](https://img.shields.io/npm/dm/paloma.svg?style=flat-square)
 [koa-socket](https://github.com/mattstyles/koa-socket) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa and allows koa-style middleware for sockets | ![](https://img.shields.io/npm/dm/koa-socket.svg?style=flat-square)
 [koa2-boilerplate](https://github.com/geekplux/koa2-boilerplate) - A minimal boilerplate of koa v2. | -
-[koa2-boilerplate-example](https://github.com/ptariche/ecma7-koa2-example-boilerplate) - A minimal boilerplate of koa v2 with couchbase | -
+[koa2-starter-example](https://github.com/ptariche/ecma7-koa2-starter) - A starter for koa v2 with couchbase | -
 
 [koa-skeleton](https://github.com/tomhardman0/koa-skeleton) - Front end skeleton with koa backend | -
 [koa-grace](https://github.com/xiongwilee/koa-grace) - A multi-app MVC framework, which build with KOA / Mongoose etc.| -
