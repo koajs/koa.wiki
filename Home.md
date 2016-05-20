@@ -49,7 +49,7 @@ Name and description | Supports v2 | Downloads
 [koa-hello-world](https://github.com/tunnckoCore/koa-hello-world) - Koa 'Hello World' middleware, useful for testing | | ![](https://img.shields.io/npm/dm/koa-hello-world.svg?style=flat-square) 
 [grant](https://github.com/simov/grant) - OAuth middleware | | ![](https://img.shields.io/npm/dm/grant.svg?style=flat-square) 
 [koa-cors](https://github.com/evert0n/koa-cors) - CORS middleware | | ![](https://img.shields.io/npm/dm/koa-cors.svg?style=flat-square) 
-[koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging. | | ![](https://img.shields.io/npm/dm/koa-slow.svg?style=flat-square) 
+[koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging. | ✓ | ![](https://img.shields.io/npm/dm/koa-slow.svg?style=flat-square) 
 [koa-force-ssl](https://github.com/dotcypress/koa-force-ssl) - Middleware for force SSL | | ![](https://img.shields.io/npm/dm/koa-force-ssl.svg?style=flat-square) 
 [koa-cluster](https://github.com/koajs/cluster) - clustering and error handling utility | | ![](https://img.shields.io/npm/dm/koa-cluster.svg?style=flat-square) 
 [koa-polyfills](https://github.com/polyfills/koa) - user-agent based polyfill bundle serving | | ![](https://img.shields.io/npm/dm/koa-polyfills.svg?style=flat-square) 
