@@ -10,6 +10,7 @@ Frameworks, boilerplates and other starter kits using Koa.
 
 Name and description | Downloads
 -------------------- | -------------
+[EasyNode](https://github.com/easynode/easynode)
 [api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate | -
 [koa-generator](https://github.com/base-n/koa-generator) - Koa' application generator just like express-generator(support 1.x && 2.x) | ![](https://img.shields.io/npm/dm/koa-generator.svg?style=flat-square)
 [koa-gen](https://github.com/dominhhai/koa-generator) - Express liked generator with [standard style](https://github.com/feross/standard) and gulp-nodemon (Koa v1.x & v2.x) | ![](https://img.shields.io/npm/dm/koa-gen.svg?style=flat-square)
