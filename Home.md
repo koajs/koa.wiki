@@ -92,6 +92,7 @@ Name and description | Supports v2 | Downloads
 [koa-scheme](https://github.com/MangroveTech/koa-scheme) - parameter validation middleware for koa | | ![](https://img.shields.io/npm/dm/koa-scheme.svg?style=flat-square) 
 [koa-router-validator](https://github.com/nswbmw/koa-router-validator) - Validator middleware for [koa-router](https://github.com/alexmingoia/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-validator.svg?style=flat-square)
 [koa-router-schema](https://github.com/nswbmw/koa-router-schema) - Schema validate middleware for [koa-router](https://github.com/alexmingoia/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-schema.svg?style=flat-square)
+[koa-context-validator](https://github.com/chentsulin/koa-context-validator) - A robust context validator for koajs. Use Joi behind the scenes. | | ![](https://img.shields.io/npm/dm/koa-context-validator.svg?style=flat-square)
 
 ### Rate Limiting
 
