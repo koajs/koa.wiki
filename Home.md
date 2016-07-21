@@ -118,6 +118,7 @@ Name and description | Supports v2 | Downloads
 [koa-route](https://github.com/koajs/route) - uber simple routing middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-route.svg?style=flat-square) 
 [koa-routing](https://github.com/ivpusic/koa-routing) - routing middleware | | ![](https://img.shields.io/npm/dm/koa-routing.svg?style=flat-square) 
 [koa-router](https://github.com/alexmingoia/koa-router) - RESTful resource router | ✓ | ![](https://img.shields.io/npm/dm/koa-router.svg?style=flat-square) 
+[koa-directory-router](https://github.com/einsqing/koa-directory-router) - RESTful resource router | ✓ | ![](https://img.shields.io/npm/dm/koa-directory-router.svg?style=flat-square) 
 [koa-frouter](https://github.com/MangroveTech/koa-frouter) - File as `path` | | ![](https://img.shields.io/npm/dm/koa-frouter.svg?style=flat-square) 
 [koa-rewrite](https://github.com/koajs/rewrite) - url rewriting middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-rewrite.svg?style=flat-square) 
 [koa-repath](https://github.com/xsmallbird/koa-repath.git) - A more flexible URL rewriting middleware for koa  | | ![](https://img.shields.io/npm/dm/koa-repath.svg?style=flat-square)
