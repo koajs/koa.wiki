@@ -155,7 +155,7 @@ Name and description | Supports v2 | Downloads
 [koa-serve](https://github.com/adamkdean/koa-serve) - Koa middleware for serving static files | | ![](https://img.shields.io/npm/dm/koa-serve.svg?style=flat-square) 
 [koa-send](https://github.com/koajs/send) - a send file utility | | ![](https://img.shields.io/npm/dm/koa-send.svg?style=flat-square) 
 [koa-sendfile](https://github.com/koajs/sendfile) - a barebone send file utility | ✓ | ![](https://img.shields.io/npm/dm/koa-sendfile.svg?style=flat-square) 
-[koa-static](https://github.com/koajs/static) - static file serving middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-static.svg?style=flat-square) 
+[koa-static](https://github.com/koajs/static) - static file serving middleware | | ![](https://img.shields.io/npm/dm/koa-static.svg?style=flat-square) 
 [koa-file-server](https://github.com/koajs/file-server) - static file serving with additional features like etag and SPDY Push support | | ![](https://img.shields.io/npm/dm/koa-file-server.svg?style=flat-square)
 [koa-static-server](https://github.com/pkoretic/koa-static-server) - Static file serving middleware for koa with directory, rewrite and index support | | ![](https://img.shields.io/npm/dm/koa-static-server.svg?style=flat-square)
 [koa-static-cache](https://github.com/jonathanong/koa-static-cache) - static file serving from memory | | ![](https://img.shields.io/npm/dm/koa-static-cache.svg?style=flat-square) 
