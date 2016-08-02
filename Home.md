@@ -35,7 +35,7 @@ Name and description | Downloads
 [koa2-starter-example](https://github.com/ptariche/ecma7-koa2-starter) - A starter for koa v2 with couchbase | -
 [koa-skeleton](https://github.com/tomhardman0/koa-skeleton) - Front end skeleton with koa backend | -
 [node-koajs-rest-skeleton](https://github.com/ria-com/node-koajs-rest-skeleton) - A simple Koajs 2.0 Application REST Skeleton (Koa v1.x & v2.x) | -
-[koa-grace](https://github.com/xiongwilee/koa-grace) - A multi-app MVC framework, which build with KOA / Mongoose etc.| -
+[koa-grace](https://github.com/xiongwilee/koa-grace) - A multi-app MVC framework, or SFB(Separation of Front and Back ends) framework.| -
 [koa2-kickstarter](https://github.com/umayr/koa2-kickstarter) - An opinionated boilerplate for koa v2 with batteries included. | -
 [koaton](https://github.com/gerard2p/koaton) - Koaton is a CLI tool that provides a nice starting point for full stack JavaScript Web development with Koa, Ember, and Node.js along with CaminateJS. | -
 [Pikachu](https://github.com/hiwanz/pikachu) - A Koa2 app boilerplate. | -
