@@ -5,7 +5,7 @@ Third party documentation and posts
  - [Koajs.in](http://koajs.in/doc) A complete, easy to view Koa documentation
 
 ## Frameworks
-b
+
 Frameworks, boilerplates and other starter kits using Koa.
 
 Name and description | Downloads
