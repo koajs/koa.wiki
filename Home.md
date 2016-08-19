@@ -12,6 +12,7 @@ Name and description | Downloads
 [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular | ![](https://img.shields.io/npm/dm/koan.svg?style=flat-square)
 [component-boilerplate-koa](https://github.com/component/boilerplate-koa) - component + koa boilerplate | ![](https://img.shields.io/npm/dm/component-boilerplate-koa.svg?style=flat-square)
 [opinion](https://github.com/Empeeric/opinion) - Koa, and some modules so you can just start building | ![](https://img.shields.io/npm/dm/opinion.svg?style=flat-square)
+[cottage](https://github.com/therne/cottage) - Simple, fastest microframework based on Koa | ![](https://img.shields.io/npm/dm/cottage.svg?style=flat-square)
 [koa-mvc](https://github.com/gusnips/node-koa-mvc) - Opinionated and minimalist MVC generator | ![](https://img.shields.io/npm/dm/koa-mvc.svg?style=flat-square)
 [surface](https://github.com/zedgu/surface) - A tiny middleware of RESTful API for koa | ![](https://img.shields.io/npm/dm/surface.svg?style=flat-square)
 [koanect](https://github.com/zillow-oc/Koanect) - A bare minimum framework that allows your web app to run standalone or to be packaged and included in other koanect apps | -
