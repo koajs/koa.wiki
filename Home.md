@@ -55,7 +55,7 @@ Name and description | Supports v2 | Downloads
 [koa-sub-domain](https://www.npmjs.com/package/koa-sub-domain) - middleware to handle multilevel and wildcard subdomains | | ![](https://img.shields.io/npm/dm/koa-sub-domain.svg?style=flat-square)
 [koa-isbot](https://www.npmjs.com/package/koa-isbot) - middleware detect bot crawler | | -
 [koa-toobusy](https://github.com/nswbmw/koa-toobusy) - Toobusy middleware for koa. | | ![](https://img.shields.io/npm/dm/koa-toobusy.svg?style=flat-square)
-[koa-handle-error](https://github.com/axross/koa-handle-error) - Error handler Middleware for Koa@2.x. | | ![](https://img.shields.io/npm/dm/koa-handle-error.svg?style=flat-square)
+[koa-handle-error](https://github.com/axross/koa-handle-error) - Error handler Middleware for Koa@2.x. | ✓ | ![](https://img.shields.io/npm/dm/koa-handle-error.svg?style=flat-square)
 
 ### Security
 
