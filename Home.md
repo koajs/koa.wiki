@@ -260,6 +260,7 @@ Name and description | Supports v2 | Downloads
 [koa-view](https://github.com/d-band/koa-view) - [Nunjucks](http://mozilla.github.io/nunjucks/) view rendering | | ![](https://img.shields.io/npm/dm/koa-view.svg?style=flat-square)  
 [koa-pug](https://github.com/chrisyip/koa-jade/tree/koa-pug) - a [Pug](http://pug-lang.com) (renamed Jade) middleware for Koa | | ![](https://img.shields.io/npm/dm/koa-pug.svg?style=flat-square)  
 [koa-artpl](https://github.com/einsqing/koa-artpl) - koa artTemplate engine | | ![](https://img.shields.io/npm/dm/koa-artpl.svg?style=flat-square)  
+[koa-nunjucks-next](https://github.com/beliefgp/koa-nunjucks-next) - [Nunjucks](http://mozilla.github.io/nunjucks/) view rendering, support asynchronous filters, render raw string | ✓ | ![](https://img.shields.io/npm/dm/koa-nunjucks-next.svg?style=flat-square)  
 
 ### Services
 
