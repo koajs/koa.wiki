@@ -306,6 +306,8 @@ Name and description | Supports v2 | Downloads
 [koa-error-ejs](https://github.com/gusnips/koa-error-ejs) - text, json, html error responses with ejs template support | | ![](https://img.shields.io/npm/dm/koa-error-ejs.svg?style=flat-square)
 [koa-notifier](https://github.com/nswbmw/koa-notifier) - Wrap `node-notifier` for koa, cute for test. | | ![](https://img.shields.io/npm/dm/koa-notifier.svg?style=flat-square)  
 [onerror](https://github.com/koajs/onerror) - an error handler for koa, hack ctx.onerror | | ![](https://img.shields.io/npm/dm/onerror.svg?style=flat-square)
+[koa-error-slack](https://github.com/rturk/koa-error-slack) - Send Koa errors to Slack | ✓ | | 
+
 
 ### Logging
 
