@@ -56,6 +56,7 @@ Name and description | Supports v2 | Downloads
 [koa-isbot](https://www.npmjs.com/package/koa-isbot) - middleware detect bot crawler | | -
 [koa-toobusy](https://github.com/nswbmw/koa-toobusy) - Toobusy middleware for koa. | | ![](https://img.shields.io/npm/dm/koa-toobusy.svg?style=flat-square)
 [koa-handle-error](https://github.com/axross/koa-handle-error) - Error handler Middleware for Koa@2.x. | ✓ | ![](https://img.shields.io/npm/dm/koa-handle-error.svg?style=flat-square)
+[koa-restql](https://www.npmjs.com/package/koa-restql) - Build RESTful API with single line of code. | | -
 
 ### Security
 
