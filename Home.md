@@ -237,7 +237,7 @@ Name and description | Supports v2 | Downloads
 [koa-csrf](https://github.com/koajs/csrf) - CSRF tokens | | ![](https://img.shields.io/npm/dm/koa-csrf.svg?style=flat-square) 
 [koa-session2](https://github.com/Secbone/koa-session2) - Middleware for Koa2 to get/set session use with custom stores such as Redis or mongodb | ✓ | ![](https://img.shields.io/npm/dm/koa-session2.svg?style=flat-square) 
 [koa-generic-session](https://github.com/dead-horse/koa-session) - connect-like session middleware | | ![](https://img.shields.io/npm/dm/koa-generic-session.svg?style=flat-square) 
-[koa-session-minimal](https://github.com/longztian/koa-session-minimal) - session middleware supports koa-generic-session core functionalities and stores | ✓ | ![](https://img.shields.io/npm/dm/koa-session-minimal.svg?style=flat-square) 
+[koa-session-minimal](https://github.com/longztian/koa-session-minimal) - a `Koa 2` rewrite of `koa-generic-session`, support its core functionalities and stores | ✓ | ![](https://img.shields.io/npm/dm/koa-session-minimal.svg?style=flat-square) 
 [koa-redis](https://github.com/dead-horse/koa-redis) - redis session store base on `koa-generic-session` | | ![](https://img.shields.io/npm/dm/koa-redis.svg?style=flat-square) 
 [koa-session-mongodb](https://github.com/aheckmann/koa-session-mongodb) - drop in replacement for koa-session based on Object.observe | | ![](https://img.shields.io/npm/dm/koa-session-mongodb.svg?style=flat-square) 
 [koa-mongodb-session](https://github.com/aheckmann/koa-mongodb-session) yieldable mongodb session modifications | | ![](https://img.shields.io/npm/dm/koa-mongodb-session.svg?style=flat-square) 
