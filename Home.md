@@ -34,6 +34,7 @@ Name and description | Downloads
 [koa2-kickstarter](https://github.com/umayr/koa2-kickstarter) - An opinionated boilerplate for koa v2 with batteries included. | -
 [koaton](https://github.com/gerard2p/koaton) - Koaton is a CLI tool that provides a nice starting point for full stack JavaScript Web development with Koa, Ember, and Node.js along with CaminateJS. | -
 [Pikachu](https://github.com/hiwanz/pikachu) - A Koa2 app boilerplate. | -
+[lorem-koa](https://github.com/Reda-bx/lorem-koa) - a CRUD application built with Koa. | -
 ## Middleware
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
