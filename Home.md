@@ -35,6 +35,7 @@ Name and description | Downloads
 [koaton](https://github.com/gerard2p/koaton) - Koaton is a CLI tool that provides a nice starting point for full stack JavaScript Web development with Koa, Ember, and Node.js along with CaminateJS. | -
 [Pikachu](https://github.com/hiwanz/pikachu) - A Koa2 app boilerplate. | -
 [lorem-koa](https://github.com/Reda-bx/lorem-koa) - a CRUD application built with Koa. | -
+[koahubjs](https://github.com/einsqing/koahubjs) - KoaHub.js -- Based on Koa platform Node web rapid development framework | -
 ## Middleware
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
