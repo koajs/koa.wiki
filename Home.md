@@ -169,6 +169,7 @@ Name and description | Supports v2 | Downloads
 [koa-stream](https://github.com/claudetech/koa-stream) - a send file utility supporting range request | | ![](https://img.shields.io/npm/dm/koa-stream.svg?style=flat-square)
 [koa-static-folder](https://github.com/janpieterz/koajs-static-folder) - Serve static files using a folder | | ![](https://img.shields.io/npm/dm/koa-static-folder.svg?style=flat-square)
 [koa-static2](https://github.com/Secbone/koa-static2) - Middleware for Koa2 to serve a folder with Babel  | ✓ | ![](https://img.shields.io/npm/dm/koa-static2.svg?style=flat-square)
+[koa2-serve-index](https://github.com/jsl9208/koa2-serve-index) - A Koa2 middleware serves pages that contain directory listings for a given path, based on Express's serve-index | ✓ | ![](https://img.shields.io/npm/dm/koa2-serve-index.svg?style=flat-square)
 
 ### SPDY
 
