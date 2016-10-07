@@ -78,7 +78,7 @@ Name and description | Supports v2 | Downloads
 [koa-body](https://github.com/dlau/koa-body) - parse http request body | | ![](https://img.shields.io/npm/dm/koa-body.svg?style=flat-square) 
 [hal-body](https://github.com/seznam/hal-body) - parse hal+json request body | | ![](https://img.shields.io/npm/dm/hal-body.svg?style=flat-square) 
 [koa-parse-json](https://github.com/madbence/koa-parse-json) - parse JSON request body | | ![](https://img.shields.io/npm/dm/koa-parse-json.svg?style=flat-square) 
-[koa-better-body](https://github.com/tunnckoCore/koa-better-body) - a http request parser with support for `urlencoded`, `multipart` and `json` bodies! | | ![](https://img.shields.io/npm/dm/koa-better-body.svg?style=flat-square) 
+[koa-better-body](https://github.com/tunnckoCore/koa-better-body) - :sparkles: Full-featured koa body parser! :star2: Support parsing text, buffer, json, json patch, json api, csp-report, multipart, form and urlencoded bodies. Works for koa@1, koa@2 and will work for koa@3 with `koa-convert`. :sparkles: | ✓ | ![](https://img.shields.io/npm/dm/koa-better-body.svg?style=flat-square) 
 [koa-bodyparser](https://github.com/koajs/body-parser) - a body parser for koa, base on co-body | ✓ | ![](https://img.shields.io/npm/dm/koa-bodyparser.svg?style=flat-square) 
 [koa-multer](https://github.com/koa-modules/multer) - handling multipart/form-data for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-multer.svg?style=flat-square) 
 [koa-json-body](https://github.com/venables/koa-json-body) - parse JSON http request bodies | ✓ | ![](https://img.shields.io/npm/dm/koa-json-body.svg?style=flat-square)
@@ -101,7 +101,7 @@ Name and description | Supports v2 | Downloads
 -------------------- | :---------: | ----------
 [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware | | ![](https://img.shields.io/npm/dm/koa-ratelimit.svg?style=flat-square) 
 [koa-better-ratelimit](https://github.com/tunnckoCore/koa-better-ratelimit) - support black/white lists, Retry-After header, 429 status, in-memory store. | | ![](https://img.shields.io/npm/dm/koa-better-ratelimit.svg?style=flat-square) 
-[koa-ip-filter](https://github.com/tunnckoCore/koa-ip-filter) - Filter request IPs or custom ID with glob patterns, array, string, regexp or matcher function. Support custom 403 Forbidden message and custom ID. | | ![](https://img.shields.io/npm/dm/koa-ip-filter.svg?style=flat-square) 
+[koa-ip-filter](https://github.com/tunnckoCore/koa-ip-filter) - Middleware for koa that filters IPs against glob patterns, RegExp, string or array of globs using `ip-filter` and `micromatch`. Support custom 403 Forbidden message and custom ID. | ✓ | ![](https://img.shields.io/npm/dm/koa-ip-filter.svg?style=flat-square) 
 
 ### Vhost
 
