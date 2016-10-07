@@ -64,7 +64,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
-[koa-ip-filter](https://github.com/tunnckoCore/koa-ip-filter) - Filter request IPs or custom ID with glob patterns, array, string, regexp or matcher function. Support custom 403 Forbidden message and custom ID. | | ![](https://img.shields.io/npm/dm/koa-ip-filter.svg?style=flat-square) 
+[koa-ip-filter](https://github.com/tunnckoCore/koa-ip-filter) - Middleware for koa that filters IPs against glob patterns, RegExp, string or array of globs using `ip-filter` and `micromatch`. Support custom 403 Forbidden message and custom ID. | ✓ | ![](https://img.shields.io/npm/dm/koa-ip-filter.svg?style=flat-square)
 [koa-helmet](https://github.com/venables/koa-helmet) - security headers for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-helmet.svg?style=flat-square) 
 [koa-ip](https://github.com/MangroveTech/koa-ip) - Ip filter middleware for koa, support whitelist and blacklist | | ![](https://img.shields.io/npm/dm/koa-ip.svg?style=flat-square) 
 [koa-acl](https://github.com/Jackong/koa-acl) - ACL middleware for koa | | ![](https://img.shields.io/npm/dm/koa-acl.svg?style=flat-square) 
