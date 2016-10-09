@@ -5,6 +5,7 @@ Frameworks, boilerplates and other starter kits using Koa.
 Name and description | Downloads
 -------------------- | -------------
 [EasyNode](https://github.com/easynode/easynode) is a framework for microservice written with es6 and integrated a light web service based on koa and a light tcp servic based on native socket. You can utilize all feature characters of ES6 in the framework.| ![](https://img.shields.io/npm/dm/easynode.svg?style=flat-square)
+[koa.io](https://github.com/koajs/koa.io) realtime web framework, built on Socket.IO
 [api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate | -
 [koa-generator](https://github.com/base-n/koa-generator) - Koa' application generator just like express-generator(support 1.x && 2.x) | ![](https://img.shields.io/npm/dm/koa-generator.svg?style=flat-square)
 [koa-gen](https://github.com/dominhhai/koa-generator) - Express liked generator with [standard style](https://github.com/feross/standard) and gulp-nodemon (Koa v1.x & v2.x) | ![](https://img.shields.io/npm/dm/koa-gen.svg?style=flat-square)
