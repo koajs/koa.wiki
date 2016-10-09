@@ -254,6 +254,7 @@ Name and description | Supports v2 | Downloads
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
 ~~[koa-locals](https://github.com/koa-modules/locals) - local variables for templates render~~, use of `ctx.state` instead of `ctx.locals` | | ![](https://img.shields.io/npm/dm/koa-locals.svg?style=flat-square)
+[koa-bel](https://github.com/tunnckoCore/koa-bel) - Simple javascript views, built to be used with [bel](https://github.com/shama/bel), but will also work with `yo-yo` or even just plain JS files returning a stream | ✓ | ![](https://img.shields.io/npm/dm/koa-bel.svg?style=flat-square) 
 [koa-views](https://github.com/queckezz/koa-views) - Render your views with almost any templating engine | ✓ | ![](https://img.shields.io/npm/dm/koa-views.svg?style=flat-square) 
 [koa-ejs](https://github.com/dead-horse/koa-ejs) - Focus on [ejs](https://github.com/visionmedia/ejs) and support full feature include `layout`, `filters`, `locals`, `include`. | ✓ | ![](https://img.shields.io/npm/dm/koa-ejs.svg?style=flat-square)  
 [co-ejs](https://github.com/nswbmw/co-ejs) - koa ejs view render middleware. | | ![](https://img.shields.io/npm/dm/co-ejs.svg?style=flat-square) 
