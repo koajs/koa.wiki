@@ -286,6 +286,7 @@ Name and description | Supports v2 | Downloads
 [koa-graphql](https://github.com/chentsulin/koa-graphql) - Koa middleware for creating a GraphQL HTTP server. | | ![](https://img.shields.io/npm/dm/koa-graphql.svg?style=flat-square)  
 [koa-graphiql](https://github.com/exponentjs/koa-graphiql) - Koa middleware for serving a GraphiQL IDE. | ✓ | ![](https://img.shields.io/npm/dm/koa-graphiql.svg?style=flat-square)  
 [koa-mongoose](https://github.com/Jackong/koa-mongoose) - mongoose middleware for koa | | ![](https://img.shields.io/npm/dm/koa-mongoose.svg?style=flat-square)
+[koa-orm](https://github.com/d-band/koa-orm) - koa orm using sequelize & squel | | ![](https://img.shields.io/npm/dm/koa-orm.svg?style=flat-square)
 
 ### CSS Preprocessor
 
