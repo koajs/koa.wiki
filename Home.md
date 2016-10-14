@@ -156,6 +156,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
+[koa-better-router](https://github.com/tunnckoCore/koa-better-serve) - Small, simple and correct serving of files, using `koa-send` - nothing more. | ✓ | ![](https://img.shields.io/npm/dm/koa-better-serve.svg?style=flat-square)
 [koa-serve](https://github.com/adamkdean/koa-serve) - Koa middleware for serving static files | | ![](https://img.shields.io/npm/dm/koa-serve.svg?style=flat-square) 
 [koa-send](https://github.com/koajs/send) - a send file utility | ✓ | ![](https://img.shields.io/npm/dm/koa-send.svg?style=flat-square) 
 [koa-sendfile](https://github.com/koajs/sendfile) - a barebone send file utility | ✓ | ![](https://img.shields.io/npm/dm/koa-sendfile.svg?style=flat-square) 
