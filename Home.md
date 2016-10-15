@@ -89,13 +89,13 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
+[koa-better-router](https://github.com/tunnckoCore/koa-better-router) - Fast, simple, smart and correct routing for `koa`, using `path-match`. Foundation for building powerful, flexible and RESTful APIs easily. | ✓ | ![](https://img.shields.io/npm/dm/koa-better-router.svg?style=flat-square)
+[koa-rest-router](https://github.com/tunnckoCore/koa-rest-router) - Most powerful, flexible and composable router for building enterprise RESTful APIs easily! | ✓ | ![](https://img.shields.io/npm/dm/koa-rest-router.svg?style=flat-square)
 [koa-input](https://github.com/Jackong/koa-input) - parameter(support query, params, body and headers etc.) validate middleware for koa | | ![](https://img.shields.io/npm/dm/koa-input.svg?style=flat-square)
 [koa-validate](https://github.com/RocksonZeta/koa-validate) - parameter validate middleware for koa | | ![](https://img.shields.io/npm/dm/koa-validate.svg?style=flat-square) 
 [koa-scheme](https://github.com/MangroveTech/koa-scheme) - parameter validation middleware for koa | | ![](https://img.shields.io/npm/dm/koa-scheme.svg?style=flat-square) 
 [koa-router-validator](https://github.com/nswbmw/koa-router-validator) - Validator middleware for [koa-router](https://github.com/alexmingoia/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-validator.svg?style=flat-square)
 [koa-router-schema](https://github.com/nswbmw/koa-router-schema) - Schema validate middleware for [koa-router](https://github.com/alexmingoia/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-schema.svg?style=flat-square)
-[koa-better-router](https://github.com/tunnckoCore/koa-better-router) - Fast, simple, smart and correct routing for `koa`, using `path-match`. Foundation for building powerful, flexible and RESTful APIs easily. | ✓ | ![](https://img.shields.io/npm/dm/koa-better-router.svg?style=flat-square)
-[koa-rest-router](https://github.com/tunnckoCore/koa-rest-router) - Building powerful, flexible and RESTful APIs for enterprise easily. | ✓ | ![](https://img.shields.io/npm/dm/koa-rest-router.svg?style=flat-square)
 [koa-context-validator](https://github.com/chentsulin/koa-context-validator) - A robust context validator for koajs. Use Joi behind the scenes. | ✓ | ![](https://img.shields.io/npm/dm/koa-context-validator.svg?style=flat-square)
 
 ### Rate Limiting
@@ -119,7 +119,7 @@ Name and description | Supports v2 | Downloads
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
 [koa-better-router](https://github.com/tunnckoCore/koa-better-router) - Fast, simple, smart and correct routing for `koa`, using `path-match`. Foundation for building powerful, flexible and RESTful APIs easily. | ✓ | ![](https://img.shields.io/npm/dm/koa-better-router.svg?style=flat-square)
-[koa-rest-router](https://github.com/tunnckoCore/koa-rest-router) - Building powerful, flexible and RESTful APIs for enterprise easily. | ✓ | ![](https://img.shields.io/npm/dm/koa-rest-router.svg?style=flat-square)
+[koa-rest-router](https://github.com/tunnckoCore/koa-rest-router) - Most powerful, flexible and composable router for building enterprise RESTful APIs easily! | ✓ | ![](https://img.shields.io/npm/dm/koa-rest-router.svg?style=flat-square)
 [koa-mount](https://github.com/koajs/mount) - mount koa applications as middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-mount.svg?style=flat-square) 
 [koa-route](https://github.com/koajs/route) - uber simple routing middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-route.svg?style=flat-square) 
 [koa-routing](https://github.com/ivpusic/koa-routing) - routing middleware | | ![](https://img.shields.io/npm/dm/koa-routing.svg?style=flat-square) 
