@@ -47,6 +47,7 @@ See [Readme.md](https://github.com/koajs/koa/tree/v2.x#old-signature-middleware-
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ---------
+[koa-exception](https://www.npmjs.com/package/koa-exception) - Exception Handler Middleware Base on Koa@1.x | | ![](https://img.shields.io/npm/dm/koa-exception.svg?style=flat-square)
 [koa-webpack](https://github.com/shellscape/koa-webpack) - Development and Hot Module Reload Middleware for Koa2. Simple setup and use. Composes webpack-dev-middleware and webpack-hot-middleware. | ✓ | ![](https://img.shields.io/npm/dm/koa-webpack.svg?style=flat-square)
 [koa-webpack-middleware](https://github.com/leecade/koa-webpack-middleware) - webpack-dev-middleware for koa2 with HMR (Hot Module Replacement). | ✓ | ![](https://img.shields.io/npm/dm/koa-webpack-middleware.svg?style=flat-square)
 [koa-hello-world](https://github.com/tunnckoCore/koa-hello-world) - Koa 'Hello World' middleware, useful for testing | | ![](https://img.shields.io/npm/dm/koa-hello-world.svg?style=flat-square) 
