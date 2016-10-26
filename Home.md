@@ -348,6 +348,7 @@ Name and description | Supports v2 | Downloads
 [koa-morgan](https://github.com/koa-modules/morgan) - Morgan for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-morgan.svg?style=flat-square) 
 [koa-winston](https://github.com/TrovaModa/koa-winston) - Winston wrapper for koa | | ![](https://img.shields.io/npm/dm/koa-winston.svg?style=flat-square) 
 [koa-slowlog](https://github.com/nswbmw/koa-slowlog) - slowlog for koa, based on [co-slowlog](https://github.com/nswbmw/co-slowlog) | | ![](https://img.shields.io/npm/dm/koa-slowlog.svg?style=flat-square)
+[koa-yield-breakpoint](https://github.com/nswbmw/koa-yield-breakpoint) - Add breakpoints around `yield` expression especially for koa@1 | | ![](https://img.shields.io/npm/dm/koa-yield-breakpoint.svg?style=flat-square)
 
 ### Metrics
 
