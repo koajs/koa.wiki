@@ -17,7 +17,7 @@ Name and description | Downloads
 [cottage](https://github.com/therne/cottage) - Simple, fastest microframework based on Koa | ![](https://img.shields.io/npm/dm/cottage.svg?style=flat-square)
 [koa-mvc](https://github.com/gusnips/node-koa-mvc) - Opinionated and minimalist MVC generator | ![](https://img.shields.io/npm/dm/koa-mvc.svg?style=flat-square)
 [surface](https://github.com/zedgu/surface) - A tiny middleware of RESTful API for koa | ![](https://img.shields.io/npm/dm/surface.svg?style=flat-square)
-[koanect](https://github.com/zillow-oc/Koanect) - A bare minimum framework that allows your web app to run standalone or to be packaged and included in other koanect apps | -
+[koanect](https://github.com/zillow-oc/Koanect) - A bare minimum framework that allows your web app to run standalone or to be packaged and included in other koanect apps | ![](https://img.shields.io/npm/dm/koanect.svg?style=flat-square)
 [roo](http://github.com/lapwinglabs/roo) – jump-start your web app with a thin layer on top of koa to reduce initial boilerplate | ![](https://img.shields.io/npm/dm/roo.svg?style=flat-square)
 [resourced](https://github.com/colin-jack/resourced) - A resource-oriented DSL for configuring koa | ![](https://img.shields.io/npm/dm/resourced.svg?style=flat-square)
 [kona](https://github.com/jbielick/kona) - a modular MVC framework and middleware stack built on koa | ![](https://img.shields.io/npm/dm/kona.svg?style=flat-square)
@@ -29,10 +29,10 @@ Name and description | Downloads
 [Paloma](https://github.com/palomajs/paloma) - An angluar-like MVC framework | ![](https://img.shields.io/npm/dm/paloma.svg?style=flat-square)
 [koa-socket](https://github.com/mattstyles/koa-socket) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa and allows koa-style middleware for sockets | ![](https://img.shields.io/npm/dm/koa-socket.svg?style=flat-square)
 [koa2-boilerplate](https://github.com/geekplux/koa2-boilerplate) - A minimal boilerplate of koa v2. | ![](https://img.shields.io/npm/dm/koa2-boilerplate.svg?style=flat-square)
-[koa2-starter-example](https://github.com/ptariche/ecma7-koa2-starter) - A starter for koa v2 with couchbase | -
-[koa-skeleton](https://github.com/tomhardman0/koa-skeleton) - Front end skeleton with koa backend | -
+[koa2-starter-example](https://github.com/ptariche/ecma7-koa2-starter) - A starter for koa v2 with couchbase | ![](https://img.shields.io/npm/dm/koa2-starter-example.svg?style=flat-square)
+[koa-skeleton](https://github.com/tomhardman0/koa-skeleton) - Front end skeleton with koa backend | ![](https://img.shields.io/npm/dm/koa-skeleton.svg?style=flat-square)
 [node-koajs-rest-skeleton](https://github.com/ria-com/node-koajs-rest-skeleton) - A simple Koajs 2.0 Application REST Skeleton (Koa v1.x & v2.x) | ![](https://img.shields.io/npm/dm/node-koajs-rest-skeleton.svg?style=flat-square)
-[koa-grace](https://github.com/xiongwilee/koa-grace) - A Nodejs SFB(Separation of Front and Back ends) framework, build with koa.（基于koa的标准前后端分离框架）| -
+[koa-grace](https://github.com/xiongwilee/koa-grace) - A Nodejs SFB(Separation of Front and Back ends) framework, build with koa.（基于koa的标准前后端分离框架）| ![](https://img.shields.io/npm/dm/koa-grace.svg?style=flat-square)
 [koa2-kickstarter](https://github.com/umayr/koa2-kickstarter) - An opinionated boilerplate for koa v2 with batteries included. | ![](https://img.shields.io/npm/dm/koa2-kickstarter.svg?style=flat-square)
 [koaton](https://github.com/gerard2p/koaton) - Koaton is a CLI tool that provides a nice starting point for full stack JavaScript Web development with Koa, Ember, and Node.js along with CaminateJS. | ![](https://img.shields.io/npm/dm/koaton.svg?style=flat-square)
 [Pikachu](https://github.com/hiwanz/pikachu) - A Koa2 app boilerplate. | ![](https://img.shields.io/npm/dm/pikachu.svg?style=flat-square)
