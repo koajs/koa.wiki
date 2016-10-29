@@ -4,7 +4,7 @@ Frameworks, boilerplates and other starter kits using Koa.
 
 Name and description | Downloads
 -------------------- | -------------
-[js-api](https://github.com/soygul/js-api) - JavaScript/JSON objects to REST API in seconds. | ![](https://img.shields.io/npm/dm/js-api.svg?style=flat-square) ![](https://img.shields.io/github/stars/koajs/koa.svg?style=social&label=Star) 
+[js-api](https://github.com/soygul/js-api) - JavaScript/JSON objects to REST API in seconds. | ![](https://img.shields.io/npm/dm/js-api.svg?style=flat-square) ![](https://img.shields.io/github/stars/js-api.svg?style=social&label=Star) 
 [EasyNode](https://github.com/easynode/easynode) is a framework for microservice written with es6 and integrated a light web service based on koa and a light tcp servic based on native socket. You can utilize all feature characters of ES6 in the framework.| ![](https://img.shields.io/npm/dm/easynode.svg?style=flat-square)
 [koa.io](https://github.com/koajs/koa.io) realtime web framework, built on Socket.IO | ![](https://img.shields.io/npm/dm/koa.io.svg?style=flat-square)
 [api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate | ![](https://img.shields.io/npm/dm/api-boilerplate.svg?style=flat-square)
