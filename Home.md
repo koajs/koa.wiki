@@ -7,7 +7,7 @@ Name and description | Downloads
 [js-api](https://github.com/soygul/js-api) - JavaScript/JSON objects to REST API in seconds. | ![](https://img.shields.io/npm/dm/js-api.svg?style=flat-square)
 [EasyNode](https://github.com/easynode/easynode) is a framework for microservice written with es6 and integrated a light web service based on koa and a light tcp servic based on native socket. You can utilize all feature characters of ES6 in the framework.| ![](https://img.shields.io/npm/dm/easynode.svg?style=flat-square)
 [koa.io](https://github.com/koajs/koa.io) realtime web framework, built on Socket.IO | ![](https://img.shields.io/npm/dm/koa.io.svg?style=flat-square)
-[api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate | -
+[api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate | ![](https://img.shields.io/npm/dm/api-boilerplate.svg?style=flat-square)
 [koa-generator](https://github.com/base-n/koa-generator) - Koa' application generator just like express-generator(support 1.x && 2.x) | ![](https://img.shields.io/npm/dm/koa-generator.svg?style=flat-square)
 [koa-gen](https://github.com/dominhhai/koa-generator) - Express liked generator with [standard style](https://github.com/feross/standard) and gulp-nodemon (Koa v1.x & v2.x) | ![](https://img.shields.io/npm/dm/koa-gen.svg?style=flat-square)
 [koala](https://github.com/koajs/koala) - a more feature-rich version of Koa, including many middleware and utilities | ![](https://img.shields.io/npm/dm/koala.svg?style=flat-square)
@@ -31,13 +31,13 @@ Name and description | Downloads
 [koa2-boilerplate](https://github.com/geekplux/koa2-boilerplate) - A minimal boilerplate of koa v2. | ![](https://img.shields.io/npm/dm/koa2-boilerplate.svg?style=flat-square)
 [koa2-starter-example](https://github.com/ptariche/ecma7-koa2-starter) - A starter for koa v2 with couchbase | -
 [koa-skeleton](https://github.com/tomhardman0/koa-skeleton) - Front end skeleton with koa backend | -
-[node-koajs-rest-skeleton](https://github.com/ria-com/node-koajs-rest-skeleton) - A simple Koajs 2.0 Application REST Skeleton (Koa v1.x & v2.x) | -
+[node-koajs-rest-skeleton](https://github.com/ria-com/node-koajs-rest-skeleton) - A simple Koajs 2.0 Application REST Skeleton (Koa v1.x & v2.x) | ![](https://img.shields.io/npm/dm/node-koajs-rest-skeleton.svg?style=flat-square)
 [koa-grace](https://github.com/xiongwilee/koa-grace) - A Nodejs SFB(Separation of Front and Back ends) framework, build with koa.（基于koa的标准前后端分离框架）| -
-[koa2-kickstarter](https://github.com/umayr/koa2-kickstarter) - An opinionated boilerplate for koa v2 with batteries included. | -
-[koaton](https://github.com/gerard2p/koaton) - Koaton is a CLI tool that provides a nice starting point for full stack JavaScript Web development with Koa, Ember, and Node.js along with CaminateJS. | -
-[Pikachu](https://github.com/hiwanz/pikachu) - A Koa2 app boilerplate. | -
-[lorem-koa](https://github.com/Reda-bx/lorem-koa) - a CRUD application built with Koa. | -
-[koahubjs](https://github.com/einsqing/koahubjs) - KoaHub.js -- Based on Koa platform Node web rapid development framework (Use es6/7)| -
+[koa2-kickstarter](https://github.com/umayr/koa2-kickstarter) - An opinionated boilerplate for koa v2 with batteries included. | ![](https://img.shields.io/npm/dm/koa2-kickstarter.svg?style=flat-square)
+[koaton](https://github.com/gerard2p/koaton) - Koaton is a CLI tool that provides a nice starting point for full stack JavaScript Web development with Koa, Ember, and Node.js along with CaminateJS. | ![](https://img.shields.io/npm/dm/koaton.svg?style=flat-square)
+[Pikachu](https://github.com/hiwanz/pikachu) - A Koa2 app boilerplate. | ![](https://img.shields.io/npm/dm/pikachu.svg?style=flat-square)
+[lorem-koa](https://github.com/Reda-bx/lorem-koa) - a CRUD application built with Koa. | ![](https://img.shields.io/npm/dm/lorem-koa.svg?style=flat-square)
+[koahubjs](https://github.com/einsqing/koahubjs) - KoaHub.js -- Based on Koa platform Node web rapid development framework (Use es6/7)| ![](https://img.shields.io/npm/dm/koahubjs.svg?style=flat-square)
 ## Middleware
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
