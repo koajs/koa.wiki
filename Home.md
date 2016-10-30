@@ -333,6 +333,7 @@ Name and description | Supports v2 | Downloads
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
 [koa-logger](https://github.com/koajs/logger) - development style logger | ✓ | ![](https://img.shields.io/npm/dm/koa-logger.svg?style=flat-square) 
+[concurrency-logger](https://github.com/PabloSichert/concurrency-logger) - logging requests concurrently and in context | ✓ | ![](https://img.shields.io/npm/dm/concurrency-logger.svg?style=flat-square) 
 [koa-mongolog](https://github.com/coderaiser/koa-mongolog) - logging http queries to MongoDB | | ![](https://img.shields.io/npm/dm/koa-mongolog.svg?style=flat-square) 
 ~~[koa-mongodb-logger](https://github.com/koajs/mongodb-logger) - log and profile Koa requests to MongoDB~ | | ![](https://img.shields.io/npm/dm/koa-mongodb-logger.svg?style=flat-square)
 [koa-log4js](https://github.com/Pana/koa-log4js) - log4js logger middleware for koa | | ![](https://img.shields.io/npm/dm/koa-log4js.svg?style=flat-square) 
