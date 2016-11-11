@@ -272,7 +272,7 @@ Name and description | Supports v2 | Downloads
 [koa-swig](https://github.com/koa-modules/swig) - Focus on [swig](http://paularmstrong.github.io/swig/), support tags, filters, and extensions. | ✓ | ![](https://img.shields.io/npm/dm/koa-swig.svg?style=flat-square) 
 [koa-swig-render](https://github.com/JiangJie/koa-swig-render) - Focus on [swig](http://paularmstrong.github.io/swig/), used as a middleware. | | ![](https://img.shields.io/npm/dm/koa-swig-render.svg?style=flat-square)  
 [koa-hbs](https://github.com/jwilm/koa-hbs/) - Express-style Handlebars view rendering. | | ![](https://img.shields.io/npm/dm/koa-hbs.svg?style=flat-square) 
-[koahub-handlebars](https://github.com/einsqing/koahub-handlebars/) - Handlebars view rendering, Use async/await | ✓ | ![](https://img.shields.io/npm/dm/koahub-handlebars.svg?style=flat-square)) 
+[koahub-handlebars](https://github.com/einsqing/koahub-handlebars) - Handlebars view rendering, Use async/await | ✓ | ![](https://img.shields.io/npm/dm/koahub-handlebars.svg?style=flat-square) 
 [koa-jade](https://github.com/chrisyip/koa-jade) - a [Jade](http://jade-lang.com) middleware for Koa | | ![](https://img.shields.io/npm/dm/koa-jade.svg?style=flat-square)  
 [koa-handlebars](https://github.com/dominicbarnes/koa-handlebars) - [Handlebars](http://handlebarsjs.com/) view rendering | | ![](https://img.shields.io/npm/dm/koa-handlebars.svg?style=flat-square)  
 [koajs-nunjucks](https://github.com/Faeson/koajs-nunjucks) - [Nunjucks](http://mozilla.github.io/nunjucks/) view rendering | ✓ | ![](https://img.shields.io/npm/dm/koajs-nunjucks.svg?style=flat-square)  
