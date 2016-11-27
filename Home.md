@@ -232,7 +232,7 @@ Name and description | Supports v2 | Downloads
 -------------------- | :---------: | ----------
 [koa-basic-auth](https://github.com/koajs/basic-auth) - simple user/pass basic auth | ✓ | ![](https://img.shields.io/npm/dm/koa-basic-auth.svg?style=flat-square) 
 [koa-passport](https://github.com/rkusa/koa-passport) - Passport middleware for Koa | ✓ | ![](https://img.shields.io/npm/dm/koa-passport.svg?style=flat-square) 
-[koa-jwt](https://github.com/stiang/koa-jwt) - JWT (JSON Web Tokens) verification | | ![](https://img.shields.io/npm/dm/koa-jwt.svg?style=flat-square) 
+[koa-jwt](https://github.com/stiang/koa-jwt) - JWT (JSON Web Tokens) verification | ✓ | ![](https://img.shields.io/npm/dm/koa-jwt.svg?style=flat-square) 
 [koa-jwt-mongo](https://github.com/miserylee/koa-jwt-mongo) - Deal with JSON-web-token in mongodb | | ![](https://img.shields.io/npm/dm/koa-jwt-mongo.svg?style=flat-square)
 [koa-user](https://github.com/chunpu/koa-user) - simple user module with tokens | | ![](https://img.shields.io/npm/dm/koa-user.svg?style=flat-square) 
 [koa-statelessauth](https://github.com/jchannon/koa-statelessauth) - custom validation based on `Authorization` header | | ![](https://img.shields.io/npm/dm/koa-statelessauth.svg?style=flat-square) 
