@@ -286,7 +286,7 @@ Name and description | Supports v2 | Downloads
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
 [koa-pg](https://github.com/chilts/koa-pg) - Handle your Pg database connections automatically. | | ![](https://img.shields.io/npm/dm/koa-pg.svg?style=flat-square) 
-[koa-mongo](https://github.com/MangroveTech/koa-mongo) - MongoDB middleware for koa, support connection pool. | | ![](https://img.shields.io/npm/dm/koa-mongo.svg?style=flat-square) 
+[koa-mongo](https://github.com/MangroveTech/koa-mongo) - MongoDB middleware for koa, support connection pool. | ✓ | ![](https://img.shields.io/npm/dm/koa-mongo.svg?style=flat-square) 
 [koa-redis-pool](https://github.com/MangroveTech/koa-redis-pool) - Redis middleware for koa, support connection pool. | | ![](https://img.shields.io/npm/dm/koa-redis-pool.svg?style=flat-square) 
 [koa-waterline](https://github.com/ptariche/koa-waterline) koa middlware for your waterline orm | | ![](https://img.shields.io/npm/dm/koa-waterline.svg?style=flat-square)  
 [koa-pgp](https://github.com/ptariche/koa-pgp) koa middlware that speaks pgp | | ![](https://img.shields.io/npm/dm/koa-pgp.svg?style=flat-square)  
