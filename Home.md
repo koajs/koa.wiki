@@ -80,7 +80,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
-[koa-body](https://github.com/dlau/koa-body) - parse http request body | | ![](https://img.shields.io/npm/dm/koa-body.svg?style=flat-square) 
+[koa-body](https://github.com/dlau/koa-body) - parse http request body | ✓ | ![](https://img.shields.io/npm/dm/koa-body.svg?style=flat-square) 
 [hal-body](https://github.com/seznam/hal-body) - parse hal+json request body | | ![](https://img.shields.io/npm/dm/hal-body.svg?style=flat-square) 
 [koa-parse-json](https://github.com/madbence/koa-parse-json) - parse JSON request body | | ![](https://img.shields.io/npm/dm/koa-parse-json.svg?style=flat-square) 
 [koa-better-body](https://github.com/tunnckoCore/koa-better-body) - :sparkles: Full-featured koa body parser! :star2: Support parsing text, buffer, json, json patch, json api, csp-report, multipart, form and urlencoded bodies. Works for koa@1, koa@2 and will work for koa@3 with `koa-convert`. :sparkles: | ✓ | ![](https://img.shields.io/npm/dm/koa-better-body.svg?style=flat-square) 
