@@ -38,7 +38,7 @@ Name and description | Downloads
 [Pikachu](https://github.com/hiwanz/pikachu) - A Koa2 app boilerplate. | ![](https://img.shields.io/npm/dm/pikachu.svg?style=flat-square)
 [lorem-koa](https://github.com/Reda-bx/lorem-koa) - a CRUD application built with Koa. | ![](https://img.shields.io/npm/dm/lorem-koa.svg?style=flat-square)
 [koahubjs](https://github.com/einsqing/koahubjs) - KoaHub.js -- Based on Koa platform Node web rapid development framework (Use es6/7)| ![](https://img.shields.io/npm/dm/koahubjs.svg?style=flat-square)
-[javascript-boilerplate](https://github.com/marmelab/javascript-boilerplate) - Node.js+Koa.js+PostgreSQL+React.js+Webpack+Mocha+Makefile, a starter kit for new apps. |
+[javascript-boilerplate](https://github.com/marmelab/javascript-boilerplate) - Node.js+Koa.js+PostgreSQL+React.js+Webpack+Mocha+Makefile, a starter kit for new apps. | ![](https://img.shields.io/github/stars/marmelab/javascript-boilerplate.svg?style=social&label=Star) 
 ## Middleware
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
