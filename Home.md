@@ -259,7 +259,7 @@ Name and description | Supports v2 | Downloads
 [koa-mongodb-session](https://github.com/aheckmann/koa-mongodb-session) yieldable mongodb session modifications | | ![](https://img.shields.io/npm/dm/koa-mongodb-session.svg?style=flat-square) 
 [koa-level](https://github.com/purposeindustries/koa-level) - LevelDB session store for `koa-generic-session` | | ![](https://img.shields.io/npm/dm/koa-level.svg?style=flat-square) 
 [koa-flash](https://github.com/rickharrison/koa-flash) - flash messages for koa-session | | ![](https://img.shields.io/npm/dm/koa-flash.svg?style=flat-square)
-[koa-flash-simple](https://github.com/ifraixedes/koa-flash-simple) - Stupidly simple flash messages for koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-flash-simple.svg?style=flat-square) 
+[koa-flash-simple](https://github.com/ifraixedes/node-koa-flash-simple) - Stupidly simple flash messages for koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-flash-simple.svg?style=flat-square) 
 
 ### Templating
 
