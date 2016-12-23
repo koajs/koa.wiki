@@ -305,6 +305,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
+[koa.sass](https://github.com/clthck/koa-sass) - Koa@2 middleware for processing sass files. | ✓ | ![](https://img.shields.io/npm/dm/koa.sass.svg?style=flat-square)
 [koa-stylus](https://github.com/yosssi/koa-stylus) - Stylus middleware for Koa | | ![](https://img.shields.io/npm/dm/koa-stylus.svg?style=flat-square) 
 [koa-less](https://github.com/chosecz/koa-less) - LESS middleware for Koa | | ![](https://img.shields.io/npm/dm/koa-less.svg?style=flat-square) 
 [koa-lessie](https://github.com/bodokaiser/koa-lessie) - LESS middleware (lighter implementation) | | ![](https://img.shields.io/npm/dm/koa-lessie.svg?style=flat-square) 
