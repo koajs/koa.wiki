@@ -282,6 +282,7 @@ Name and description | Supports v2 | Downloads
 [koa-pug](https://github.com/chrisyip/koa-jade/tree/koa-pug) - a [Pug](https://pugjs.org/api/getting-started.html) (renamed Jade) middleware for Koa | | ![](https://img.shields.io/npm/dm/koa-pug.svg?style=flat-square)  
 [koa-artpl](https://github.com/einsqing/koa-artpl) - koa artTemplate engine | | ![](https://img.shields.io/npm/dm/koa-artpl.svg?style=flat-square)  
 [koa-nunjucks-next](https://github.com/beliefgp/koa-nunjucks-next) - [Nunjucks](http://mozilla.github.io/nunjucks/) view rendering, support asynchronous filters, render raw string | ✓ | ![](https://img.shields.io/npm/dm/koa-nunjucks-next.svg?style=flat-square)  
+[koa-xtpl](https://github.com/zce/koa-xtpl) - A node.js wrapper around xtemplate engine (easier for Koa 2) | ✓ | ![](https://img.shields.io/npm/dm/koa-xtpl.svg?style=flat-square)  
 
 ### Services
 
