@@ -5,6 +5,7 @@ Frameworks, boilerplates and other starter kits using Koa.
 Name and description | Downloads
 -------------------- | -------------
 [koahubjs](https://github.com/einsqing/koahubjs) - KoaHub.js -- Based on Koa platform Node web rapid development framework (Use es6/7)| ![](https://img.shields.io/npm/dm/koahubjs.svg?style=flat-square)
+[koahub-cli](https://github.com/einsqing/koahub-cli) - KoaHub-cli -- automatically compile Babel ES6/7 and automatic restart after file modification | ![](https://img.shields.io/npm/dm/koahub-cli.svg?style=flat-square)
 [js-api](https://github.com/soygul/js-api) - JavaScript/JSON objects to REST API in seconds. | ![](https://img.shields.io/npm/dm/js-api.svg?style=flat-square) ![](https://img.shields.io/github/stars/soygul/js-api.svg?style=social&label=Star) 
 [EasyNode](https://github.com/easynode/easynode) is a framework for microservice written with es6 and integrated a light web service based on koa and a light tcp servic based on native socket. You can utilize all feature characters of ES6 in the framework.| ![](https://img.shields.io/npm/dm/easynode.svg?style=flat-square)
 [koa.io](https://github.com/koajs/koa.io) realtime web framework, built on Socket.IO | ![](https://img.shields.io/npm/dm/koa.io.svg?style=flat-square)
