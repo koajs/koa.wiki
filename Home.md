@@ -350,7 +350,6 @@ Name and description | Supports v2 | Downloads
 [json-error](https://github.com/koajs/json-error) - error handler for pure-JSON apps | | ![](https://img.shields.io/npm/dm/json-error.png?style=flat-square) 
 [koa-json-logger](https://github.com/rudijs/koa-json-logger) - HTTP Request/Response/Error JSON format logger | | ![](https://img.shields.io/npm/dm/koa-json-logger.png?style=flat-square) 
 [koa-logger2](https://github.com/TomRoSystems/koa-logger2) - Apache like (combined) logging for koajs | | ![](https://img.shields.io/npm/dm/koa-logger2.png?style=flat-square) 
-[koa-sentry](https://github.com/poying/koa-sentry) - Koa middleware for Sentry logging platform | | ![](https://img.shields.io/npm/dm/koa-sentry.png?style=flat-square) 
 [koa-raven](https://github.com/nswbmw/koa-raven) - Raven middleware for koa | | ![](https://img.shields.io/npm/dm/koa-raven.png?style=flat-square) 
 [koa-morgan](https://github.com/koa-modules/morgan) - Morgan for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-morgan.png?style=flat-square) 
 [koa-winston](https://github.com/TrovaModa/koa-winston) - Winston wrapper for koa | | ![](https://img.shields.io/npm/dm/koa-winston.png?style=flat-square) 
