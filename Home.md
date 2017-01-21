@@ -154,6 +154,7 @@ Name and description | Supports v2 | Downloads
 [impress-router-table](https://github.com/magicdawn/impress-router-table) - Sails.js like routing for koa.js | ✓ | ![](https://img.shields.io/npm/dm/impress-router-table.png?style=flat-square)
 [koa-simple-router](https://github.com/gyson/koa-simple-router) - Simple and fast REST routing middleware (koa 2.x ready) | ✓ | ![](https://img.shields.io/npm/dm/koa-simple-router.png?style=flat-square)
 [koa-66](https://github.com/menems/koa-66) - Router for koa v2  | ✓ | ![](https://img.shields.io/npm/dm/koa-66.png?style=flat-square)
+[koa-react-router](https://github.com/afenton90/koa-react-router) - koa 2 middleware for React server side rendering and routing with [react-router](https://github.com/ReactTraining/react-router) | ✓ | ![](https://img.shields.io/npm/dm/koa-react-router.png)
 
 ### Documentation
 
