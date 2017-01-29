@@ -13,6 +13,7 @@ Name and description | Downloads
 [koa-generator](https://github.com/base-n/koa-generator) - Koa' application generator just like express-generator(support 1.x && 2.x) | ![](https://img.shields.io/npm/dm/koa-generator.png?style=flat-square)
 [koa-gen](https://github.com/dominhhai/koa-generator) - Express liked generator with [standard style](https://github.com/feross/standard) and gulp-nodemon (Koa v1.x & v2.x) | ![](https://img.shields.io/npm/dm/koa-gen.png?style=flat-square)
 [koala](https://github.com/koajs/koala) - a more feature-rich version of Koa, including many middleware and utilities | ![](https://img.shields.io/npm/dm/koala.png?style=flat-square)
+[koa-plus](https://github.com/venables/koa-plus) - Koa with added features (similar to koala) - optimized for building secure, scalable APIs | ![](https://img.shields.io/npm/dm/koa-plus.png?style=flat-square)
 [koan](https://github.com/soygul/koan) - Full stack JavaScript Web development boilerplate with Koa and Angular | ![](https://img.shields.io/github/stars/soygul/koan.svg?style=social&label=Star)
 [component-boilerplate-koa](https://github.com/component/boilerplate-koa) - component + koa boilerplate | ![](https://img.shields.io/npm/dm/component-boilerplate-koa.png?style=flat-square)
 [opinion](https://github.com/Empeeric/opinion) - Koa, and some modules so you can just start building | ![](https://img.shields.io/npm/dm/opinion.png?style=flat-square)
