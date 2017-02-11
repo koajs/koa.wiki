@@ -265,7 +265,7 @@ Name and description | Supports v2 | Downloads
 [koa-level](https://github.com/purposeindustries/koa-level) - LevelDB session store for `koa-generic-session` | | ![](https://img.shields.io/npm/dm/koa-level.png?style=flat-square) 
 [koa-flash](https://github.com/rickharrison/koa-flash) - flash messages for koa-session | | ![](https://img.shields.io/npm/dm/koa-flash.png?style=flat-square)
 [koa-flash-simple](https://github.com/ifraixedes/node-koa-flash-simple) - Stupidly simple flash messages for koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-flash-simple.png?style=flat-square) 
-[koa-flash-message](https://github.com/embbnux/koa-flash-message) - Flash Messages Middleware for Koa V2 | ✓ | ![](https://img.shields.io/npm/v/koa-flash-message.svg?style=flat-square)
+[koa-flash-message](https://github.com/embbnux/koa-flash-message) - Flash Messages Middleware for Koa V2 | ✓ | ![](https://img.shields.io/npm/dm/koa-flash-message.svg?style=flat-square)
 
 ### Templating
 
