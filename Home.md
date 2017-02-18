@@ -121,7 +121,7 @@ Name and description | Supports v2 | Downloads
 -------------------- | :---------: | ----------
 [koa-vhost](https://github.com/JiangJie/koa-vhost) - vhost middleware | | ![](https://img.shields.io/npm/dm/koa-vhost.png?style=flat-square) 
 [koa-sub-domain](https://www.npmjs.com/package/koa-sub-domain) - middleware to handle multilevel and wildcard subdomains | | ![](https://img.shields.io/npm/dm/koa-sub-domain.png?style=flat-square)
-[koa-subdomain](https://www.npmjs.com/package/koa-subdomain) - middleware to handle multilevel and wildcard subdomains | | ![](https://img.shields.io/npm/dm/koa-subdomain.png?style=flat-square)
+[koa-subdomain](https://www.npmjs.com/package/koa-subdomain) - middleware to handle multilevel and wildcard subdomains | ✓ | ![](https://img.shields.io/npm/dm/koa-subdomain.png?style=flat-square)
 
 ### Routing and Mounting
 
