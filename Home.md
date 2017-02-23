@@ -81,7 +81,6 @@ Name and description | Supports v2 | Downloads
 [koa-acl](https://github.com/Jackong/koa-acl) - ACL middleware for koa | | ![](https://img.shields.io/npm/dm/koa-acl.png?style=flat-square) 
 [koa-rbac](https://github.com/yanickrochon/koa-rbac) - Role-Based Access Control for koa | | ![](https://img.shields.io/npm/dm/koa-rbac.png?style=flat-square) 
 [koa-rbac-mongo](https://github.com/miserylee/koa-rbac-mongo) - Save the rbac rules to mongodb for dynamic rbac setup and check. | | ![](https://img.shields.io/npm/dm/koa-rbac-mongo.png?style=flat-square)
-[koa-pass](https://github.com/nswbmw/koa-pass) - Conditionally skip a middleware when a condition is met. | | ![](https://img.shields.io/npm/dm/koa-pass.png?style=flat-square) 
 
 ### Body Parsing
 
@@ -409,6 +408,9 @@ Name and description | Supports v2 | Downloads
 [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa | | -
 [koa-add-to-context](https://github.com/cesarandreu/koa-add-to-context) - middleware to add all enumerable keys to the context of each request | | ![](https://img.shields.io/npm/dm/koa-add-to-context.png?style=flat-square)
 [koa-use](https://github.com/nswbmw/koa-use) - Overwrite koa's `use()`, add `Array` support. | | ![](https://img.shields.io/npm/dm/koa-use.png?style=flat-square)
+[koa-ignore](https://github.com/smcmurray/koa-ignore) - Conditional wrapper around koa-compose. | | ![](https://img.shields.io/npm/dm/koa-ignore.png?style=flat-square) 
+[koa-pass](https://github.com/nswbmw/koa-pass) - Conditionally skip a middleware when a condition is met. | | ![](https://img.shields.io/npm/dm/koa-pass.png?style=flat-square) 
+
 
 ### Aggregates
 
