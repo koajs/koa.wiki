@@ -408,7 +408,7 @@ Name and description | Supports v2 | Downloads
 [co libraries](https://github.com/visionmedia/co/wiki) - thunk-based libraries that work with Koa | | -
 [koa-add-to-context](https://github.com/cesarandreu/koa-add-to-context) - middleware to add all enumerable keys to the context of each request | | ![](https://img.shields.io/npm/dm/koa-add-to-context.png?style=flat-square)
 [koa-use](https://github.com/nswbmw/koa-use) - Overwrite koa's `use()`, add `Array` support. | | ![](https://img.shields.io/npm/dm/koa-use.png?style=flat-square)
-[koa-ignore](https://github.com/smcmurray/koa-ignore) - Conditional wrapper around koa-compose. | | ![](https://img.shields.io/npm/dm/koa-ignore.png?style=flat-square) 
+[koa-ignore](https://github.com/smcmurray/koa-ignore) - Conditional wrapper around koa-compose. | ✓ | ![](https://img.shields.io/npm/dm/koa-ignore.png?style=flat-square) 
 [koa-pass](https://github.com/nswbmw/koa-pass) - Conditionally skip a middleware when a condition is met. | | ![](https://img.shields.io/npm/dm/koa-pass.png?style=flat-square) 
 
 
