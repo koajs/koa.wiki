@@ -284,7 +284,7 @@ Name and description | Supports v2 | Downloads
 [koa-hbs](https://github.com/jwilm/koa-hbs/) - Express-style Handlebars view rendering. | | ![](https://img.shields.io/npm/dm/koa-hbs.png?style=flat-square) 
 [koahub-handlebars](https://github.com/koahubjs/koahub-handlebars) - Handlebars view rendering, Use async/await | ✓ | ![](https://img.shields.io/npm/dm/koahub-handlebars.png?style=flat-square) 
 [koa-jade](https://github.com/chrisyip/koa-jade) - a [Jade](http://jade-lang.com) middleware for Koa | | ![](https://img.shields.io/npm/dm/koa-jade.png?style=flat-square)  
-[koa-handlebars](https://github.com/dominicbarnes/koa-handlebars) - [Handlebars](http://handlebarsjs.com/) view rendering | | ![](https://img.shields.io/npm/dm/koa-handlebars.png?style=flat-square)  
+[koa-handlebars](https://github.com/dominicbarnes/koa-handlebars) - [Handlebars](http://handlebarsjs.com/) view rendering | ✓ | ![](https://img.shields.io/npm/dm/koa-handlebars.png?style=flat-square)  
 [koajs-nunjucks](https://github.com/Faeson/koajs-nunjucks) - [Nunjucks](http://mozilla.github.io/nunjucks/) view rendering | | ![](https://img.shields.io/npm/dm/koajs-nunjucks.png?style=flat-square)  
 [koa-view](https://github.com/d-band/koa-view) - [Nunjucks](http://mozilla.github.io/nunjucks/) view rendering | ✓ | ![](https://img.shields.io/npm/dm/koa-view.png?style=flat-square)  
 [koa-pug](https://github.com/chrisyip/koa-jade/tree/koa-pug) - a [Pug](https://pugjs.org/api/getting-started.html) (renamed Jade) middleware for Koa | | ![](https://img.shields.io/npm/dm/koa-pug.png?style=flat-square)  
