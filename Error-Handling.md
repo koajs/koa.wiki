@@ -1,5 +1,4 @@
-Thanks to [co](https://github.com/visionmedia/co), 
-error handling is much easier in koa. 
+Error handling is much easier in koa. 
 You can finally use try/catch!
 
 ## Catching downstream errors
