@@ -21,7 +21,7 @@ Name and description | Downloads
 [koa-mvc](https://github.com/gusnips/node-koa-mvc) - Opinionated and minimalist MVC generator | ![](https://img.shields.io/npm/dm/koa-mvc.png?style=flat-square)
 [surface](https://github.com/zedgu/surface) - A tiny middleware of RESTful API for koa | ![](https://img.shields.io/npm/dm/surface.png?style=flat-square)
 [koanect](https://github.com/zillow-oc/Koanect) - A bare minimum framework that allows your web app to run standalone or to be packaged and included in other koanect apps | ![](https://img.shields.io/npm/dm/koanect.png?style=flat-square)
-[roo](http://github.com/lapwinglabs/roo) – jump-start your web app with a thin layer on top of koa to reduce initial boilerplate | ![](https://img.shields.io/npm/dm/roo.png?style=flat-square)
+[roo](http://github.com/lapwinglabs/roo) – jump-start your web app with a thin layer on top of koa to reduce initial boilerplate | ![](https://img.shields.io/npm/dm/roo.png?style=flat-square)
 [resourced](https://github.com/colin-jack/resourced) - A resource-oriented DSL for configuring koa | ![](https://img.shields.io/npm/dm/resourced.png?style=flat-square)
 [kona](https://github.com/jbielick/kona) - a modular MVC framework and middleware stack built on koa | ![](https://img.shields.io/npm/dm/kona.png?style=flat-square)
 [trek](https://github.com/trekjs/trek) - Next generation full-stack JavaScript open source solution, based on Koa | ![](https://img.shields.io/npm/dm/trek.png?style=flat-square)
@@ -412,6 +412,7 @@ Name and description | Supports v2 | Downloads
 [koa-use](https://github.com/nswbmw/koa-use) - Overwrite koa's `use()`, add `Array` support. | | ![](https://img.shields.io/npm/dm/koa-use.png?style=flat-square)
 [koa-ignore](https://github.com/smcmurray/koa-ignore) - Conditional wrapper around koa-compose. | ✓ | ![](https://img.shields.io/npm/dm/koa-ignore.png?style=flat-square) 
 [koa-pass](https://github.com/nswbmw/koa-pass) - Conditionally skip a middleware when a condition is met. | | ![](https://img.shields.io/npm/dm/koa-pass.png?style=flat-square) 
+[koa-useragent](https://github.com/rvboris/koa-useragent) - Fast Middleware exposing user-agent. | ✓ | ![](https://img.shields.io/npm/dm/koa-useragent.png?style=flat-square)
 
 
 ### Aggregates
