@@ -333,7 +333,8 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
-[koa-error](https://github.com/koajs/error) - text, json, html error responses with swig template support | | ![](https://img.shields.io/npm/dm/koa-error.png?style=flat-square) 
+[koa-error](https://github.com/koajs/error) - text, json, html error responses with swig template support | ✓ | ![](https://img.shields.io/npm/dm/koa-error.png?style=flat-square) 
+[koa-json-error](https://github.com/koajs/json-error) - error handler for pure-JSON apps | ✓ | ![](https://img.shields.io/npm/dm/json-error.png?style=flat-square) 
 [koa-errorhandler](https://github.com/nswbmw/koa-errorhandler) - Error handler middleware for koa. | | ![](https://img.shields.io/npm/dm/koa-errorhandler.png?style=flat-square) 
 [http-assert](https://github.com/eivindfjeldstad/http-assert) - assert with status codes | | ![](https://img.shields.io/npm/dm/http-assert.png?style=flat-square) 
 [koa-error-ejs](https://github.com/gusnips/koa-error-ejs) - text, json, html error responses with ejs template support | | ![](https://img.shields.io/npm/dm/koa-error-ejs.png?style=flat-square)
@@ -355,7 +356,6 @@ Name and description | Supports v2 | Downloads
 [koa-request-id](https://github.com/segmentio/koa-request-id) - Add a request id | | ![](https://img.shields.io/npm/dm/koa-request-id.png?style=flat-square) 
 [koa-bunyan](https://github.com/ivpusic/koa-bunyan) - Using node-bunyan as koa logging middleware | | ![](https://img.shields.io/npm/dm/koa-bunyan.png?style=flat-square)
 [koa-bunyan-logger](https://github.com/koajs/bunyan-logger/) - Koa middleware for bunyan request logging | ✓ | ![](https://img.shields.io/npm/dm/koa-bunyan-logger.png?style=flat-square) 
-[json-error](https://github.com/koajs/json-error) - error handler for pure-JSON apps | | ![](https://img.shields.io/npm/dm/json-error.png?style=flat-square) 
 [koa-json-logger](https://github.com/rudijs/koa-json-logger) - HTTP Request/Response/Error JSON format logger | | ![](https://img.shields.io/npm/dm/koa-json-logger.png?style=flat-square) 
 [koa-logger2](https://github.com/TomRoSystems/koa-logger2) - Apache like (combined) logging for koajs | | ![](https://img.shields.io/npm/dm/koa-logger2.png?style=flat-square) 
 [koa-raven](https://github.com/nswbmw/koa-raven) - Raven middleware for koa | | ![](https://img.shields.io/npm/dm/koa-raven.png?style=flat-square) 
