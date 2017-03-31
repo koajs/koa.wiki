@@ -255,7 +255,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
-[koa-session](https://github.com/koajs/session) - cookie-based session middleware | | ![](https://img.shields.io/npm/dm/koa-session.png?style=flat-square) 
+[koa-session](https://github.com/koajs/session) - cookie-based session middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-session.png?style=flat-square) 
 [koa-session-redis](https://github.com/Chilledheart/koa-session-redis) - drop-in replacement for koa-session | | ![](https://img.shields.io/npm/dm/koa-session-redis.png?style=flat-square) 
 [koa-session-redis3](https://github.com/DaAwesomeP/koa-session-redis3) - drop-in replacement for koa-session and koa-session-redis **Deprecated in favor of [koa-redis](https://github.com/dead-horse/koa-redis) (same features)** | | ![](https://img.shields.io/npm/dm/koa-session-redis3.png?style=flat-square) 
 [koa-csrf](https://github.com/koajs/csrf) - CSRF tokens | ✓ | ![](https://img.shields.io/npm/dm/koa-csrf.png?style=flat-square) 
