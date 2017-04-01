@@ -134,6 +134,7 @@ Name and description | Supports v2 | Downloads
 [koa-mount](https://github.com/koajs/mount) - mount koa applications as middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-mount.png?style=flat-square) 
 [koa-route](https://github.com/koajs/route) - uber simple routing middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-route.png?style=flat-square) 
 [koa-routing](https://github.com/ivpusic/koa-routing) - routing middleware | | ![](https://img.shields.io/npm/dm/koa-routing.png?style=flat-square) 
+[koa2-routing](https://github.com/hanrea/koa2-routing) - `koa-routing` for koa2 | ✓ | ![](https://img.shields.io/npm/dm/koa2-routing.png?style=flat-square) 
 [koa-router](https://github.com/alexmingoia/koa-router) - RESTful resource router | ✓ | ![](https://img.shields.io/npm/dm/koa-router.png?style=flat-square) 
 [koa-directory-router](https://github.com/einsqing/koa-directory-router) - Directory RESTful resource router | | ![](https://img.shields.io/npm/dm/koa-directory-router.png?style=flat-square) 
 [koa-frouter](https://github.com/MangroveTech/koa-frouter) - File as `path` | | ![](https://img.shields.io/npm/dm/koa-frouter.png?style=flat-square) 
