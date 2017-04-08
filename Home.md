@@ -6,8 +6,9 @@ Name and description | Downloads
 -------------------- | -------------
 [koahub](https://github.com/koahubjs/koahub) - KoaHub.js -- Based on Koa platform Node web rapid development framework (Use es6/7)| ![](https://img.shields.io/github/stars/koahubjs/koahub.svg?style=social&label=Star)
 [koahub-cli](https://github.com/koahubjs/koahub-cli) - KoaHub-cli -- automatically compile Babel ES6/7 and automatic restart after file modification | ![](https://img.shields.io/github/stars/koahubjs/koahub-cli.svg?style=social&label=Star)
+[koa-mvc](https://github.com/koamvc/koa-mvc) - Koa v2 MVC framework, similar to sails.js | ![](https://img.shields.io/github/stars/koamvc/koa-mvc.svg?style=social&label=Star) 
 [js-api](https://github.com/soygul/js-api) - JavaScript/JSON objects to REST API in seconds. | ![](https://img.shields.io/npm/dm/js-api.png?style=flat-square) ![](https://img.shields.io/github/stars/soygul/js-api.svg?style=social&label=Star) 
-[EasyNode](https://github.com/easynode/easynode) is a framework for microservice written with es6 and integrated a light web service based on koa and a light tcp servic based on native socket. You can utilize all feature characters of ES6 in the framework.| ![](https://img.shields.io/npm/dm/easynode.png?style=flat-square)
+[EasyNode](https://github.com/easynode/easynode) is a framework for microservice written with es6 and integrated a light web service based on koa and a light tcp service based on native socket. You can utilize all feature characters of ES6 in the framework.| ![](https://img.shields.io/npm/dm/easynode.png?style=flat-square)
 [koa.io](https://github.com/koajs/koa.io) realtime web framework, built on Socket.IO | ![](https://img.shields.io/npm/dm/koa.io.png?style=flat-square)
 [api-boilerplate](https://github.com/koajs/api-boilerplate) - an API application boilerplate | ![](https://img.shields.io/github/stars/koajs/api-boilerplate.svg?style=social&label=Star)
 [koa-generator](https://github.com/base-n/koa-generator) - Koa' application generator just like express-generator(support 1.x && 2.x) | ![](https://img.shields.io/npm/dm/koa-generator.png?style=flat-square)
