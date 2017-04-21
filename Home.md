@@ -72,6 +72,7 @@ Name and description | Supports v2 | Downloads
 [koa-handle-error](https://github.com/axross/koa-handle-error) - Error handler Middleware for Koa@2.x. | ✓ | ![](https://img.shields.io/npm/dm/koa-handle-error.png?style=flat-square)
 [koa-restql](https://www.npmjs.com/package/koa-restql) - Build RESTful API with single line of code. | | -
 [koa-proxies](https://github.com/vagusX/koa-proxies) - Http Proxy Middleware for Koa@2.x. | ✓ | ![](https://img.shields.io/npm/dm/koa-proxies.png?style=flat-square)
+[koa-better-http-proxy](https://www.npmjs.com/package/koa-better-http-proxy) - Proxy middleware for Koa. Based on villadora/express-http-proxy | ✓ | ![](https://img.shields.io/npm/dm/koa-better-http-proxy.png?style=flat-square)
 
 ### Security
 
