@@ -95,6 +95,7 @@ Name and description | Supports v2 | Downloads
 [koa-better-body](https://github.com/tunnckoCore/koa-better-body) - :sparkles: Full-featured koa body parser! :star2: Support parsing text, buffer, json, json patch, json api, csp-report, multipart, form and urlencoded bodies. Works for koa@1, koa@2 and will work for koa@3 with `koa-convert`. :sparkles: | ✓ | ![](https://img.shields.io/npm/dm/koa-better-body.png?style=flat-square) 
 [koa-bodyparser](https://github.com/koajs/body-parser) - a body parser for koa, base on co-body | ✓ | ![](https://img.shields.io/npm/dm/koa-bodyparser.png?style=flat-square) 
 [koa-multer](https://github.com/koa-modules/multer) - handling multipart/form-data for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-multer.png?style=flat-square) 
+[koa-busboy](https://github.com/dominhhai/koa-busboy) - handling multipart/form-data for koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-busboy.png?style=flat-square) 
 [koa-json-body](https://github.com/venables/koa-json-body) - parse JSON http request bodies | ✓ | ![](https://img.shields.io/npm/dm/koa-json-body.png?style=flat-square)
 [koa-xml-body](https://github.com/creeperyang/koa-xml-body) - parse xml http request bodies | | ![](https://img.shields.io/npm/dm/koa-xml-body.png?style=flat-square)
 
