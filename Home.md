@@ -111,6 +111,7 @@ Name and description | Supports v2 | Downloads
 [koa-router-validator](https://github.com/nswbmw/koa-router-validator) - Validator middleware for [koa-router](https://github.com/alexmingoia/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-validator.png?style=flat-square)
 [koa-router-schema](https://github.com/nswbmw/koa-router-schema) - Schema validate middleware for [koa-router](https://github.com/alexmingoia/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-schema.png?style=flat-square)
 [koa-context-validator](https://github.com/chentsulin/koa-context-validator) - A robust context validator for koajs. Use Joi behind the scenes. | ✓ | ![](https://img.shields.io/npm/dm/koa-context-validator.png?style=flat-square)
+[koa-joi-swagger](https://github.com/zaaack/koa-joi-swagger) - Using joi schema to validate request & response, and generate swagger document to create beautiful API documents. | ✓ | ![](https://img.shields.io/npm/dm/koa-joi-swagger.png?style=flat-square)
 
 ### Rate Limiting
 
@@ -163,12 +164,14 @@ Name and description | Supports v2 | Downloads
 [koa-simple-router](https://github.com/gyson/koa-simple-router) - Simple and fast REST routing middleware (koa 2.x ready) | ✓ | ![](https://img.shields.io/npm/dm/koa-simple-router.png?style=flat-square)
 [koa-66](https://github.com/menems/koa-66) - Router for koa v2  | ✓ | ![](https://img.shields.io/npm/dm/koa-66.png?style=flat-square)
 [koa-react-router](https://github.com/afenton90/koa-react-router) - koa 2 middleware for React server side rendering and routing with [react-router](https://github.com/ReactTraining/react-router) | ✓ | ![](https://img.shields.io/npm/dm/koa-react-router.png)
+[koa-dec-router](https://github.com/zaaack/koa-dec-router) - An ES6 decorator + class based router, support inherit, override, priority, auto load controllers, etc. Using [koa-router](https://github.com/alexmingoia/koa-router) under the hood. | ✓ | ![](https://img.shields.io/npm/dm/koa-dec-router.png)
 
 ### Documentation
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
 [koa-docs](https://github.com/a-s-o/koa-docs) - Koa middleware for automatically generating and serving API documentation | | ![](https://img.shields.io/npm/dm/koa-docs.png?style=flat-square)
+[koa-joi-swagger](https://github.com/zaaack/koa-joi-swagger) - Using joi schema to validate request & response, and generate swagger document to create beautiful API documents. | ✓ | ![](https://img.shields.io/npm/dm/koa-joi-swagger.png?style=flat-square)
 
 ### File Serving
 
