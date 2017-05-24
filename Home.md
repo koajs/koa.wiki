@@ -99,7 +99,7 @@ Name and description | Supports v2 | Downloads
 [multy](https://github.com/EduardoRFS/multy) - handle in memory multipart/form-data | ✓ | ![](https://img.shields.io/npm/dm/multy.png?style=flat-square) 
 [koa-busboy](https://github.com/dominhhai/koa-busboy) - handling multipart/form-data for koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-busboy.png?style=flat-square) 
 [koa-json-body](https://github.com/venables/koa-json-body) - parse JSON http request bodies | ✓ | ![](https://img.shields.io/npm/dm/koa-json-body.png?style=flat-square)
-[koa-xml-body](https://github.com/creeperyang/koa-xml-body) - parse xml http request bodies | | ![](https://img.shields.io/npm/dm/koa-xml-body.png?style=flat-square)
+[koa-xml-body](https://github.com/creeperyang/koa-xml-body) - parse xml http request bodies | ✓ | ![](https://img.shields.io/npm/dm/koa-xml-body.png?style=flat-square)
 
 ### Parameter Validation
 
