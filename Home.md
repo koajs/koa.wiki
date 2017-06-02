@@ -32,7 +32,7 @@ Name and description | Downloads
 [strapi](https://github.com/wistityhq/strapi) - Strapi allows you to build powerful back-end on top of Koa with no effort | ![](https://img.shields.io/npm/dm/strapi.png?style=flat-square)
 [Paloma](https://github.com/palomajs/paloma) - An angluar-like MVC framework | ![](https://img.shields.io/npm/dm/paloma.png?style=flat-square)
 [koa-socket](https://github.com/mattstyles/koa-socket) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa and allows koa-style middleware for sockets | ![](https://img.shields.io/npm/dm/koa-socket.png?style=flat-square)
-[koa-socket2](https://github.com/ambelovsky/koa-socket-2) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa2 and allows koa2-style middleware for sockets | ![](https://img.shields.io/npm/dm/koa-socket-2.png?style=flat-square)
+[koa-socket2](https://github.com/ambelovsky/koa-socket-2) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa2 and allows koa2-style middleware for sockets | [![npm](https://img.shields.io/npm/dw/localeval.svg)](https://www.npmjs.com/package/koa-socket-2)
 [koa2-boilerplate](https://github.com/geekplux/koa2-boilerplate) - A minimal boilerplate of koa v2. | ![](https://img.shields.io/npm/dm/koa2-boilerplate.png?style=flat-square)
 [koa2-starter-example](https://github.com/ptariche/ecma7-koa2-starter) - A starter for koa v2 with couchbase | ![](https://img.shields.io/npm/dm/koa2-starter-example.png?style=flat-square)
 [koa-skeleton](https://github.com/tomhardman0/koa-skeleton) - Front end skeleton with koa backend | ![](https://img.shields.io/npm/dm/koa-skeleton.png?style=flat-square)
