@@ -16,14 +16,25 @@ app.use(async (ctx, next) => {
     ctx.app.emit('error', err, ctx);
   }
 });
+```
 
+### Using `ctx.throw`
+Read more information about `ctx.throw` [here](https://github.com/koajs/koa/blob/master/docs/api/context.md#ctxthrowstatus-msg-properties).
+
+It is important to note that status codes 5xx will not expose the error message to the response body.
+```js
+//This will set status and message.
 app.use(async (ctx, next) => {
-  //This will set status and message
-  ctx.throw('Error Message', 500);
+  //will log the error as `InternalServerError: Error Message` and will return `Internal Server Error` as the response body
+  ctx.throw(500,'Error Message');
+}); 
+app.use(async (ctx, next) => {
+  //will NOT log the error and will return `Error Message` as the response body with status 400
+  ctx.throw(400,'Error Message');
 }); 
 
 app.use(async (ctx, next) => {
-  //This will only set message
+  //This will log the error as `Error: Error Message` and will return `Internal Server Error` as the response body
   throw new Error('Error Message');
 });
 ```
