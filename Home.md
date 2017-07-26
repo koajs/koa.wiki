@@ -58,7 +58,7 @@ See [Readme.md](https://github.com/koajs/koa/tree/v2.x#old-signature-middleware-
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ---------
-[koa2-validation](https://github.com/gedennis/koa2-validation) - A koa2 middleware to validate the request with Joi  | ✓ | ![](?style=flat-square)
+[koa2-validation](https://github.com/gedennis/koa2-validation) - A koa2 middleware to validate the request with Joi  | ✓ | ![](https://img.shields.io/npm/dt/koa2-validation.svg?style=flat-square)
 [koa-router-joi-validator](https://github.com/berman-solutions/koa-router-joi-validator) - Middleware for easy validation using simple JSON schemas (using Joi)! | ✓ | ![](https://img.shields.io/npm/dm/koa-router-joi-validator.png?style=flat-square)
 [koa-exception](https://www.npmjs.com/package/koa-exception) - Exception Handler Middleware Base on Koa@1.x | | ![](https://img.shields.io/npm/dm/koa-exception.png?style=flat-square)
 [koa-webpack](https://github.com/shellscape/koa-webpack) - Development and Hot Module Reload Middleware for Koa2. Simple setup and use. Composes webpack-dev-middleware and webpack-hot-middleware. | ✓ | ![](https://img.shields.io/npm/dm/koa-webpack.png?style=flat-square)
