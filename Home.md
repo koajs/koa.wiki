@@ -177,6 +177,8 @@ Name and description | Supports v2 | Downloads
 [koa-react-router](https://github.com/afenton90/koa-react-router) - koa 2 middleware for React server side rendering and routing with [react-router](https://github.com/ReactTraining/react-router) | ✓ | ![](https://img.shields.io/npm/dm/koa-react-router.png)
 [koa-dec-router](https://github.com/zaaack/koa-dec-router) - An ES6 decorator + class based router, support inherit, override, priority, auto load controllers, etc. Using [koa-router](https://github.com/alexmingoia/koa-router) under the hood. | ✓ | ![](https://img.shields.io/npm/dm/koa-dec-router.png)
 [koa-oai-router](https://github.com/BiteBit/koa-oai-router) - Koa Router, based on OpenAPI, Swagger and Json Schema. | ✓ | ![](https://img.shields.io/npm/dm/koa-oai-router.png?style=flat-square)
+[koa-minimal-router](https://github.com/rafaelkallis/koa-minimal-router) - 🏅Yet another minimal router for koa. | ✓ | ![](https://img.shields.io/npm/dm/koa-minimal-router.png?style=flat-square)
+
 ### Documentation
 
 Name and description | Supports v2 | Downloads 
