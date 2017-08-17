@@ -423,6 +423,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
+[koa-combine-routers](https://github.com/saadq/koa-combine-routers) - Combine multiple instances of [koa-router](https://github.com/alexmingoia/koa-router). | ✓ | ![](https://img.shields.io/npm/dm/koa-combine-routers.png?style=flat-square) 
 [co-punch](https://github.com/RocksonZeta/co-punch) - Punch old libraries! | | ![](https://img.shields.io/npm/dm/co-punch.png?style=flat-square) 
 [cofy](https://github.com/RocksonZeta/cofy) - Cofy is a bridge connecting callback style object to sequential style in [co](https://github.com/visionmedia/co) or [koa](https://github.com/koajs/koa) environment with one punch. | | ![](https://img.shields.io/npm/dm/cofy.png?style=flat-square)  
 [koa-compose](https://github.com/koajs/compose) - compose several middleware into one | ✓ | ![](https://img.shields.io/npm/dm/koa-compose.png?style=flat-square) 
