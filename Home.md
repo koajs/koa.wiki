@@ -48,6 +48,7 @@ Name and description | Downloads
 [koa-sample-web-app-api-mysql](https://github.com/chrisveness/koa-sample-web-app-api-mysql) - Koa Sample App (handlebars templating + RESTful API using MySQL) | ![](https://img.shields.io/github/stars/chrisveness/koa-sample-web-app-api-mysql.svg?style=social&label=Star) 
 [koa-rester](https://github.com/dicearr/koa-rester) - Deploy RESTful APIs from presistence layer models | ![](https://img.shields.io/npm/dm/koa-rester.png) 
 [myKoa](https://github.com/zy445566/myKoa) - myKoa (our myKoa V2 Frameworks) | ![](https://img.shields.io/github/stars/zy445566/myKoa.svg?style=social&label=Star)  
+[koa-vue-notes-api](https://github.com/johndatserakis/koa-vue-notes-api) - A fleshed-out SPA using Koa 2.3 on the backend and Vue 2.4 on the frontend. Includes fully featured user-authentication components, CRUD actions for the user's notes, and async/await. | ![](https://img.shields.io/github/stars/johndatserakis/koa-vue-notes-api.svg?style=social&label=Star)  
 
 ## Middleware
 
