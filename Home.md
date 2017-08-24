@@ -35,6 +35,7 @@ Name and description | Downloads
 [koa-socket](https://github.com/mattstyles/koa-socket) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa and allows koa-style middleware for sockets | ![](https://img.shields.io/npm/dm/koa-socket.png?style=flat-square)
 [koa-socket2](https://github.com/ambelovsky/koa-socket-2) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa2 and allows koa2-style middleware for sockets | [![npm](https://img.shields.io/npm/dw/localeval.svg)](https://www.npmjs.com/package/koa-socket-2)
 [koa2-boilerplate](https://github.com/geekplux/koa2-boilerplate) - A minimal boilerplate of koa v2. | ![](https://img.shields.io/npm/dm/koa2-boilerplate.png?style=flat-square)
+[koa2-api-boilerplate](https://github.com/villeristi/koa-api-boilerplate) - API-only (RESTful) boilerplate for Koa v2 with ES6-syntax & other. | ![](https://img.shields.io/github/stars/koahubjs/koahub.svg?style=social&label=Star)
 [koa2-starter-example](https://github.com/ptariche/ecma7-koa2-starter) - A starter for koa v2 with couchbase | ![](https://img.shields.io/npm/dm/koa2-starter-example.png?style=flat-square)
 [koa-skeleton](https://github.com/tomhardman0/koa-skeleton) - Front end skeleton with koa backend | ![](https://img.shields.io/npm/dm/koa-skeleton.png?style=flat-square)
 [node-koajs-rest-skeleton](https://github.com/ria-com/node-koajs-rest-skeleton) - A simple Koajs 2.0 Application REST Skeleton (Koa v1.x & v2.x) | ![](https://img.shields.io/npm/dm/node-koajs-rest-skeleton.png?style=flat-square)
