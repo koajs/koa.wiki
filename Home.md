@@ -4,7 +4,7 @@ Frameworks, boilerplates and other starter kits using Koa.
 
 Name and description | Downloads
 -------------------- | -------------
-[hekdi](https://github.com/IvanProdaiko94/hekdi) - Dependency Injection for node.js integrated with popular Koa.js framework | ![](https://img.shields.io/npm/dt/hekdi.svg)](https://www.npmjs.com/package/hekdi)
+[hekdi](https://github.com/IvanProdaiko94/hekdi) - Dependency Injection for node.js integrated with popular Koa.js framework | ![](https://img.shields.io/npm/dt/hekdi.svg)(https://www.npmjs.com/package/hekdi)
 [ThinkKoa](https://github.com/thinkkoa/thinkkoa) - A lightweight, scalable web framework, based on koa. | ![](https://img.shields.io/npm/dm/thinkkoa.png?style=flat-square) ![](https://img.shields.io/github/stars/thinkkoa/thinkkoa.svg?style=social&label=Star) 
 [koahub](https://github.com/koahubjs/koahub) - KoaHub.js -- Based on Koa platform Node web rapid development framework (Use es6/7)| ![](https://img.shields.io/github/stars/koahubjs/koahub.svg?style=social&label=Star)
 [koahub-cli](https://github.com/koahubjs/koahub-cli) - KoaHub-cli -- automatically compile Babel ES6/7 and automatic restart after file modification | ![](https://img.shields.io/github/stars/koahubjs/koahub-cli.svg?style=social&label=Star)
