@@ -4,6 +4,7 @@ Frameworks, boilerplates and other starter kits using Koa.
 
 Name and description | Downloads
 -------------------- | -------------
+[hekdi](https://github.com/IvanProdaiko94/hekdi) - Dependency Injection for node.js integrated with popular Koa.js framework | ![]
 [ThinkKoa](https://github.com/thinkkoa/thinkkoa) - A lightweight, scalable web framework, based on koa. | ![](https://img.shields.io/npm/dm/thinkkoa.png?style=flat-square) ![](https://img.shields.io/github/stars/thinkkoa/thinkkoa.svg?style=social&label=Star) 
 [koahub](https://github.com/koahubjs/koahub) - KoaHub.js -- Based on Koa platform Node web rapid development framework (Use es6/7)| ![](https://img.shields.io/github/stars/koahubjs/koahub.svg?style=social&label=Star)
 [koahub-cli](https://github.com/koahubjs/koahub-cli) - KoaHub-cli -- automatically compile Babel ES6/7 and automatic restart after file modification | ![](https://img.shields.io/github/stars/koahubjs/koahub-cli.svg?style=social&label=Star)
@@ -50,7 +51,6 @@ Name and description | Downloads
 [koa-rester](https://github.com/dicearr/koa-rester) - Deploy RESTful APIs from presistence layer models | ![](https://img.shields.io/npm/dm/koa-rester.png) 
 [myKoa](https://github.com/zy445566/myKoa) - myKoa (our myKoa V2 Frameworks) | ![](https://img.shields.io/github/stars/zy445566/myKoa.svg?style=social&label=Star)  
 [koa-vue-notes-api](https://github.com/johndatserakis/koa-vue-notes-api) - A fleshed-out SPA using Koa 2.3 on the backend and Vue 2.4 on the frontend. Includes fully featured user-authentication components, CRUD actions for the user's notes, and async/await. | ![](https://img.shields.io/github/stars/johndatserakis/koa-vue-notes-api.svg?style=social&label=Star)
-[hekdi](https://github.com/IvanProdaiko94/hekdi) - Dependency Injection for node.js integrated with popular Koa.js framework
 
 ## Middleware
 
