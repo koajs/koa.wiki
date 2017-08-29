@@ -94,6 +94,7 @@ Name and description | Supports v2 | Downloads
 [koa-acl](https://github.com/Jackong/koa-acl) - ACL middleware for koa | | ![](https://img.shields.io/npm/dm/koa-acl.png?style=flat-square) 
 [koa-rbac](https://github.com/yanickrochon/koa-rbac) - Role-Based Access Control for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-rbac.png?style=flat-square) 
 [koa-rbac-mongo](https://github.com/miserylee/koa-rbac-mongo) - Save the rbac rules to mongodb for dynamic rbac setup and check. | | ![](https://img.shields.io/npm/dm/koa-rbac-mongo.png?style=flat-square)
+[node-security-voters](https://github.com/zemd/node-security-voters) - ACL voters | ✓ | ![](https://img.shields.io/npm/dm//node-security-voters.png?style=flat-square)
 
 ### Body Parsing
 
@@ -293,6 +294,7 @@ Name and description | Supports v2 | Downloads
 [koa-flash](https://github.com/rickharrison/koa-flash) - flash messages for koa-session | | ![](https://img.shields.io/npm/dm/koa-flash.png?style=flat-square)
 [koa-flash-simple](https://github.com/ifraixedes/node-koa-flash-simple) - Stupidly simple flash messages for koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-flash-simple.png?style=flat-square) 
 [koa-flash-message](https://github.com/embbnux/koa-flash-message) - Flash Messages Middleware for Koa V2 | ✓ | ![](https://img.shields.io/npm/dm/koa-flash-message.png?style=flat-square)
+[koa-hazelcast](https://github.com/zemd/koa-hazelcast) - Hazelcast storage for koa generic session middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-hazelcast.png?style=flat-square)
 
 ### Templating
 
@@ -388,6 +390,7 @@ Name and description | Supports v2 | Downloads
 [koa-winston](https://github.com/TrovaModa/koa-winston) - Winston wrapper for koa | | ![](https://img.shields.io/npm/dm/koa-winston.png?style=flat-square) 
 [koa-slowlog](https://github.com/nswbmw/koa-slowlog) - slowlog for koa, based on [co-slowlog](https://github.com/nswbmw/co-slowlog) | | ![](https://img.shields.io/npm/dm/koa-slowlog.png?style=flat-square)
 [koa-yield-breakpoint](https://github.com/nswbmw/koa-yield-breakpoint) - Add breakpoints around `yield` expression especially for koa@1 | | ![](https://img.shields.io/npm/dm/koa-yield-breakpoint.png?style=flat-square)
+[koa-logtown](https://github.com/logtown/koa-logtown) - The middleware is very similar to `koa-logger`, but console.log was replaced with logtown method calls | ✓ | ![](https://img.shields.io/npm/dm/koa-logtown.png?style=flat-square)
 
 ### Metrics
 
