@@ -168,7 +168,7 @@ Name and description | Supports v2 | Downloads
 [kroute](https://github.com/blakeembrey/kroute) - Simple, self-contained koa routes and applications | | ![](https://img.shields.io/npm/dm/kroute.png?style=flat-square) 
 [koa-dispatch](https://github.com/mojn/koa-dispatch) - Hybrid Koa router with multiple handlers and param support. | | ![](https://img.shields.io/npm/dm/koa-dispatch.png?style=flat-square) 
 [koa-barista](https://github.com/sbani/koa-barista) - routing middleware based on the strong barista router. | | ![](https://img.shields.io/npm/dm/koa-barista.png?style=flat-square) 
-[koa-joi-router](https://github.com/pebble/koa-joi-router) - Configurable, input and output validated routing for koa | | ![](https://img.shields.io/npm/dm/koa-joi-router.png?style=flat-square) 
+[koa-joi-router](https://github.com/koajs/joi-router) - Configurable, input and output validated routing for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-joi-router.png?style=flat-square) 
 [koa-version](https://github.com/MangroveTech/koa-version) - Mounting app by version to different router. | | ![](https://img.shields.io/npm/dm/koa-version.png?style=flat-square) 
 [koa-version-router](https://github.com/Jackong/koa-version-router) - Automatic version for router. | | ![](https://img.shields.io/npm/dm/koa-version-router.png?style=flat-square) 
 [koa-ovenware](https://github.com/zedgu/koa-ovenware) - Automatic Model / Controller Loader for Koa | | ![](https://img.shields.io/npm/dm/koa-ovenware.png?style=flat-square) 
