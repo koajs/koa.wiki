@@ -2,9 +2,9 @@
 
 Frameworks, boilerplates and other starter kits using Koa.
 
-Name and description | Downloads | Tools
--------------------- | ------------- | --------------------
-[![Koaton](https://github.com/gerard2p/koaton/raw/master/koaton.png)](https://github.com/gerard2p/koaton) Is the most complete and flexible framework for Koa, It's compatible with koa2 and it's fully written in ES6/ES7, comes with a world class router and a powrefull ORM (CaminteJS). The CLI Tool allows you to easily setup a new proyect anywhere. | ![](https://img.shields.io/github/stars/gerard2p/koaton.svg?style=social&label=Star)  ![](https://img.shields.io/npm/dm/koaton.png?style=flat-square) | [koaton-cli](https://github.com/gerard2p/koaton-cli)
+Name and description | Badges| Supports V2
+-------------------- | --------- | :-----------:
+[<img src="https://github.com/gerard2p/koaton/raw/master/koaton.png" alt="Koaton" width="85px">](https://github.com/gerard2p/koaton) Is the most complete and flexible framework for Koa, It's compatible with koa2 and it's fully written in ES6/ES7, comes with a world class router and a powrefull ORM (CaminteJS). The CLI Tool allows you to easily setup a new proyect anywhere. | ![](https://img.shields.io/github/stars/gerard2p/koaton.svg?style=social&label=Star) [<img src="https://img.shields.io/badge/tool-koaton--cli-brightgreen.svg?style=flat-square" alt="Koaton CLI" width="100px">](https://github.com/gerard2p/koaton-cli) ![](https://img.shields.io/npm/dm/koaton.png?style=flat-square) ![semantic-release](https://img.shields.io/badge/%20%20%F0%9F%93%A6%F0%9F%9A%80-semantic--release-e10079.svg?style=flat-square) ![js-happiness-style](https://img.shields.io/badge/code%20style-happiness-brightgreen.svg?style=flat-square) | ✓
 [JollofJS](https://github.com/iyobo/jollofjs) - Comes with an impressive, native-friendly ORM and an in-built admin interface for CRUDing Data | ![](https://img.shields.io/npm/dm/jollofjs.svg?style=flat-square)
 [egg](https://github.com/eggjs/egg) - Born to build better enterprise frameworks and apps with Node.js & Koa | ![](https://img.shields.io/npm/dm/egg.svg?style=flat-square)
 [thinkjs](https://github.com/thinkjs/thinkjs) - Use full ES2015+ features to develop Node.js applications, Support TypeScript. | ![](https://img.shields.io/npm/dm/thinkjs.svg?style=flat-square)
