@@ -256,6 +256,7 @@ Name and description | Supports v2 | Downloads
 [koa-compress](https://github.com/koajs/compress) - compression middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-compress.png?style=flat-square) 
 [koa-compressor](https://github.com/koajs/compressor) - SPDY/HTTP2 compression middleware (always gzips) | | ![](https://img.shields.io/npm/dm/koa-compressor.png?style=flat-square) 
 [koa-gzip](https://github.com/fengmk2/koa-gzip) - gzip support for koa responses | | ![](https://img.shields.io/npm/dm/koa-gzip.png?style=flat-square) 
+[kompression](https://github.com/tuananh/kompression) - forked of koa-compress with support for brotli compression | ✓ | ![](https://img.shields.io/npm/dm/kompression.png?style=flat-square) 
 [koa-minify](https://github.com/coderaiser/koa-minify) - minify middleware for js, css, html and img | | ![](https://img.shields.io/npm/dm/koa-minify.png?style=flat-square) 
 [koa-uglify2](https://github.com/grayleonard/koa-uglify2) - uglify middleware for js with caching | | ![](https://img.shields.io/npm/dm/koa-uglify2.png?style=flat-square) 
 
