@@ -432,7 +432,7 @@ Name and description | Supports v2 | Downloads
 -------------------- | :---------: | ----------
 [koa-response-censor](https://github.com/murphyrandle/koa-response-censor) - Strip keys from the response body | | ![](https://img.shields.io/npm/dm/koa-response-censor.png?style=flat-square) 
 [koa-snake-res](https://github.com/chentsulin/koa-snake-res) - Snake case json response transform middleware for koa | | ![](https://img.shields.io/npm/dm/koa-snake-res.png?style=flat-square) 
-[koa-res](https://github.com/nswbmw/koa-res) - Format koa's respond json. | | ![](https://img.shields.io/npm/dm/koa-res.png?style=flat-square) 
+[koa-res](https://github.com/nswbmw/koa-res) - Format koa's respond json. | ✓ | ![](https://img.shields.io/npm/dm/koa-res.png?style=flat-square) 
 
 ## Utilities
 
@@ -451,7 +451,7 @@ Name and description | Supports v2 | Downloads
 [koa-add-to-context](https://github.com/cesarandreu/koa-add-to-context) - middleware to add all enumerable keys to the context of each request | | ![](https://img.shields.io/npm/dm/koa-add-to-context.png?style=flat-square)
 [koa-use](https://github.com/nswbmw/koa-use) - Overwrite koa's `use()`, add `Array` support. | | ![](https://img.shields.io/npm/dm/koa-use.png?style=flat-square)
 [koa-ignore](https://github.com/smcmurray/koa-ignore) - Conditional wrapper around koa-compose. | ✓ | ![](https://img.shields.io/npm/dm/koa-ignore.png?style=flat-square) 
-[koa-pass](https://github.com/nswbmw/koa-pass) - Conditionally skip a middleware when a condition is met. | | ![](https://img.shields.io/npm/dm/koa-pass.png?style=flat-square) 
+[koa-pass](https://github.com/nswbmw/koa-pass) - Conditionally skip a middleware when a condition is met. | ✓ | ![](https://img.shields.io/npm/dm/koa-pass.png?style=flat-square) 
 [koa-useragent](https://github.com/rvboris/koa-useragent) - Fast Middleware exposing user-agent. | ✓ | ![](https://img.shields.io/npm/dm/koa-useragent.png?style=flat-square)
 
 
