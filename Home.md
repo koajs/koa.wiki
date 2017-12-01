@@ -99,7 +99,7 @@ Name and description | Supports v2 | Downloads
 -------------------- | :---------: | ----------
 [koa-helmet](https://github.com/venables/koa-helmet) - security headers for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-helmet.png?style=flat-square) 
 [koa-ip-filter](https://github.com/tunnckoCore/koa-ip-filter) - Middleware for koa that filters IPs against glob patterns, RegExp, string or array of globs using `ip-filter` and `micromatch`. Support custom 403 Forbidden message and custom ID. | ✓ | ![](https://img.shields.io/npm/dm/koa-ip-filter.png?style=flat-square)
-[koa-ip](https://github.com/MangroveTech/koa-ip) - Ip filter middleware for koa, support whitelist and blacklist | | ![](https://img.shields.io/npm/dm/koa-ip.png?style=flat-square) 
+[koa-ip](https://github.com/MangroveTech/koa-ip) - Ip filter middleware for koa, support whitelist and blacklist | ✓ | ![](https://img.shields.io/npm/dm/koa-ip.png?style=flat-square) 
 [koa-acl](https://github.com/Jackong/koa-acl) - ACL middleware for koa | | ![](https://img.shields.io/npm/dm/koa-acl.png?style=flat-square) 
 [koa-rbac](https://github.com/yanickrochon/koa-rbac) - Role-Based Access Control for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-rbac.png?style=flat-square) 
 [koa-rbac-mongo](https://github.com/miserylee/koa-rbac-mongo) - Save the rbac rules to mongodb for dynamic rbac setup and check. | | ![](https://img.shields.io/npm/dm/koa-rbac-mongo.png?style=flat-square)
