@@ -92,6 +92,7 @@ Name and description | Supports v2 | Downloads
 [koa-response-handler](https://github.com/potatogopher/koa-response-handler) - Lightweight response handling middleware for KoaJS | ✓ | -
 [koa-proxies](https://github.com/vagusX/koa-proxies) - Http Proxy Middleware for Koa@2.x. | ✓ | ![](https://img.shields.io/npm/dm/koa-proxies.png?style=flat-square)
 [koa-better-http-proxy](https://www.npmjs.com/package/koa-better-http-proxy) - Proxy middleware for Koa. Based on villadora/express-http-proxy | ✓ | ![](https://img.shields.io/npm/dm/koa-better-http-proxy.png?style=flat-square)
+[koa2-simple-proxy](https://github.com/fengxinming/koa2-simple-proxy) - Simple Http Proxy Middleware for Koa@2.x. | ✓ | ![](https://img.shields.io/npm/dm/koa2-simple-proxy.png?style=flat-square)
 [koa-oembed](https://github.com/orgbitsapphire/koa-oembed) - oEmbed middleware for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-oembed.png?style=flat-square)
 
 ### Security
