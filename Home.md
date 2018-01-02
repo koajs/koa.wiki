@@ -171,6 +171,7 @@ Name and description | Supports v2 | Downloads
 [koa-frouter](https://github.com/MangroveTech/koa-frouter) - File as `path` | | ![](https://img.shields.io/npm/dm/koa-frouter.png?style=flat-square) 
 [koa-rewrite](https://github.com/koajs/rewrite) - url rewriting middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-rewrite.png?style=flat-square) 
 [koa-repath](https://github.com/xsmallbird/koa-repath.git) - A more flexible URL rewriting middleware for koa  | | ![](https://img.shields.io/npm/dm/koa-repath.png?style=flat-square)
+[koa-tree-router](https://github.com/steambap/koa-tree-router) - high performance router for Koa | ✓ | ![](https://img.shields.io/npm/dm/koa-tree-router.png?style=flat-square)
 [koa-trie-router](https://github.com/koajs/trie-router) - Trie-based routing | ✓ | ![](https://img.shields.io/npm/dm/koa-trie-router.png?style=flat-square) 
 [koa-params](https://github.com/segmentio/koa-params) - Express style params support for koa-route. | | ![](https://img.shields.io/npm/dm/koa-params.png?style=flat-square) 
 [koa-methodoverride](https://github.com/koa-modules/methodoverride) - HTTP method overriding middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-methodoverride.png?style=flat-square) 
