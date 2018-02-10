@@ -95,6 +95,7 @@ Name and description | Supports v2 | Downloads
 [koa2-simple-proxy](https://github.com/fengxinming/koa2-simple-proxy) - Simple Http Proxy Middleware for Koa@2.x. | ✓ | ![](https://img.shields.io/npm/dm/koa2-simple-proxy.png?style=flat-square)
 [koa-oembed](https://github.com/orgbitsapphire/koa-oembed) - oEmbed middleware for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-oembed.png?style=flat-square)
 [koa-jsonrpc](https://github.com/Bitclimb/koa-jsonrpc) - Json-RPC 2 middleware implementation on Koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-jsonrpc.png?style=flat-square)
+[koa-superstruct](https://github.com/timwis/koa-superstruct) - Use the [superstruct](https://github.com/ianstormtaylor/superstruct) data validation library as middleware for your koa app. | ✓ |
 
 ### Security
 
