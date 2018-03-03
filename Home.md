@@ -125,6 +125,7 @@ Name and description | Supports v2 | Downloads
 [formidable-upload-koa](https://github.com/PaulRosset/formidable-upload-koa) - handling multipart/form-data especially for file upload based on the famous [formidable](https://github.com/felixge/node-formidable) parser | ✓ | ![](https://img.shields.io/npm/dm/formidable-upload-koa.png?style=flat-square) 
 [koa-json-body](https://github.com/venables/koa-json-body) - parse JSON http request bodies | ✓ | ![](https://img.shields.io/npm/dm/koa-json-body.png?style=flat-square)
 [koa-xml-body](https://github.com/creeperyang/koa-xml-body) - parse xml http request bodies | ✓ | ![](https://img.shields.io/npm/dm/koa-xml-body.png?style=flat-square)
+[bodyreceiver](https://github.com/chenmnkken/bodyreceiver) - A request body receiver & parser middleware for Koa@2+ | ✓ | 
 
 ### Parameter Validation
 
