@@ -98,7 +98,7 @@ Name and description | Supports v2 | Downloads
 [koa-oembed](https://github.com/orgbitsapphire/koa-oembed) - oEmbed middleware for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-oembed.png?style=flat-square)
 [koa-jsonrpc](https://github.com/Bitclimb/koa-jsonrpc) - Json-RPC 2 middleware implementation on Koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-jsonrpc.png?style=flat-square)
 [koa-superstruct](https://github.com/timwis/koa-superstruct) - Use the [superstruct](https://github.com/ianstormtaylor/superstruct) data validation library as middleware for your koa app. | ✓ |
-
+[koa-sse-stream](https://github.com/yklykl530/koa-sse) - A sse(server side event) middleware stream model | ✓ |
 ### Security
 
 Name and description | Supports v2 | Downloads 
