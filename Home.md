@@ -110,6 +110,7 @@ Name and description | Supports v2 | Downloads
 [koa-rbac](https://github.com/yanickrochon/koa-rbac) - Role-Based Access Control for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-rbac.png?style=flat-square) 
 [koa-rbac-mongo](https://github.com/miserylee/koa-rbac-mongo) - Save the rbac rules to mongodb for dynamic rbac setup and check. | | ![](https://img.shields.io/npm/dm/koa-rbac-mongo.png?style=flat-square)
 [node-security-voters](https://github.com/zemd/node-security-voters) - ACL voters | ✓ | ![](https://img.shields.io/npm/dm//node-security-voters.png?style=flat-square)
+[koa-protect](https://github.com/may215/koa-protect) - Security module for koa applications | ✓ | ![](https://img.shields.io/npm/dm//koa-protect.png?style=flat-square)
 
 ### Body Parsing
 
