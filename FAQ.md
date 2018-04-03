@@ -1,1 +1,1 @@
-TODO
+See <https://github.com/koajs/koa/blob/master/docs/faq.md>
