@@ -62,6 +62,7 @@ Name and description | Badges| Supports V2
 [koa2-starter-kit](https://github.com/periabyte/koa2-starter-kit) - Another Koa2 Starter Kit, utilizing [Camo.js](https://github.com/scottwrobinson/camo) ODM and [validate.js](https://github.com/ansman/validate.js) for validation | ![](https://img.shields.io/github/stars/periabyte/koa2-starter-kit.svg?style=social&label=Star)
 [ibird](https://github.com/yinfxs/ibird) - A lightweight and flexible web development framework.✨🚀✨ | ![](https://img.shields.io/github/stars/yinfxs/ibird.svg?style=social&label=Star) | ✓
 [koa2-api-boilerplate](https://github.com/valera-shulghin/koa2-api-boilerplate) - Koa2, Knex, es6-error, Gulp, ApiDoc, ESLint, koa-validate, JWT. | ![](https://img.shields.io/github/stars/valera-shulghin/koa2-api-boilerplate.svg?style=social&label=Star) | ✓
+
 ## Middleware
 
 Known middleware for Koa, you may want to search npm with "koa" to find more.
@@ -99,6 +100,7 @@ Name and description | Supports v2 | Downloads
 [koa-jsonrpc](https://github.com/Bitclimb/koa-jsonrpc) - Json-RPC 2 middleware implementation on Koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-jsonrpc.png?style=flat-square)
 [koa-superstruct](https://github.com/timwis/koa-superstruct) - Use the [superstruct](https://github.com/ianstormtaylor/superstruct) data validation library as middleware for your koa app. | ✓ |
 [koa-sse-stream](https://github.com/yklykl530/koa-sse) - A sse(server side event) middleware use stream model | ✓ |
+
 ### Security
 
 Name and description | Supports v2 | Downloads 
