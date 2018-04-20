@@ -16,6 +16,15 @@ app.use(async (ctx, next) => {
     ctx.app.emit('error', err, ctx);
   }
 });
+
+app.on('error', (err, ctx) => {
+  /* centralized error handling:
+   *   console.log error
+   *   write error to log file
+   *   save error and request information to database if ctx.request match condition
+   *   ...
+  */
+});
 ```
 
 ### Using `ctx.throw`
