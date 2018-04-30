@@ -342,6 +342,8 @@ Name and description | Supports v2 | Downloads
 [koa-xtpl](https://github.com/zce/koa-xtpl) - A node.js wrapper around xtemplate engine (easier for Koa 2) | ✓ | ![](https://img.shields.io/npm/dm/koa-xtpl.png?style=flat-square)  
 [koa-nunjucks-async](https://github.com/uniibu/koa-nunjucks-async) - A Koa@2 middleware for rendering [Nunjucks](http://mozilla.github.io/nunjucks/) templates. Uses Node's native `async/await`, and `util.promisify`. Also exposes ctx.state to rendered templates | ✓ | ![](https://img.shields.io/npm/dm/koa-nunjucks-async.png?style=flat-square)  
 [koa-vue-view](https://github.com/imingyu/koa-vue-view) - A Koa view engine which renders Vue components on server | ✓ | [![image](https://img.shields.io/npm/dt/koa-vue-view.svg)](https://www.npmjs.com/package/koa-vue-view)
+[koa2-jsx](https://github.com/artdecocode/koa2-jsx) - [JSX](https://reactjs.org/docs/introducing-jsx.html) rendering using server-side React methods, with Redux support to set templating data from context. Can be used to create universal application. | ✓ | ![](https://img.shields.io/npm/dm/koa2-jsx.png?style=flat-square)  
+
 
 ### Services
 
