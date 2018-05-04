@@ -488,6 +488,7 @@ Service.
  - [Badgelino](http://j.mp/1xxRbOQ) - Very much work in progress. Fast, extensible badges server. Badges done right. Routes done right.
  - [Booooring.com](http://booooring.com/) - Soundtrack of you office. Using streaming to send small mp3 files smoothly.
  - [N-club](https://github.com/nswbmw/N-club) - A simple forum.
+ - [LaTeX Base](https://latexbase.com) - Cloud LaTeX editor with offline support and live preview.
 
 ## Screencasts
 
