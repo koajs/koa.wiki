@@ -47,7 +47,7 @@ Name and description | Badges| Supports V2
 [koa2-api-boilerplate](https://github.com/villeristi/koa-api-boilerplate) - API-only (RESTful) boilerplate for Koa v2 with ES6-syntax & other. | ![](https://img.shields.io/github/stars/villeristi/koa-api-boilerplate.svg?style=social&label=Star)
 [koa2-starter-example](https://github.com/ptariche/ecma7-koa2-starter) - A starter for koa v2 with couchbase | ![](https://img.shields.io/npm/dm/koa2-starter-example.png?style=flat-square)
 [koa-skeleton](https://github.com/tomhardman0/koa-skeleton) - Front end skeleton with koa backend | ![](https://img.shields.io/npm/dm/koa-skeleton.png?style=flat-square)
-[node-koajs-rest-skeleton](https://github.com/ria-com/node-koajs-rest-skeleton) - A simple Koajs 2.5 Application REST Skeleton (Koa v1.x & v2.x) | ![](https://img.shields.io/github/stars/ria-com/node-koajs-rest-skeleton.svg?style=social&label=Star) | ✓
+[node-koajs-rest-skeleton](https://github.com/ria-com/node-koajs-rest-skeleton) - A simple Koajs 2.5 Application REST Skeleton (Koa v1.x & v2.x). Kubernetes-ready | ![](https://img.shields.io/github/stars/ria-com/node-koajs-rest-skeleton.svg?style=social&label=Star) | ✓
 [Gracejs](https://github.com/xiongwilee/Gracejs) - A Nodejs SFB(Separation of Front and Back ends) framework, build with koa.（基于koa的标准前后端分离框架）| ![](https://img.shields.io/npm/dm/koa-grace.png?style=flat-square)
 [koa2-kickstarter](https://github.com/umayr/koa2-kickstarter) - An opinionated boilerplate for koa v2 with batteries included. | ![](https://img.shields.io/npm/dm/koa2-kickstarter.png?style=flat-square)
 [Pikachu](https://github.com/hiwanz/pikachu) - A Koa2 app boilerplate. | ![](https://img.shields.io/npm/dm/pikachu.png?style=flat-square)
