@@ -167,6 +167,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
+[corie-router](https://github.com/fengxinming/corie-router) - Better configure each route for koa or express | ✓ | ![](https://img.shields.io/npm/dm/corie-router.png?style=flat-square)
 [koa-architect](https://github.com/nervgh/koa-architect) - Automates mounting and routing | ✓ | ![](https://img.shields.io/npm/dm/koa-architect.png?style=flat-square)
 [koa-better-router](https://github.com/tunnckoCore/koa-better-router) - Stable and lovely router for `koa`, using `path-match`. Foundation for building powerful, flexible and RESTful APIs easily. | ✓ | ![](https://img.shields.io/npm/dm/koa-better-router.png?style=flat-square)
 [koa-bestest-router](https://github.com/TehShrike/koa-bestest-router) - Not complicated. No mutable state.  Less than 100 lines of code. | ✓ | ![](https://img.shields.io/npm/dm/koa-bestest-router.png?style=flat-square)
@@ -401,6 +402,7 @@ Name and description | Supports v2 | Downloads
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
 [koa-logger](https://github.com/koajs/logger) - development style logger | ✓ | ![](https://img.shields.io/npm/dm/koa-logger.png?style=flat-square) 
+[corie-logger](https://github.com/fengxinming/corie-logger) - A log factory for Koa2 | ✓ | ![](https://img.shields.io/npm/dm/corie-logger.png?style=flat-square) 
 [concurrency-logger](https://github.com/PabloSichert/concurrency-logger) - logging requests concurrently and in context | ✓ | ![](https://img.shields.io/npm/dm/concurrency-logger.png?style=flat-square) 
 [koa-mongolog](https://github.com/coderaiser/koa-mongolog) - logging http queries to MongoDB | | ![](https://img.shields.io/npm/dm/koa-mongolog.png?style=flat-square) 
 ~~[koa-mongodb-logger](https://github.com/koajs/mongodb-logger) - log and profile Koa requests to MongoDB~ | | ![](https://img.shields.io/npm/dm/koa-mongodb-logger.png?style=flat-square)
