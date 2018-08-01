@@ -65,6 +65,7 @@ Name and description | Badges| Supports V2
 [koa2-api-boilerplate](https://github.com/valera-shulghin/koa2-api-boilerplate) - Koa2, Knex, es6-error, Gulp, ApiDoc, ESLint, koa-validate, JWT. | ![](https://img.shields.io/github/stars/valera-shulghin/koa2-api-boilerplate.svg?style=social&label=Star) | ✓
 [node-typescript-koa-rest](https://github.com/javieraviles/node-typescript-koa-rest) - KOA2, typescript, logging and JWT. TypeORM with class-validator, SQL CRUD. Docker included. Valuable README. | ![](https://img.shields.io/github/stars/javieraviles/node-typescript-koa-rest.svg?style=social&label=Star) | ✓
 [koa-restful-boilerplate](https://github.com/jsnomad/koa-restful-boilerplate) - Koa 2 RESTful API boilerplate | ![](https://img.shields.io/github/stars/jsnomad/koa-restful-boilerplate.svg?style=social&label=Star) | ✓
+[koa-api-starter](https://github.com/paralect/koa-api-starter) - A starter kit for building Koa.JS based restful api | ![](https://img.shields.io/github/stars/paralect/koa-api-starter.svg?style=social&label=Star) | ✓
 
 ## Middleware
 
