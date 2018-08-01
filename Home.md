@@ -64,6 +64,8 @@ Name and description | Badges| Supports V2
 [ibird](https://github.com/yinfxs/ibird) - A lightweight and flexible web development framework.✨🚀✨ | ![](https://img.shields.io/github/stars/yinfxs/ibird.svg?style=social&label=Star) | ✓
 [koa2-api-boilerplate](https://github.com/valera-shulghin/koa2-api-boilerplate) - Koa2, Knex, es6-error, Gulp, ApiDoc, ESLint, koa-validate, JWT. | ![](https://img.shields.io/github/stars/valera-shulghin/koa2-api-boilerplate.svg?style=social&label=Star) | ✓
 [node-typescript-koa-rest](https://github.com/javieraviles/node-typescript-koa-rest) - KOA2, typescript, logging and JWT. TypeORM with class-validator, SQL CRUD. Docker included. Valuable README. | ![](https://img.shields.io/github/stars/javieraviles/node-typescript-koa-rest.svg?style=social&label=Star) | ✓
+[koa-restful-boilerplate](https://github.com/jsnomad/koa-restful-boilerplate) - Koa 2 RESTful API boilerplate
+ | ![](https://img.shields.io/github/stars/jsnomad/koa-restful-boilerplate.svg?style=social&label=Star) | ✓
 
 ## Middleware
 
