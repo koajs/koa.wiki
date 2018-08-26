@@ -66,6 +66,7 @@ Name and description | Badges| Supports V2
 [node-typescript-koa-rest](https://github.com/javieraviles/node-typescript-koa-rest) - KOA2, typescript, logging and JWT. TypeORM with class-validator, SQL CRUD. Docker included. Valuable README. | ![](https://img.shields.io/github/stars/javieraviles/node-typescript-koa-rest.svg?style=social&label=Star) | ✓
 [koa-restful-boilerplate](https://github.com/jsnomad/koa-restful-boilerplate) - Koa 2 RESTful API boilerplate | ![](https://img.shields.io/github/stars/jsnomad/koa-restful-boilerplate.svg?style=social&label=Star) | ✓
 [koa-api-starter](https://github.com/paralect/koa-api-starter) - A starter kit for building Koa.JS based restful api | ![](https://img.shields.io/github/stars/paralect/koa-api-starter.svg?style=social&label=Star) | ✓
+[koa-rest-generator](https://github.com/fourcels/koa-rest-generator) - A Koa RESTful API Generator | ![](https://img.shields.io/github/stars/fourcels/koa-rest-generator.svg?style=social&label=Star) | ✓
 
 ## Middleware
 
