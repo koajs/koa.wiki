@@ -46,6 +46,7 @@ Name and description | Badges| Supports V2
 [baxel](https://github.com/norman784/baxel) - Baxel is a MVC web framework build on top of Koa framework | ![](https://img.shields.io/npm/dm/baxel.png?style=flat-square)
 [strapi](https://github.com/wistityhq/strapi) - Strapi allows you to build powerful back-end on top of Koa with no effort | ![](https://img.shields.io/npm/dm/strapi.png?style=flat-square)
 [Paloma](https://github.com/palomajs/paloma) - An angluar-like MVC framework | ![](https://img.shields.io/npm/dm/paloma.png?style=flat-square) | ✓
+[Kless](https://github.com/nswbmw/kless) - A framework inspired by FaaS, based on `koa`. | ![](https://img.shields.io/npm/dm/@nswbmw/kless.png?style=flat-square) | ✓
 [koa-socket](https://github.com/mattstyles/koa-socket) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa and allows koa-style middleware for sockets | ![](https://img.shields.io/npm/dm/koa-socket.png?style=flat-square)
 [koa-socket2](https://github.com/ambelovsky/koa-socket-2) - Attaches [socket.io](https://github.com/socketio/socket.io) to koa2 and allows koa2-style middleware for sockets | [![npm](https://img.shields.io/npm/dw/localeval.svg)](https://www.npmjs.com/package/koa-socket-2)
 [koa2-boilerplate](https://github.com/geekplux/koa2-boilerplate) - A minimal boilerplate of koa v2. | ![](https://img.shields.io/npm/dm/koa2-boilerplate.png?style=flat-square)
