@@ -164,7 +164,8 @@ Name and description | Supports v2 | Downloads
 -------------------- | :---------: | ----------
 [ratelimit](https://github.com/koajs/ratelimit) - rate limiting middleware | | ![](https://img.shields.io/npm/dm/koa-ratelimit.png?style=flat-square) 
 [koa-better-ratelimit](https://github.com/tunnckoCore/koa-better-ratelimit) - support black/white lists, Retry-After header, 429 status, in-memory store. | | ![](https://img.shields.io/npm/dm/koa-better-ratelimit.png?style=flat-square) 
-[koa-ip-filter](https://github.com/tunnckoCore/koa-ip-filter) - Middleware for koa that filters IPs against glob patterns, RegExp, string or array of globs using `ip-filter` and `micromatch`. Support custom 403 Forbidden message and custom ID. | ✓ | ![](https://img.shields.io/npm/dm/koa-ip-filter.png?style=flat-square) 
+[koa-ip-filter](https://github.com/tunnckoCore/koa-ip-filter) - Middleware for koa that filters IPs against glob patterns, RegExp, string or array of globs using `ip-filter` and `micromatch`. Support custom 403 Forbidden message and custom ID. | ✓ | ![](https://img.shields.io/npm/dm/koa-ip-filter.png?style=flat-square)
+[rate-limiter-flexible](https://github.com/animir/node-rate-limiter-flexible) - limit requests rate by key and protect against DDoS and brute force attacks at any scale in process Memory, Cluster or PM2, Redis, Memcached, MongoDb, etc | ✓ | ![](https://img.shields.io/npm/dm/rate-limiter-flexible.png?style=flat-square) 
 
 ### Vhost
 
