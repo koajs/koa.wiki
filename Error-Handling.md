@@ -48,7 +48,22 @@ app.use(async (ctx, next) => {
 });
 ```
 
+### Using `ctx.assert`
+Read more information about `ctx.assert` [here](https://github.com/koajs/koa/blob/master/docs/api/context.md#ctxassertvalue-status-msg-properties).
+
+This is a shortcut function for using `ctx.throw` when using with conditions.
+```js
+app.use(async (ctx, next) => {
+  ctx.assert(ctx.request.accepts('xml'), 406);
+  // equivalent to:
+  // if (!ctx.request.accepts('xml')) ctx.throw(406);
+  await next();
+});
+```
+
 This opens up a bunch of new possibilities:
 
 - As you go down the stack, you can change error handlers very easily.
 - You can handle errors in portions of your code much more easily.
+
+
