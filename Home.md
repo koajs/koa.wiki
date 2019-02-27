@@ -94,6 +94,7 @@ Name and description | Supports v2 | Downloads
 [grant](https://github.com/simov/grant) - OAuth middleware | ✓ | ![](https://img.shields.io/npm/dm/grant.png?style=flat-square) 
 [kcors](https://github.com/koajs/cors) - CORS middleware | ✓ | ![](https://img.shields.io/npm/dm/kcors.png?style=flat-square) 
 [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging. | ✓ | ![](https://img.shields.io/npm/dm/koa-slow.png?style=flat-square) 
+[koa-force-https](https://github.com/mahovich/koa-force-https) - Force HTTPS connection (including using HTTP2 protocol) to any incoming requests for Koa@2+ | ✓ |
 [koa-force-ssl](https://github.com/dotcypress/koa-force-ssl) - Middleware for force SSL | | ![](https://img.shields.io/npm/dm/koa-force-ssl.png?style=flat-square) 
 [koa-cluster](https://github.com/koajs/cluster) - clustering and error handling utility | | ![](https://img.shields.io/npm/dm/koa-cluster.png?style=flat-square) 
 [koa-polyfills](https://github.com/polyfills/koa) - user-agent based polyfill bundle serving | | ![](https://img.shields.io/npm/dm/koa-polyfills.png?style=flat-square) 
