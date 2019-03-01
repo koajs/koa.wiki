@@ -270,7 +270,7 @@ Name and description | Supports v2 | Downloads
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
 [koa-jsonp](https://github.com/kilianc/koa-jsonp) - streamable jsonp support | ✓ | ![](https://img.shields.io/npm/dm/koa-jsonp.png?style=flat-square) 
-[koa-response-jsonp](https://github.com/keenwon/koa-response-jsonp) - koa jsonp middleware | ✓ | ![](https://img.shields.io/npm/dm/koa--response-jsonp.png?style=flat-square) 
+[koa-response-jsonp](https://github.com/keenwon/koa-response-jsonp) - koa jsonp middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-response-jsonp.png?style=flat-square) 
 [koa-json-filter](https://github.com/koajs/json-filter) - json response filtering to reduce traffic | | ![](https://img.shields.io/npm/dm/koa-json-filter.png?style=flat-square) 
 [koa-json-mask](https://github.com/nemtsov/koa-json-mask) - json response filtering to reduce traffic. Supports filtering at any depth | | ![](https://img.shields.io/npm/dm/koa-json-mask.png?style=flat-square) 
 [koa-json](https://github.com/koajs/json) - pretty-printed json responses | | ![](https://img.shields.io/npm/dm/koa-json.png?style=flat-square) 
