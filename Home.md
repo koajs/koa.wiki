@@ -219,6 +219,7 @@ Name and description | Supports v2 | Downloads
 [koa-dec-router](https://github.com/zaaack/koa-dec-router) - An ES6 decorator + class based router, support inherit, override, priority, auto load controllers, etc. Using [koa-router](https://github.com/alexmingoia/koa-router) under the hood. | ✓ | ![](https://img.shields.io/npm/dm/koa-dec-router.png)
 [koa-oai-router](https://github.com/BiteBit/koa-oai-router) - Koa Router, based on OpenAPI, Swagger and Json Schema. | ✓ | ![](https://img.shields.io/npm/dm/koa-oai-router.png?style=flat-square)
 [koa-minimal-router](https://github.com/rafaelkallis/koa-minimal-router) - 🏅Yet another minimal router for koa. | ✓ | ![](https://img.shields.io/npm/dm/koa-minimal-router.png?style=flat-square)
+[koa-router-find-my-way](https://github.com/Cweili/koa-router-find-my-way) - Router middleware based on [find-my-way](https://github.com/delvedor/find-my-way), a crazy fast http radix based router ([benchmark](https://github.com/delvedor/router-benchmark)). | ✓ | ![](https://img.shields.io/npm/dm/koa-router-find-my-way.png?style=flat-square)
 
 ### Documentation
 
