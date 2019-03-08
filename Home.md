@@ -181,6 +181,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
+[koa-mapper](https://github.com/d-band/koa-mapper) - A better router support params validation and OpenAPI generation. | ✓ | ![](https://img.shields.io/npm/dm/koa-mapper.png?style=flat-square)
 [corie-router](https://github.com/fengxinming/corie-router) - Better configure each route for koa or express | ✓ | ![](https://img.shields.io/npm/dm/corie-router.png?style=flat-square)
 [koa-architect](https://github.com/nervgh/koa-architect) - Automates mounting and routing | ✓ | ![](https://img.shields.io/npm/dm/koa-architect.png?style=flat-square)
 [koa-better-router](https://github.com/tunnckoCore/koa-better-router) - Stable and lovely router for `koa`, using `path-match`. Foundation for building powerful, flexible and RESTful APIs easily. | ✓ | ![](https://img.shields.io/npm/dm/koa-better-router.png?style=flat-square)
