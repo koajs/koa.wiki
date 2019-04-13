@@ -389,6 +389,7 @@ Name and description | Supports v2 | Downloads
 -------------------- | :---------: | ----------
 [koa.sass](https://github.com/clthck/koa-sass) - Koa@2 middleware for processing sass files. | ✓ | ![](https://img.shields.io/npm/dm/koa.sass.png?style=flat-square)
 [koa-stylus](https://github.com/yosssi/koa-stylus) - Stylus middleware for Koa | | ![](https://img.shields.io/npm/dm/koa-stylus.png?style=flat-square) 
+[koay-stylus](https://github.com/fengxinming/koay/tree/master/packages/koay-stylus) - Stylus middleware for Koa2 | | ![](https://img.shields.io/npm/dm/koay-stylus.png?style=flat-square) 
 [koa-less](https://github.com/chosecz/koa-less) - LESS middleware for Koa | | ![](https://img.shields.io/npm/dm/koa-less.png?style=flat-square) 
 [koa-lessie](https://github.com/bodokaiser/koa-lessie) - LESS middleware (lighter implementation) | | ![](https://img.shields.io/npm/dm/koa-lessie.png?style=flat-square) 
 [koa-myth](https://github.com/yoshuawuyts/koa-myth) - Wraps a myth or rework instance into a koa middleware | | ![](https://img.shields.io/npm/dm/koa-myth.png?style=flat-square) 
