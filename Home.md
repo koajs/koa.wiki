@@ -8,8 +8,6 @@ Frameworks, boilerplates and other starter kits using Koa.
 
 Name and description | Badges| Supports V2
 -------------------- | --------- | :-----------:
-[![T-Koa Logo](https://raw.githubusercontent.com/tkoajs/tkoa/master/source/logo%20small.png)](https://github.com/tkoajs/tkoa)
-
 [T-Koa](https://github.com/tkoajs/tkoa) - 🌈 Koa web app framework written in **typescript**. | ![](https://camo.githubusercontent.com/ab25b5bdb2d172799eef9a9091e4f8374db8c9a8/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f646d2f746b6f612e737667) | ✓
 [Koalerplate](https://github.com/dbalas/koalerplate) - A simple Koa 2 boilerplate for API's using ES6. | ![](https://img.shields.io/github/stars/dbalas/koalerplate.svg?style=social&label=Star) | ✓
 [koa-rest-api-boilerplate](https://github.com/posquit0/koa-rest-api-boilerplate) is a boilerplate for Node.js Koa RESTful API application with Docker, Swagger, Jest, Coveralls, PM2 and Circle CI | ![](https://img.shields.io/github/stars/posquit0/koa-rest-api-boilerplate.svg?style=social&label=Star) | ✓
