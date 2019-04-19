@@ -318,6 +318,7 @@ Name and description | Supports v2 | Downloads
 [koa-police](https://github.com/tuvistavie/koa-police) - Policy based authentication library for Koa | | ![](https://img.shields.io/npm/dm/koa-police.png?style=flat-square) 
 [koa-weixin-token](https://github.com/nealnote/koa-weixin-token) - Weixin token services for koa | | ![](https://img.shields.io/npm/dm/koa-weixin-token.png?style=flat-square) 
 [koa-http-auth](https://github.com/gerhut/koa-http-auth) - simple HTTP auth, including Basic auth & Digest auth | | ![](https://img.shields.io/npm/dm/koa-http-auth.png?style=flat-square) 
+[koa-cognito-middleware](https://github.com/uhop/koa-cognito-middleware) - simple authentication with [AWS Cognito](https://aws.amazon.com/cognito/) [user pools](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-identity-pools.html) | ✓ | ![](https://img.shields.io/npm/dm/koa-cognito-middleware.png?style=flat-square) 
 
 ### Sessions
 
