@@ -384,7 +384,7 @@ Name and description | Supports v2 | Downloads
 [koa-pagination](https://github.com/seegno/koa-pagination) - Handle [Range Pagination Headers](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html) using `Range` & `Content-Range` entity-headers. | | ![](https://img.shields.io/npm/dm/koa-pagination.png?style=flat-square)  
 [koa-graphql](https://github.com/chentsulin/koa-graphql) - Koa middleware for creating a GraphQL HTTP server. | | ![](https://img.shields.io/npm/dm/koa-graphql.png?style=flat-square)  
 [koa-graphiql](https://github.com/exponentjs/koa-graphiql) - Koa middleware for serving a GraphiQL IDE. | ✓ | ![](https://img.shields.io/npm/dm/koa-graphiql.png?style=flat-square)  
-[koa-mongoose](https://github.com/Jackong/koa-mongoose) - mongoose middleware for koa | | ![](https://img.shields.io/npm/dm/koa-mongoose.png?style=flat-square)
+[koa-mongoose](https://github.com/Jackong/koa-mongoose) - mongoose middleware for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-mongoose.png?style=flat-square)
 [koa-orm](https://github.com/d-band/koa-orm) - koa orm using sequelize & squel | ✓ | ![](https://img.shields.io/npm/dm/koa-orm.png?style=flat-square)
 
 ### CSS Preprocessor
