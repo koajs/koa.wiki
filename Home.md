@@ -205,7 +205,7 @@ Name and description | Supports v2 | Downloads
 [koa-params](https://github.com/segmentio/koa-params) - Express style params support for koa-route. | | ![](https://img.shields.io/npm/dm/koa-params.png?style=flat-square) 
 [koa-methodoverride](https://github.com/koa-modules/methodoverride) - HTTP method overriding middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-methodoverride.png?style=flat-square) 
 [koa-overwrite](https://github.com/bodokaiser/koa-overwrite) - Overwrites `request.method` with forms `_method`. | | ![](https://img.shields.io/npm/dm/koa-overwrite.png?style=flat-square) 
-[koa-qs](https://github.com/koajs/qs) - nested query string support | | ![](https://img.shields.io/npm/dm/koa-qs.png?style=flat-square) 
+[koa-qs](https://github.com/koajs/qs) - nested query string support | ✓ | ![](https://img.shields.io/npm/dm/koa-qs.png?style=flat-square) 
 [kroute](https://github.com/blakeembrey/kroute) - Simple, self-contained koa routes and applications | | ![](https://img.shields.io/npm/dm/kroute.png?style=flat-square) 
 [koa-dispatch](https://github.com/mojn/koa-dispatch) - Hybrid Koa router with multiple handlers and param support. | | ![](https://img.shields.io/npm/dm/koa-dispatch.png?style=flat-square) 
 [koa-barista](https://github.com/sbani/koa-barista) - routing middleware based on the strong barista router. | | ![](https://img.shields.io/npm/dm/koa-barista.png?style=flat-square) 
