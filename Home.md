@@ -85,7 +85,7 @@ See [Readme.md](https://github.com/koajs/koa/tree/v2.x#old-signature-middleware-
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ---------
-[cls-rtracer](https://github.com/puzpuzpuz/cls-rtracer) - Request tracer middleware for CLS-based request id generation | ![]()
+[cls-rtracer](https://github.com/puzpuzpuz/cls-rtracer) - Request tracer middleware for CLS-based request id generation | ✓ | ![]()
 [koa-connect](https://github.com/vkurchatkin/koa-connect) - mount Express/Connect middleware | ✓ | ![](https://img.shields.io/npm/dt/koa-connect.svg)
 [koa2-validation](https://github.com/gedennis/koa2-validation) - A koa2 middleware to validate the request with Joi  | ✓ | ![](https://img.shields.io/npm/dt/koa2-validation.svg?style=flat-square)
 [koa-router-joi-validator](https://github.com/berman-solutions/koa-router-joi-validator) - Middleware for easy validation using simple JSON schemas (using Joi)! | ✓ | ![](https://img.shields.io/npm/dm/koa-router-joi-validator.png?style=flat-square)
