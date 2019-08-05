@@ -158,8 +158,8 @@ Name and description | Supports v2 | Downloads
 [koa-input](https://github.com/Jackong/koa-input) - parameter(support query, params, body and headers etc.) validate middleware for koa | | ![](https://img.shields.io/npm/dm/koa-input.png?style=flat-square)
 [koa-validate](https://github.com/RocksonZeta/koa-validate) - parameter validate middleware for koa | | ![](https://img.shields.io/npm/dm/koa-validate.png?style=flat-square) 
 [koa-scheme](https://github.com/MangroveTech/koa-scheme) - parameter validation middleware for koa | | ![](https://img.shields.io/npm/dm/koa-scheme.png?style=flat-square) 
-[koa-router-validator](https://github.com/nswbmw/koa-router-validator) - Validator middleware for [koa-router](https://github.com/alexmingoia/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-validator.png?style=flat-square)
-[koa-router-schema](https://github.com/nswbmw/koa-router-schema) - Schema validate middleware for [koa-router](https://github.com/alexmingoia/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-schema.png?style=flat-square)
+[koa-router-validator](https://github.com/nswbmw/koa-router-validator) - Validator middleware for [@koa/router](https://github.com/koajs/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-validator.png?style=flat-square)
+[koa-router-schema](https://github.com/nswbmw/koa-router-schema) - Schema validate middleware for [@koa/router](https://github.com/koajs/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-schema.png?style=flat-square)
 [koa-context-validator](https://github.com/chentsulin/koa-context-validator) - A robust context validator for koajs. Use Joi behind the scenes. | ✓ | ![](https://img.shields.io/npm/dm/koa-context-validator.png?style=flat-square)
 [koa-joi-swagger](https://github.com/zaaack/koa-joi-swagger) - Using joi schema to validate request & response, and generate swagger document to create beautiful API documents. | ✓ | ![](https://img.shields.io/npm/dm/koa-joi-swagger.png?style=flat-square)
 
@@ -482,7 +482,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
-[koa-combine-routers](https://github.com/saadq/koa-combine-routers) - Combine multiple instances of [koa-router](https://github.com/alexmingoia/koa-router). | ✓ | ![](https://img.shields.io/npm/dm/koa-combine-routers.png?style=flat-square) 
+[koa-combine-routers](https://github.com/saadq/koa-combine-routers) - Combine multiple instances of [@koa/router](https://github.com/koajs/koa-router). | ✓ | ![](https://img.shields.io/npm/dm/koa-combine-routers.png?style=flat-square) 
 [co-punch](https://github.com/RocksonZeta/co-punch) - Punch old libraries! | | ![](https://img.shields.io/npm/dm/co-punch.png?style=flat-square) 
 [cofy](https://github.com/RocksonZeta/cofy) - Cofy is a bridge connecting callback style object to sequential style in [co](https://github.com/visionmedia/co) or [koa](https://github.com/koajs/koa) environment with one punch. | | ![](https://img.shields.io/npm/dm/cofy.png?style=flat-square)  
 [koa-compose](https://github.com/koajs/compose) - compose several middleware into one | ✓ | ![](https://img.shields.io/npm/dm/koa-compose.png?style=flat-square) 
