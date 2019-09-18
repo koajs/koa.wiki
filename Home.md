@@ -115,6 +115,7 @@ Name and description | Supports v2 | Downloads
 [koa-jsonrpc](https://github.com/Bitclimb/koa-jsonrpc) - Json-RPC 2 middleware implementation on Koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-jsonrpc.png?style=flat-square)
 [koa-superstruct](https://github.com/timwis/koa-superstruct) - Use the [superstruct](https://github.com/ianstormtaylor/superstruct) data validation library as middleware for your koa app. | ✓ |
 [koa-sse-stream](https://github.com/yklykl530/koa-sse) - A sse(server side event) middleware use stream model | ✓ |
+[next-koa](https://github.com/xinpianchang/next-koa) - A koa middleware for next.js with some common tools | ✓ | ![](https://img.shields.io/npm/dm/next-koa.png?style=flat-square)
 
 ### Security
 
