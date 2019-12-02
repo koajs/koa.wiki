@@ -114,6 +114,7 @@ Name and description | Supports v2 | Downloads
 [koa-better-http-proxy](https://www.npmjs.com/package/koa-better-http-proxy) - Proxy middleware for Koa. Based on villadora/express-http-proxy | ✓ | ![](https://img.shields.io/npm/dm/koa-better-http-proxy.png?style=flat-square)
 [koa2-simple-proxy](https://github.com/fengxinming/koa2-simple-proxy) - Simple Http Proxy Middleware for Koa@2.x. | ✓ | ![](https://img.shields.io/npm/dm/koa2-simple-proxy.png?style=flat-square)
 [koa-oembed](https://github.com/orgbitsapphire/koa-oembed) - oEmbed middleware for koa | ✓ | ![](https://img.shields.io/npm/dm/koa-oembed.png?style=flat-square)
+[koa-json-rpc](https://github.com/koalex/koa-json-rpc) - JSON-RPC 2.0 middleware for Koa.js which implements the [https://www.jsonrpc.org/specification](https://www.jsonrpc.org/specification). | ✓ |
 [koa-jsonrpc](https://github.com/Bitclimb/koa-jsonrpc) - Json-RPC 2 middleware implementation on Koa v2 | ✓ | ![](https://img.shields.io/npm/dm/koa-jsonrpc.png?style=flat-square)
 [koa-superstruct](https://github.com/timwis/koa-superstruct) - Use the [superstruct](https://github.com/ianstormtaylor/superstruct) data validation library as middleware for your koa app. | ✓ |
 [koa-sse-stream](https://github.com/yklykl530/koa-sse) - A sse(server side event) middleware use stream model | ✓ |
