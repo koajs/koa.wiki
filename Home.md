@@ -265,6 +265,7 @@ Name and description | Supports v2 | Downloads
 [koa2-serve-index](https://github.com/jsl9208/koa2-serve-index) - A Koa2 middleware serves pages that contain directory listings for a given path, based on Express's serve-index | ✓ | ![](https://img.shields.io/npm/dm/koa2-serve-index.png?style=flat-square)
 [koa-accept-webp](https://github.com/guilhermehn/koa-accept-webp) - Koa middleware for serving webp images when support is detected | ✓ | ![](https://img.shields.io/npm/dm/koa-accept-webp.png?style=flat-square)
 [koa-static-resolver](https://github.com/cenfun/koa-static-resolver) - Koa static file resolver, dirs, default index, path replace, cache, livereload, gzip | ✓ | ![](https://img.shields.io/npm/dm/koa-static-resolver.png?style=flat-square)
+[koa-files](https://github.com/nuintun/koa-files) - A static files serving middleware for koa, support multipart range and download resumption. | ✓ | ![](https://img.shields.io/npm/dm/koa-files.svg?style=flat-square) 
 
 ### SPDY
 
