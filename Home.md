@@ -501,7 +501,7 @@ Name and description | Supports v2 | Downloads
 [koa-ignore](https://github.com/smcmurray/koa-ignore) - Conditional wrapper around koa-compose. | ✓ | ![](https://img.shields.io/npm/dm/koa-ignore.png?style=flat-square) 
 [koa-pass](https://github.com/nswbmw/koa-pass) - Conditionally skip a middleware when a condition is met. | ✓ | ![](https://img.shields.io/npm/dm/koa-pass.png?style=flat-square) 
 [koa-useragent](https://github.com/rvboris/koa-useragent) - Fast Middleware exposing user-agent. | ✓ | ![](https://img.shields.io/npm/dm/koa-useragent.png?style=flat-square)
-
+| [koa-middleware-adapter](https://github.com/kdPark0723/koa-middleware-adapter) - Functions and promises can be used as middleware in koa |      ✓      | ![](https://img.shields.io/npm/dm/koa-middleware-adapter.png?style=flat-square) |
 
 ### Aggregates
 
