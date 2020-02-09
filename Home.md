@@ -167,6 +167,7 @@ Name and description | Supports v2 | Downloads
 [koa-router-schema](https://github.com/nswbmw/koa-router-schema) - Schema validate middleware for [@koa/router](https://github.com/koajs/koa-router) | | ![](https://img.shields.io/npm/dm/koa-router-schema.png?style=flat-square)
 [koa-context-validator](https://github.com/chentsulin/koa-context-validator) - A robust context validator for koajs. Use Joi behind the scenes. | ✓ | ![](https://img.shields.io/npm/dm/koa-context-validator.png?style=flat-square)
 [koa-joi-swagger](https://github.com/zaaack/koa-joi-swagger) - Using joi schema to validate request & response, and generate swagger document to create beautiful API documents. | ✓ | ![](https://img.shields.io/npm/dm/koa-joi-swagger.png?style=flat-square)
+| [koa-joi-validate-middleware](https://github.com/kdPark0723/koa-joi-validate-middleware) - Validate middleware generator using Joi |      ✓      | ![](https://img.shields.io/npm/dm/koa-joi-validate-middleware.png?style=flat-square) |
 
 ### Rate Limiting
 
