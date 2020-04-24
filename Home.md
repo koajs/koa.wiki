@@ -77,6 +77,7 @@ Name and description | Badges| Supports V2
 [koa-rest-generator](https://github.com/fourcels/koa-rest-generator) - A Koa RESTful API Generator | ![](https://img.shields.io/github/stars/fourcels/koa-rest-generator.svg?style=social&label=Star) | ✓
 <img src="https://github.com/strvcom/atlas.js/blob/master/media/atlas-mini.png" width=50px height=50px /> [Atlas.js](https://github.com/strvcom/atlas.js) - A component-based library to reduce boilerplate and provide sane project structure 🍻 | ![](https://img.shields.io/npm/dm/@atlas.js/atlas.png?style=flat-square) | ✓
 [ashley-koa](https://github.com/jiripospisil/ashley-koa) - A dependency injection framework for Koa v2 | ![](https://img.shields.io/github/stars/jiripospisil/ashley-koa.svg?style=social&label=Star) | ✓
+[ts-microservice-boilerplate](https://github.com/zacanger/ts-microservice-boilerplate) - Koa + TS boilerplate, + Docker, K8s, CI examples, and more  | ![](https://img.shields.io/github/stars/zacanger/ts-microservice-boilerplate.svg?style=social&label=Star) | ✓
 
 ## Middleware
 
@@ -120,6 +121,8 @@ Name and description | Supports v2 | Downloads
 [koa-sse-stream](https://github.com/yklykl530/koa-sse) - A sse(server side event) middleware use stream model | ✓ |
 [next-koa](https://github.com/xinpianchang/next-koa) - A koa middleware for next.js with some common tools | ✓ | ![](https://img.shields.io/npm/dm/next-koa.png?style=flat-square)
 | [koa-middleware-adapter](https://github.com/kdPark0723/koa-middleware-adapter) - Functions and promises can be used as middleware in koa |      ✓      | ![](https://img.shields.io/npm/dm/koa-middleware-adapter.png?style=flat-square) |
+[koa-lowercase](https://github.com/zacanger/koa-lowercase) - Simple lowercasing middleware for Koa 2. | ✓ | ![](https://img.shields.io/npm/dm/koa-lowercase.png?style=flat-square)
+[koa-mid](https://github.com/zacanger/koa-mid) - Common Koa middlewares. | ✓ | ![](https://img.shields.io/npm/dm/koa-mid.png?style=flat-square)
 
 ### Security
 
@@ -269,6 +272,7 @@ Name and description | Supports v2 | Downloads
 [koa-accept-webp](https://github.com/guilhermehn/koa-accept-webp) - Koa middleware for serving webp images when support is detected | ✓ | ![](https://img.shields.io/npm/dm/koa-accept-webp.png?style=flat-square)
 [koa-static-resolver](https://github.com/cenfun/koa-static-resolver) - Koa static file resolver, dirs, default index, path replace, cache, livereload, gzip | ✓ | ![](https://img.shields.io/npm/dm/koa-static-resolver.png?style=flat-square)
 [koa-files](https://github.com/nuintun/koa-files) - A static files serving middleware for koa, support multipart range and download resumption. | ✓ | ![](https://img.shields.io/npm/dm/koa-files.svg?style=flat-square) 
+[koa-simple-static](https://github.com/zacanger/koa-simple-static) - Simple caching static file server for Koa, in TypeScript | | ![](https://img.shields.io/npm/dm/koa-simple-static.png?style=flat-square) 
 
 ### SPDY
 
