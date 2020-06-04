@@ -196,7 +196,7 @@ Name and description | Supports v2 | Downloads
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
 [koa-mapper](https://github.com/d-band/koa-mapper) - A better router support params validation and OpenAPI generation. | ✓ | ![](https://img.shields.io/npm/dm/koa-mapper.png?style=flat-square)
-[koay-router](https://github.com/fengxinming/koay-router) - Provide a faster router for Koa, and support configurable routes for Koa or express. | ✓ | ![](https://img.shields.io/npm/dm/koay-router.png?style=flat-square)
+[koay-router](https://github.com/koayjs/koay-router) - Provide a faster router for Koa, and support configurable routes for Koa or express. | ✓ | ![](https://img.shields.io/npm/dm/koay-router.png?style=flat-square)
 [koa-architect](https://github.com/nervgh/koa-architect) - Automates mounting and routing | ✓ | ![](https://img.shields.io/npm/dm/koa-architect.png?style=flat-square)
 [koa-better-router](https://github.com/tunnckoCore/koa-better-router) - Stable and lovely router for `koa`, using `path-match`. Foundation for building powerful, flexible and RESTful APIs easily. | ✓ | ![](https://img.shields.io/npm/dm/koa-better-router.png?style=flat-square)
 [koa-bestest-router](https://github.com/TehShrike/koa-bestest-router) - Not complicated. No mutable state.  Less than 100 lines of code. | ✓ | ![](https://img.shields.io/npm/dm/koa-bestest-router.png?style=flat-square)
