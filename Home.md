@@ -79,6 +79,7 @@ Name and description | Badges| Supports V2
 <img src="https://github.com/strvcom/atlas.js/blob/master/media/atlas-mini.png" width=50px height=50px /> [Atlas.js](https://github.com/strvcom/atlas.js) - A component-based library to reduce boilerplate and provide sane project structure 🍻 | ![](https://img.shields.io/npm/dm/@atlas.js/atlas.png?style=flat-square) | ✓
 [ashley-koa](https://github.com/jiripospisil/ashley-koa) - A dependency injection framework for Koa v2 | ![](https://img.shields.io/github/stars/jiripospisil/ashley-koa.svg?style=social&label=Star) | ✓
 [ts-microservice-boilerplate](https://github.com/zacanger/ts-microservice-boilerplate) - Koa + TS boilerplate, + Docker, K8s, CI examples, and more  | ![](https://img.shields.io/github/stars/zacanger/ts-microservice-boilerplate.svg?style=social&label=Star) | ✓
+[aom](https://github.com/scarych/aom) - API Over Models. Lightweight and powerful REST framework, Koa@2 with TypeScript, TypeORM and ClassValidator support, high scalability | ![](https://img.shields.io/travis/com/scarych/aom) ![](https://img.shields.io/npm/dm/aom) ![](https://img.shields.io/librariesio/release/npm/aom) | ✓
 
 ## Middleware
 
