@@ -79,7 +79,7 @@ Name and description | Badges| Supports V2
 <img src="https://github.com/strvcom/atlas.js/blob/master/media/atlas-mini.png" width=50px height=50px /> [Atlas.js](https://github.com/strvcom/atlas.js) - A component-based library to reduce boilerplate and provide sane project structure 🍻 | ![](https://img.shields.io/npm/dm/@atlas.js/atlas.png?style=flat-square) | ✓
 [ashley-koa](https://github.com/jiripospisil/ashley-koa) - A dependency injection framework for Koa v2 | ![](https://img.shields.io/github/stars/jiripospisil/ashley-koa.svg?style=social&label=Star) | ✓
 [ts-microservice-boilerplate](https://github.com/zacanger/ts-microservice-boilerplate) - Koa + TS boilerplate, + Docker, K8s, CI examples, and more  | ![](https://img.shields.io/github/stars/zacanger/ts-microservice-boilerplate.svg?style=social&label=Star) | ✓
-[aom](https://github.com/scarych/aom) - API Over Models. Lightweight and powerful REST framework, Koa@2 with TypeScript, TypeORM and ClassValidator support, high scalability | ![](https://img.shields.io/travis/com/scarych/aom) ![](https://img.shields.io/npm/dm/aom) ![](https://img.shields.io/librariesio/release/npm/aom) | ✓
+<img src="https://github.com/scarych/aom/blob/master/website/static/img/aom-logo.svg" width=30px height=30px /> [aom](https://github.com/scarych/aom) - API Over Models. Lightweight and powerful REST framework, Koa@2 with TypeScript, TypeORM and ClassValidator support, high scalability | ![](https://img.shields.io/npm/dm/aom) ![](https://img.shields.io/github/license/scarych/aom) | ✓
 
 ## Middleware
 
@@ -174,6 +174,7 @@ Name and description | Supports v2 | Downloads
 [koa-context-validator](https://github.com/chentsulin/koa-context-validator) - A robust context validator for koajs. Use Joi behind the scenes. | ✓ | ![](https://img.shields.io/npm/dm/koa-context-validator.png?style=flat-square)
 [koa-joi-swagger](https://github.com/zaaack/koa-joi-swagger) - Using joi schema to validate request & response, and generate swagger document to create beautiful API documents. | ✓ | ![](https://img.shields.io/npm/dm/koa-joi-swagger.png?style=flat-square)
 | [koa-joi-validate-middleware](https://github.com/kdPark0723/koa-joi-validate-middleware) - Validate middleware generator using Joi |      ✓      | ![](https://img.shields.io/npm/dm/koa-joi-validate-middleware.png?style=flat-square) |
+[koa-router-bridge](https://github.com/scarych/koa-router-bridge) - plugin extends `koa-router` and allow to make simple and clean constructions to provide nested routes. | ✓ | 
 
 ### Rate Limiting
 
