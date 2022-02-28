@@ -125,6 +125,7 @@ Name and description | Supports v2 | Downloads
 | [koa-middleware-adapter](https://github.com/kdPark0723/koa-middleware-adapter) - Functions and promises can be used as middleware in koa |      ✓      | ![](https://img.shields.io/npm/dm/koa-middleware-adapter.png?style=flat-square) |
 [koa-lowercase](https://github.com/zacanger/koa-lowercase) - Simple lowercasing middleware for Koa 2. | ✓ | ![](https://img.shields.io/npm/dm/koa-lowercase.png?style=flat-square)
 [koa-mid](https://github.com/zacanger/koa-mid) - Common Koa middlewares. | ✓ | ![](https://img.shields.io/npm/dm/koa-mid.png?style=flat-square)
+| [koa-lambda-middleware](https://www.npmjs.com/package/koa-lambda-middleware) - A simple functional middleware that can use hooks. | ✓ | ![](https://img.shields.io/npm/dm/koa-lambda-middleware.png?style=flat-square)
 
 ### Security
 
