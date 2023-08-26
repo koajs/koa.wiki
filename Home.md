@@ -199,6 +199,7 @@ Name and description | Supports v2 | Downloads
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ----------
+[koa-api-builder](https://github.com/sombriks/koa-api-builder) - Build koa-router apis that are easier to maintain | ✓ | ![](https://img.shields.io/npm/dm/koa-api-builder.png?style=flat-square) ![tests and coverage](https://github.com/sombriks/koa-api-builder/actions/workflows/node.js.yml/badge.svg) [![npm version](https://img.shields.io/npm/v/koa-api-builder?style=plastic)](https://www.npmjs.com/package/koa-api-builder)
 [koa-mapper](https://github.com/d-band/koa-mapper) - A better router support params validation and OpenAPI generation. | ✓ | ![](https://img.shields.io/npm/dm/koa-mapper.png?style=flat-square)
 [koay-router](https://github.com/koayjs/koay-router) - Provide a faster router for Koa, and support configurable routes for Koa or express. | ✓ | ![](https://img.shields.io/npm/dm/koay-router.png?style=flat-square)
 [koa-architect](https://github.com/nervgh/koa-architect) - Automates mounting and routing | ✓ | ![](https://img.shields.io/npm/dm/koa-architect.png?style=flat-square)
