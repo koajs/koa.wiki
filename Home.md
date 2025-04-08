@@ -245,7 +245,6 @@ Name and description | Supports v2 | Downloads
 [koa-minimal-router](https://github.com/rafaelkallis/koa-minimal-router) - 🏅Yet another minimal router for koa. | ✓ | ![](https://img.shields.io/npm/dm/koa-minimal-router.png?style=flat-square)
 [koa-router-find-my-way](https://github.com/Cweili/koa-router-find-my-way) - Router middleware based on [find-my-way](https://github.com/delvedor/find-my-way), a crazy fast http radix based router ([benchmark](https://github.com/delvedor/router-benchmark)). | ✓ | ![](https://img.shields.io/npm/dm/koa-router-find-my-way.png?style=flat-square)
 | [koa-middleware-multiplexer](https://github.com/kdPark0723/koa-middleware-multiplexer) - Multiplex Koa's middleware |  ✓   | ![](https://img.shields.io/npm/dm/koa-middleware-multiplexer.png?style=flat-square) |
-[koa-ws-filter](https://github.com/zimtsui/koa-ws-filter) - Separate *websocket upgrade request* and *normal http request* for Koa 2. | ✓ | ![](https://img.shields.io/npm/dm/@zimtsui/koa-ws-filter?style=flat-square)|
 
 ### Documentation
 
