@@ -466,6 +466,7 @@ Name and description | Supports v2 | Downloads
 [koa-slowlog](https://github.com/nswbmw/koa-slowlog) - slowlog for koa, based on [co-slowlog](https://github.com/nswbmw/co-slowlog) | | ![](https://img.shields.io/npm/dm/koa-slowlog.png?style=flat-square)
 [koa-yield-breakpoint](https://github.com/nswbmw/koa-yield-breakpoint) - Add breakpoints around `yield` expression especially for koa@1 | | ![](https://img.shields.io/npm/dm/koa-yield-breakpoint.png?style=flat-square)
 [koa-logtown](https://github.com/logtown/koa-logtown) - The middleware is very similar to `koa-logger`, but console.log was replaced with logtown method calls | ✓ | ![](https://img.shields.io/npm/dm/koa-logtown.png?style=flat-square)
+[@logtape/koa](https://logtape.org/manual/integrations#koa) - [LogTape](https://logtape.org/) for Koa | ✓ | ![](https://img.shields.io/npm/dm/@logtape/logtape.svg?style=flat-square) 
 
 ### Metrics
 
