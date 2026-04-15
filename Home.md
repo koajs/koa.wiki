@@ -103,7 +103,7 @@ Name and description | Supports v2 | Downloads
 [koa2-request-middleware](https://github.com/xtx1130/koa2-request-middleware) - Koa2 request middleware, useful for get or post other datas | ✓ | ![](https://img.shields.io/npm/dm/koa2-request-middleware.png?style=flat-square) 
 [grant](https://github.com/simov/grant) - OAuth middleware | ✓ | ![](https://img.shields.io/npm/dm/grant.png?style=flat-square) 
 [kcors](https://github.com/koajs/cors) - CORS middleware | ✓ | ![](https://img.shields.io/npm/dm/kcors.png?style=flat-square)
-[koajs-cors](https://github.com/nhankyjangchan/koajs-cors) - [Cross-Origin Resource Sharing(CORS)](https://developer.mozilla.org/en/docs/Web/HTTP/Access_control_CORS) for KoaJS written in TypeScript | ✓ | ![](https://img.shields.io/npm/dm/@nhankyjangchan/koajs-cors)
+[koa-cors](https://github.com/nhankyjangchan/koa-cors) - [Cross-Origin Resource Sharing (CORS)](https://developer.mozilla.org/en/docs/Web/HTTP/Access_control_CORS) for KoaJS written in TypeScript | ✓ | ![](https://img.shields.io/npm/dm/@nhankyjangchan/koajs-cors)
 [koa-slow](https://github.com/bahmutov/koa-slow) - delay answering requests by URL RegExp, useful for debugging. | ✓ | ![](https://img.shields.io/npm/dm/koa-slow.png?style=flat-square) 
 [koa-force-https](https://github.com/mahovich/koa-force-https) - Force HTTPS connection (including using HTTP2 protocol) to any incoming requests for Koa@2+ | ✓ |
 [koa-force-ssl](https://github.com/dotcypress/koa-force-ssl) - Middleware for force SSL | | ![](https://img.shields.io/npm/dm/koa-force-ssl.png?style=flat-square) 
