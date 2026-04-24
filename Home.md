@@ -478,7 +478,7 @@ Name and description | Supports v2 | Downloads
 [koa-response-time](https://github.com/koajs/response-time) - x-response-time header field middleware | ✓ | ![](https://img.shields.io/npm/dm/koa-response-time.png?style=flat-square) 
 [koa-ping](https://github.com/AlexeyKhristov/koa-ping) - ping and health route for app status check | | ![](https://img.shields.io/npm/dm/koa-ping.png?style=flat-square) 
 [koa-monitor](https://github.com/capaj/koa-monitor) - Realtime monitoring for koa-based Node applications | | ![](https://img.shields.io/npm/dm/koa-monitor.png?style=flat-square) 
-
+[apitally](https://github.com/apitally/apitally-js) - API monitoring, analytics, and request logging for Koa | ✓ | ![](https://img.shields.io/npm/dm/apitally.png?style=flat-square)
 
 ### Analytics
 
