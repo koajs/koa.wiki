@@ -92,7 +92,7 @@ See [Readme.md](https://github.com/koajs/koa/tree/v2.x#old-signature-middleware-
 
 Name and description | Supports v2 | Downloads 
 -------------------- | :---------: | ---------
-[@inferdi/koa](https://github.com/inferdi/inferdi/tree/main/packages/koa) - Type-safe dependency injection support for Koa v3, powered by [InferDI](https://github.com/inferdi/inferdi) | | ![]()
+[@inferdi/koa](https://github.com/inferdi/inferdi/tree/main/packages/koa) - Type-safe dependency injection support for Koa v3, powered by [InferDI](https://github.com/inferdi/inferdi) | | [![npm downloads](https://img.shields.io/npm/dm/@inferdi/inferdi.svg)](https://www.npmjs.com/package/@inferdi/koa)
 [cls-rtracer](https://github.com/puzpuzpuz/cls-rtracer) - Request tracer middleware for CLS-based request id generation | ✓ | ![]()
 [koa-connect](https://github.com/vkurchatkin/koa-connect) - mount Express/Connect middleware | ✓ | ![](https://img.shields.io/npm/dt/koa-connect.svg)
 [koa2-validation](https://github.com/gedennis/koa2-validation) - A koa2 middleware to validate the request with Joi  | ✓ | ![](https://img.shields.io/npm/dt/koa2-validation.svg?style=flat-square)
